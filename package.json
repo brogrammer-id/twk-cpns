@@ -1,0 +1,26 @@
+{
+  "name": "modul-twk",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check",
+    "build": "bun scripts/build.ts",
+    "preview": "bun run build && wrangler pages dev dist",
+    "deploy": "bun run build && wrangler pages deploy dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/sanitize-html": "^2.16.2",
+    "wrangler": "^4.177.0"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.3",
+    "marked": "^18.4.5",
+    "sanitize-html": "^2.19.0"
+  }
+}
