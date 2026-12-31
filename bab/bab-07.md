@@ -1,15 +1,15 @@
 # Bab 7 — Bahasa Indonesia untuk TWK
 
-Sumber: catatan 09, 30, 31, 46, 56, 59, 62.
+Sumber: video 09, 30, 31, 46, 56, 59, 62.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 09 — https://www.youtube.com/watch?v=41MxkEE4uSs
-- Catatan 30 — https://www.youtube.com/watch?v=cd3a1TdoIKg
-- Catatan 31 — https://www.youtube.com/watch?v=2OjBaSTF4X0
-- Catatan 46 — https://www.youtube.com/watch?v=8obv65JOuzs
-- Catatan 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
-- Catatan 59 — https://www.youtube.com/watch?v=qg5-9BVDJMk
-- Catatan 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
+- Video 09 — https://www.youtube.com/watch?v=41MxkEE4uSs
+- Video 30 — https://www.youtube.com/watch?v=cd3a1TdoIKg
+- Video 31 — https://www.youtube.com/watch?v=2OjBaSTF4X0
+- Video 46 — https://www.youtube.com/watch?v=8obv65JOuzs
+- Video 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
+- Video 59 — https://www.youtube.com/watch?v=qg5-9BVDJMk
+- Video 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -46,7 +46,7 @@ Untuk soal padanan kata, masukkan setiap opsi ke kalimat. Fundamental berarti me
 - Dalam rincian tiga hal atau lebih, ada koma sebelum "dan": "jeruk, apel, dan melon". Untuk dua hal tidak ada koma: "jeruk dan melon".
 - Titik dua dipakai untuk rincian. Titik koma memisahkan unsur setara yang sudah memuat koma.
 
-[CEK: catatan 09 menyebut istilah ejaan "PUB" dari ucapan pembicara; kepanjangan dan ketepatan istilah tidak jelas.]
+[CEK: video 09 menyebut istilah ejaan "PUB" dari ucapan pembicara; kepanjangan dan ketepatan istilah tidak jelas.]
 
 ### Kalimat efektif
 
@@ -79,7 +79,7 @@ Majas adalah gaya bahasa. Jenis yang disebut pembicara antara lain simile, alego
 
 ### Penulisan gelar
 
-Gelar dapat ditulis di depan atau di belakang nama. Doktor dan profesor ditulis di depan nama. Setiap unsur gelar diawali huruf kapital dan dipisahkan tanda titik; gelar di belakang nama dipisahkan dengan koma dari nama. Contoh yang disebut: "Prof.", "S.H.", "M.Sc.", "Ph.D.". Aturan kapitalisasi singkatan "dr" dan "Dr." perlu dicek karena transkrip tidak jelas. [CEK: penjelasan gelar di catatan 62 mengikuti ucapan pembicara dan belum dicocokkan dengan pedoman resmi.]
+Gelar dapat ditulis di depan atau di belakang nama. Doktor dan profesor ditulis di depan nama. Setiap unsur gelar diawali huruf kapital dan dipisahkan tanda titik; gelar di belakang nama dipisahkan dengan koma dari nama. Contoh yang disebut: "Prof.", "S.H.", "M.Sc.", "Ph.D.". Aturan kapitalisasi singkatan "dr" dan "Dr." perlu dicek karena transkrip tidak jelas. [CEK: penjelasan gelar di video 62 mengikuti ucapan pembicara dan belum dicocokkan dengan pedoman resmi.]
 
 ### Pola soal Bahasa Indonesia
 
@@ -102,7 +102,7 @@ Jawaban: A
 
 Pembahasan: Kalimat soal tidak efektif karena pemakaian koma tidak tepat dan "sangat termotivasi" boros; awalan ter- sudah bermakna sangat. Opsi A strukturnya jelas dan tidak mengubah makna. Opsi B menghilangkan "dampaknya terhadap kehidupan manusia". Opsi C menghilangkan tujuan penelitian. Opsi D menimbulkan pertanyaan "meneliti apa". Opsi E masih memuat koma yang tidak perlu dan "sangat termotivasi".
 
-(Sumber: catatan 31, soal 2)
+(Sumber: video 31, soal 2)
 
 ### Contoh soal 2
 
@@ -117,7 +117,7 @@ Jawaban: C. Anita sedang menulis laporan di taman ketika hujan deras turun
 
 Pembahasan: Dua peristiwa terjadi bersamaan, sehingga "ketika" tepat. Opsi A memakai "lalu kemudian" yang boros. Opsi B dan D memakai "setelah" yang mengubah makna menjadi peristiwa berurutan. Opsi E memakai "sampai" yang menandakan hujan terus berlangsung.
 
-(Sumber: catatan 31, soal 7)
+(Sumber: video 31, soal 7)
 
 ## Latihan
 
@@ -130,7 +130,7 @@ C. Setelah menyelesaikan tugas kantor dia pergi ke gym, pulang ke rumah untuk ma
 D. Setelah menyelesaikan tugas kantor sepanjang hari dia pergi ke gym untuk berolahraga kemudian pulang ke rumah untuk makan malam bersama keluarga sebelum tidur nyenyak
 E. Setelah menyelesaikan tugas kantor lalu dia pergi ke gym untuk berolahraga sebelum pulang ke rumah untuk makan malam bersama keluarga dan tidur nyenyak
 
-(Sumber: catatan 31, soal 4)
+(Sumber: video 31, soal 4)
 
 ### 2.
 
@@ -141,12 +141,12 @@ C. Karena hujan deras yang turun tanpa henti sejak pagi hari, maka pertandingan 
 D. Para siswa yang sedang belajar di perpustakaan sekolah tersebut tampak sangat serius dan fokus dalam mengerjakan tugas-tugas yang diberikan oleh guru mereka.
 E. Kami berharap agar Anda dapat hadir pada rapat penting yang akan diadakan pada hari Senin mendatang di ruang rapat utama kantor pusat untuk membahas strategi pemasaran baru.
 
-(Sumber: catatan 46, soal 6)
+(Sumber: video 46, soal 6)
 
 ## Kunci jawaban
 
-1. D — Setelah menyelesaikan tugas kantor sepanjang hari dia pergi ke gym untuk berolahraga kemudian pulang ke rumah untuk makan malam bersama keluarga sebelum tidur nyenyak (catatan 31, soal 4)
-2. C — Karena hujan deras yang turun tanpa henti sejak pagi hari, maka pertandingan sepak bola yang seharusnya diadakan di lapangan utama sekolah pada sore hari ini terpaksa dibatalkan oleh panitia penyelenggara (catatan 46, soal 6)
+1. D — Setelah menyelesaikan tugas kantor sepanjang hari dia pergi ke gym untuk berolahraga kemudian pulang ke rumah untuk makan malam bersama keluarga sebelum tidur nyenyak (video 31, soal 4)
+2. C — Karena hujan deras yang turun tanpa henti sejak pagi hari, maka pertandingan sepak bola yang seharusnya diadakan di lapangan utama sekolah pada sore hari ini terpaksa dibatalkan oleh panitia penyelenggara (video 46, soal 6)
 
 ## Rangkuman
 

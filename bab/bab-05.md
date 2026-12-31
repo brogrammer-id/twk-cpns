@@ -1,21 +1,21 @@
 # Bab 5 — Nasionalisme, bela negara, NKRI, Bhinneka Tunggal Ika, dan ketahanan nasional
 
-Sumber: catatan 20, 26, 29, 32, 38, 39, 45, 53, 55, 56, 58, 63.
+Sumber: video 20, 26, 29, 32, 38, 39, 45, 53, 55, 56, 58, 63.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 20 — https://www.youtube.com/watch?v=2O575GU6874
-- Catatan 26 — https://www.youtube.com/watch?v=t5D_lcnB1p4
-- Catatan 29 — https://www.youtube.com/watch?v=pErwfen8kUM
-- Catatan 32 — https://www.youtube.com/watch?v=hiC9cLxevTg
-- Catatan 38 — https://www.youtube.com/watch?v=_RSfo1f6IgQ
-- Catatan 39 — https://www.youtube.com/watch?v=5CXsIEoOaMk
-- Catatan 45 — https://www.youtube.com/watch?v=sZWOpJke068
-- Catatan 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
-- Catatan 53 — https://www.youtube.com/watch?v=qfaTYWvwelc
-- Catatan 55 — https://www.youtube.com/watch?v=wQ475crSyUA
-- Catatan 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
-- Catatan 58 — https://www.youtube.com/watch?v=6WeQ9w9P83E
-- Catatan 63 — https://www.youtube.com/watch?v=TFVJrj-RPwg
+- Video 20 — https://www.youtube.com/watch?v=2O575GU6874
+- Video 26 — https://www.youtube.com/watch?v=t5D_lcnB1p4
+- Video 29 — https://www.youtube.com/watch?v=pErwfen8kUM
+- Video 32 — https://www.youtube.com/watch?v=hiC9cLxevTg
+- Video 38 — https://www.youtube.com/watch?v=_RSfo1f6IgQ
+- Video 39 — https://www.youtube.com/watch?v=5CXsIEoOaMk
+- Video 45 — https://www.youtube.com/watch?v=sZWOpJke068
+- Video 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
+- Video 53 — https://www.youtube.com/watch?v=qfaTYWvwelc
+- Video 55 — https://www.youtube.com/watch?v=wQ475crSyUA
+- Video 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
+- Video 58 — https://www.youtube.com/watch?v=6WeQ9w9P83E
+- Video 63 — https://www.youtube.com/watch?v=TFVJrj-RPwg
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -36,9 +36,9 @@ Modul belajar tidak resmi; pembahasan lengkap ada di video aslinya.
 
 Nasionalisme adalah konsep atau ideologi yang mementingkan identitas nasional, kesatuan, dan kepentingan nasional suatu bangsa. Tujuan tes nasionalisme dalam TWK adalah mewujudkan kepentingan nasional dengan tetap mempertahankan identitas nasional. Tiga kata kuncinya: identitas nasional, persatuan dan kesatuan, serta kepentingan atau cita-cita nasional.
 
-Kepentingan nasional dikaitkan dengan empat cita-cita dalam Pembukaan UUD 1945 alinea keempat. Catatan 32 menyebut empat tujuan negara: menjaga seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia. Catatan 63 menyebut empat cita-cita: memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, ikut serta dalam perdamaian dunia, dan menciptakan keadilan sosial bagi seluruh rakyat Indonesia. Daftar kedua catatan berbeda, meskipun sama-sama merujuk Pembukaan UUD 1945 alinea keempat. [CEK: perbedaan rumusan antara catatan 32 dan 63; periksa teks resmi Pembukaan UUD 1945.]
+Kepentingan nasional dikaitkan dengan empat cita-cita dalam Pembukaan UUD 1945 alinea keempat. Video 32 menyebut empat tujuan negara: menjaga seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia. Video 63 menyebut empat cita-cita: memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, ikut serta dalam perdamaian dunia, dan menciptakan keadilan sosial bagi seluruh rakyat Indonesia. Daftar kedua video berbeda, meskipun sama-sama merujuk Pembukaan UUD 1945 alinea keempat. [CEK: perbedaan rumusan antara video 32 dan 63; periksa teks resmi Pembukaan UUD 1945.]
 
-Pembicara di catatan 32 menyebut lima unsur nasionalisme: cinta tanah air, persatuan dan kesatuan, kemandirian bangsa, identitas nasional, serta kepedulian sosial dan partisipasi aktif dalam pembangunan. Catatan 63 menyebut lima prinsip nasionalisme: unity (kesatuan), liberty (kebebasan), equality (kesamaan), personality (kepribadian), dan achievement (prestasi). Catatan 39 menyebut prinsip kebebasan, kesamaan, dan kepribadian; sisanya tidak terdengar. [CEK: istilah dan jumlah unsur nasionalisme berbeda antarcatatan.]
+Pembicara di video 32 menyebut lima unsur nasionalisme: cinta tanah air, persatuan dan kesatuan, kemandirian bangsa, identitas nasional, serta kepedulian sosial dan partisipasi aktif dalam pembangunan. Video 63 menyebut lima prinsip nasionalisme: unity (kesatuan), liberty (kebebasan), equality (kesamaan), personality (kepribadian), dan achievement (prestasi). Video 39 menyebut prinsip kebebasan, kesamaan, dan kepribadian; sisanya tidak terdengar. [CEK: istilah dan jumlah unsur nasionalisme berbeda antarvideo.]
 
 Nasionalisme Indonesia bersifat inklusif. Bangsa Indonesia bangga pada identitas sendiri, tetap menghormati bangsa lain, memfilter budaya asing yang tidak sesuai Pancasila, dan menjunjung perdamaian. Chauvinisme (menganggap bangsa sendiri paling unggul), primordialisme, dan separatisme bertentangan dengan nasionalisme.
 
@@ -56,7 +56,7 @@ Identitas nasional meliputi bahasa Indonesia, bendera Merah Putih, lagu Indonesi
 
 Budi Utomo berdiri pada 1908 dan menandai kebangkitan nasional. Kaum terpelajar membuat masyarakat lebih kritis terhadap penjajahan. Kongres Pemuda I bertujuan menumbuhkan kerja sama antarorganisasi kepemudaan dan menyamakan persepsi menuju kemerdekaan. Kongres Pemuda II menghasilkan Sumpah Pemuda 1928: berbangsa satu, bertanah air satu, berbahasa satu. Bahasa Indonesia menjadi bahasa pemersatu. Sebelum Sumpah Pemuda, perlawanan bersifat kedaerahan dan lebih mudah digagalkan.
 
-Fase nasionalisme menurut catatan 55 dan 63:
+Fase nasionalisme menurut video 55 dan 63:
 
 - Awal pergerakan: kebangkitan nasional 1908, lalu Sumpah Pemuda 1928. Perlawanan berubah dari kedaerahan menjadi perjuangan terstruktur dengan tujuan kemerdekaan.
 - Awal kemerdekaan: Belanda masih berupaya kembali, sehingga perjuangan masih berupa revolusi fisik. Contoh: Bandung Lautan Api.
@@ -78,7 +78,7 @@ Penyelesaian konflik dapat melalui mediasi (pihak ketiga), kompromi (kesepakatan
 
 ### Wawasan nusantara dan ATHG
 
-Wawasan nusantara bertujuan menumbuhkan kebanggaan terhadap bangsa dan identitasnya serta menjaga persatuan. Urutannya: rasa kebangsaan, wawasan kebangsaan, lalu wawasan nusantara. Pembicara di catatan 47 mendefinisikannya sebagai cara pandang dan sikap terhadap diri dan lingkungan yang bernilai strategis, mengutamakan persatuan dan kesatuan. [CEK: transkrip menyebut "serba seragam"; kemungkinan salah dengar.]
+Wawasan nusantara bertujuan menumbuhkan kebanggaan terhadap bangsa dan identitasnya serta menjaga persatuan. Urutannya: rasa kebangsaan, wawasan kebangsaan, lalu wawasan nusantara. Pembicara di video 47 mendefinisikannya sebagai cara pandang dan sikap terhadap diri dan lingkungan yang bernilai strategis, mengutamakan persatuan dan kesatuan. [CEK: transkrip menyebut "serba seragam"; kemungkinan salah dengar.]
 
 ATHG berarti ancaman, tantangan, hambatan, dan gangguan. Contohnya ideologi asing, perubahan iklim, ketidaksetaraan distribusi kekayaan alam, separatisme, radikalisme, budaya asing yang bertentangan dengan Pancasila, dan ancaman bidang politik. ATHG dapat masuk ke tema nasionalisme, wawasan nusantara, maupun bela negara.
 
@@ -109,7 +109,7 @@ Spektrum bela negara meliputi nonfisik (psikologis) dan fisik (militer). Nonfisi
 
 ### Membedakan cinta tanah air, nasionalisme, patriotisme, dan bela negara
 
-Pembicara di catatan 63 menyusun urutan tingkatan: cinta tanah air, nasionalisme, patriotisme, bela negara. Namun ia juga mengakui batas antarkonsep tipis dan bergantung pada penekanan narasi soal.
+Pembicara di video 63 menyusun urutan tingkatan: cinta tanah air, nasionalisme, patriotisme, bela negara. Namun ia juga mengakui batas antarkonsep tipis dan bergantung pada penekanan narasi soal.
 
 - Cinta tanah air: rasa cinta yang tumbuh sendiri, belum tentu berupa tindakan. Contoh: memakai batik karena suka, menonton tari tradisional.
 - Nasionalisme: rasa bangga dan ingin mengenalkan serta menjaga bangsa. Contoh: memakai batik di luar negeri untuk menunjukkan identitas Indonesia, mengenalkan budaya di media, atau mencetak prestasi sebagai wakil Indonesia.
@@ -133,7 +133,7 @@ Jawaban: C. Meningkatkan kerja sama internasional dalam mengurangi emisi karbon
 
 Pembahasan: Perubahan iklim adalah tantangan global; emisi karbon berasal dari banyak negara sehingga penanganannya memerlukan kerja sama internasional. Opsi A tidak berhubungan dengan iklim. Opsi E lebih merupakan peran masyarakat. Opsi B dan D masuk, tetapi C yang paling tepat untuk kata kunci "perubahan iklim" dan "peran pemerintah".
 
-(Sumber: catatan 26, soal 2)
+(Sumber: video 26, soal 2)
 
 ### Contoh soal 2
 
@@ -148,7 +148,7 @@ Jawaban: D. Kesadaran atas tanggung jawab sebagai warga negara Indonesia yang hi
 
 Pembahasan: Opsi A termasuk rela berkorban. Opsi B dan E termasuk kemampuan awal bela negara. Opsi C termasuk cinta tanah air. Opsi D menekankan persatuan dan tanggung jawab terhadap keberagaman. Semua opsi memuat kata "sadar", sehingga yang dinilai maknanya.
 
-(Sumber: catatan 58, soal 1)
+(Sumber: video 58, soal 1)
 
 ### Contoh soal 3
 
@@ -163,7 +163,7 @@ Jawaban: B. Menjaga dan mempertahankan Negara Kesatuan Republik Indonesia
 
 Pembahasan: Opsi C terlalu umum. Opsi D beririsan dengan nasionalisme. Opsi A dan E merupakan bagian dari menjaga NKRI. Opsi B paling mencakup keseluruhan.
 
-(Sumber: catatan 53, soal 2)
+(Sumber: video 53, soal 2)
 
 ## Latihan
 
@@ -176,7 +176,7 @@ C. Dengan mendorong penerapan otonomi daerah secara progresif
 D. Dengan menggalang kesepahaman dan dialog antar warga
 E. Dengan melarang seluruh kegiatan politik
 
-(Sumber: catatan 26, soal 4)
+(Sumber: video 26, soal 4)
 
 ### 2.
 
@@ -187,7 +187,7 @@ C. Pelaksanaan UUD 45 sebagai kewajiban dasar warga negara
 D. Ideologi Pancasila yang menjadi sumber kekuatan bangsa
 E. Kemampuan aparatur negara atau militer dan sumber daya nasional
 
-(Sumber: catatan 38, soal 2)
+(Sumber: video 38, soal 2)
 
 ### 3.
 
@@ -198,7 +198,7 @@ C. Mendorong terbentuknya integrasi nasional
 D. Menghormati dan menjaga identitas nasional
 E. Menghargai keberagaman yang ada
 
-(Sumber: catatan 39, soal 5)
+(Sumber: video 39, soal 5)
 
 ### 4.
 
@@ -209,7 +209,7 @@ C. Membubarkan kegiatan kelompok-kelompok politik yang dicurigai memiliki pandan
 D. Memperketat kontrol media massa dan media sosial mencegah penyebaran propaganda politik
 E. Mendorong dialog dan komunikasi antar kelompok-kelompok politik yang berbeda
 
-(Sumber: catatan 45, soal 6)
+(Sumber: video 45, soal 6)
 
 ### 5.
 
@@ -220,7 +220,7 @@ C. Menumbuhkan sikap berani dan pantang menyerah demi kemajuan bangsa
 D. Mengajarkan untuk mendahulukan kewajiban daripada haknya
 E. Menumbuhkan kepedulian sosial atas dasar empati dan kasih sayang
 
-(Sumber: catatan 58, soal 3)
+(Sumber: video 58, soal 3)
 
 ### 6.
 
@@ -231,7 +231,7 @@ C. Menjunjung tinggi nilai musyawarah dalam setiap penyelesaian konflik
 D. Mengedepankan keadilan dalam kehidupan bermasyarakat, berbangsa, dan bernegara
 E. Menjunjung tinggi semangat persatuan di tengah keberagaman
 
-(Sumber: catatan 20, soal 5)
+(Sumber: video 20, soal 5)
 
 ### 7.
 
@@ -242,17 +242,17 @@ C. Literasi digital
 D. Menciptakan lapangan kerja
 E. Penegakan hukum dan pemerataan pembangunan
 
-(Sumber: catatan 63, soal 5)
+(Sumber: video 63, soal 5)
 
 ## Kunci jawaban
 
-1. D — Dengan menggalang kesepahaman dan dialog antar warga (catatan 26, soal 4)
-2. A — Kesadaran atas hak dan kewajiban warga negara (catatan 38, soal 2)
-3. D — Menghormati dan menjaga identitas nasional (catatan 39, soal 5)
-4. E — Mendorong dialog dan komunikasi antar kelompok-kelompok politik yang berbeda (catatan 45, soal 6)
-5. B — Menumbuhkan sikap saling menghormati serta taat kepada aturan sekolah (catatan 58, soal 3)
-6. E — Menjunjung tinggi semangat persatuan di tengah keberagaman (catatan 20, soal 5)
-7. B — Penguatan pendidikan karakter (catatan 63, soal 5)
+1. D — Dengan menggalang kesepahaman dan dialog antar warga (video 26, soal 4)
+2. A — Kesadaran atas hak dan kewajiban warga negara (video 38, soal 2)
+3. D — Menghormati dan menjaga identitas nasional (video 39, soal 5)
+4. E — Mendorong dialog dan komunikasi antar kelompok-kelompok politik yang berbeda (video 45, soal 6)
+5. B — Menumbuhkan sikap saling menghormati serta taat kepada aturan sekolah (video 58, soal 3)
+6. E — Menjunjung tinggi semangat persatuan di tengah keberagaman (video 20, soal 5)
+7. B — Penguatan pendidikan karakter (video 63, soal 5)
 
 ## Rangkuman
 

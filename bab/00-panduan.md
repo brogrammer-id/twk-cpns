@@ -2,11 +2,11 @@
 
 ## Tentang modul ini
 
-Modul ini disusun dari 63 transkrip video latihan TWK di folder `subs/`. Teks aslinya adalah takarir otomatis YouTube, jadi ejaan, istilah, dan batas antarkalimat kadang keliru. Catatan mentah per video ada di folder `catatan/`.
+Modul ini disusun dari 63 transkrip video latihan TWK. Teks aslinya adalah takarir otomatis YouTube, jadi ejaan, istilah, dan batas antarkalimat kadang keliru.
 
 Video aslinya dibuat oleh Dedi R Ghazali. Setiap bab mencantumkan tautan langsung ke video sumber yang menjadi bahan catatannya. Playlist lengkap: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V. Modul ini disusun mandiri sebagai catatan belajar, bukan produk resmi Dedi R Ghazali. Pembahasan lengkap ada di video aslinya.
 
-Isi modul dikelompokkan menjadi tujuh bab. Setiap bab memuat tujuan, materi, contoh soal dan pembahasan, latihan, kunci jawaban, serta rangkuman. Penulis tidak menambahkan fakta di luar transkrip. Bagian yang meragukan ditandai `[CEK]`, sedangkan soal atau opsi yang disusun ulang dari pembahasan ditandai `[REKONSTRUKSI]`. Soal dengan tanda tersebut tidak dipakai sebagai latihan. Daftar lengkapnya ada di `cek.md`.
+Isi modul dikelompokkan menjadi tujuh bab. Setiap bab memuat tujuan, materi, contoh soal dan pembahasan, latihan, kunci jawaban, serta rangkuman. Penulis tidak menambahkan fakta di luar transkrip. Bagian yang meragukan ditandai `[CEK]`, sedangkan soal atau opsi yang disusun ulang dari pembahasan ditandai `[REKONSTRUKSI]`. Soal dengan tanda tersebut tidak dipakai sebagai latihan.
 
 Modul ini bukan materi resmi. Beberapa konsep berasal dari ucapan pembicara dan belum dicocokkan dengan peraturan atau buku rujukan. Sebelum memakai angka, pasal, atau kunci yang ditandai `[CEK]`, periksa ke sumber resmi.
 
@@ -44,4 +44,4 @@ Saat membaca soal, tandai dua hal: topik yang ditanyakan dan subjek pertanyaanny
 
 ## Bantuan dan sumber catatan
 
-Setiap bab mencantumkan nomor catatan yang menjadi sumber. Untuk melihat ucapan pembicara, buka file `catatan/NN.md` dan file transkrip di `subs/`. Bagian yang belum jelas dicantumkan di `cek.md`.
+Setiap bab mencantumkan daftar video sumber beserta tautannya. Untuk melihat ucapan pembicara, tonton video aslinya melalui tautan tersebut. Bagian yang belum jelas ditandai `[CEK]`.

@@ -1,17 +1,17 @@
 # Bab 2 — Pengamalan Pancasila: sila 1 sampai 5 dan hubungan antarsila
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 02 — https://www.youtube.com/watch?v=r2m2VYUCzF0
-- Catatan 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
-- Catatan 04 — https://www.youtube.com/watch?v=-gKrX4EdlFk
-- Catatan 05 — https://www.youtube.com/watch?v=z29t9kFI3zA
-- Catatan 06 — https://www.youtube.com/watch?v=Fj7z66_qPh4
-- Catatan 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
-- Catatan 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
-- Catatan 18 — https://www.youtube.com/watch?v=AVIgQ6uxm0k
-- Catatan 35 — https://www.youtube.com/watch?v=Bs9d-46urGQ
-- Catatan 40 — https://www.youtube.com/watch?v=Z4PoTew9WVU
-- Catatan 49 — https://www.youtube.com/watch?v=fLkY9FSckfA
+- Video 02 — https://www.youtube.com/watch?v=r2m2VYUCzF0
+- Video 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
+- Video 04 — https://www.youtube.com/watch?v=-gKrX4EdlFk
+- Video 05 — https://www.youtube.com/watch?v=z29t9kFI3zA
+- Video 06 — https://www.youtube.com/watch?v=Fj7z66_qPh4
+- Video 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
+- Video 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
+- Video 18 — https://www.youtube.com/watch?v=AVIgQ6uxm0k
+- Video 35 — https://www.youtube.com/watch?v=Bs9d-46urGQ
+- Video 40 — https://www.youtube.com/watch?v=Z4PoTew9WVU
+- Video 49 — https://www.youtube.com/watch?v=fLkY9FSckfA
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -48,7 +48,7 @@ Kelima sila tercantum di Pembukaan UUD 1945 alinea keempat sebagai dasar negara.
 
 ### Butir pengamalan dan cara memakainya
 
-Soal SKD dan PKn masih memakai 45 butir pengamalan Pancasila: sila 1 tujuh butir, sila 2 sepuluh butir, sila 3 tujuh butir, sila 4 sepuluh butir, dan sila 5 sebelas butir. Catatan 05 menyebut TAP MPR 2003 dan bahwa pembicara kadang menyebut aturan itu dianggap tidak berlaku. [CEK: nomor TAP dan status keberlakuannya tidak dirinci.]
+Soal SKD dan PKn masih memakai 45 butir pengamalan Pancasila: sila 1 tujuh butir, sila 2 sepuluh butir, sila 3 tujuh butir, sila 4 sepuluh butir, dan sila 5 sebelas butir. Video 05 menyebut TAP MPR 2003 dan bahwa pembicara kadang menyebut aturan itu dianggap tidak berlaku. [CEK: nomor TAP dan status keberlakuannya tidak dirinci.]
 
 Butir pengamalan berguna untuk mengenali perilaku. Soal implementasi biasanya meminta Anda menentukan sila dari sebuah tindakan, kebijakan, atau dampak. Pembicara menekankan agar pertanyaan dibaca lebih dulu: apa yang ditanyakan, siapa subjeknya, dan apa kata kuncinya. Tindakan pejabat berbeda dari kebijakan yang dibuat; aksi protes mahasiswa berbeda dari kebijakan rektorat yang diprotes.
 
@@ -78,7 +78,7 @@ Toleransi tidak menghilangkan perbedaan dan tidak menyatukan agama. Ibadah tiap 
 
 Pelanggaran sila 1 antara lain mengganggu ibadah orang lain, melarang ibadah atau identitas keyakinan (misalnya larangan memakai jilbab), dan memaksa orang pindah agama. Konflik antarumat beragama menyentuh sila 1 sekaligus sila 3; konflik antardaerah atau antarsuku dan ras hanya menyentuh sila 3.
 
-Menurut pembicara, pemerintah tidak menghukum orang yang tidak salat, sedangkan orang yang mengganggu ibadah orang lain dapat dilaporkan dan dikenai sanksi. Catatan 06 juga menyebut orang ateis melanggar sila 1 dan warga diwajibkan memeluk agama yang disahkan pemerintah. [CEK: klaim terakhir adalah ucapan pembicara dan belum dicocokkan dengan peraturan.]
+Menurut pembicara, pemerintah tidak menghukum orang yang tidak salat, sedangkan orang yang mengganggu ibadah orang lain dapat dilaporkan dan dikenai sanksi. Video 06 juga menyebut orang ateis melanggar sila 1 dan warga diwajibkan memeluk agama yang disahkan pemerintah. [CEK: klaim terakhir adalah ucapan pembicara dan belum dicocokkan dengan peraturan.]
 
 ### Sila 2: Kemanusiaan yang adil dan beradab
 
@@ -107,7 +107,7 @@ Bantuan korban bencana secara personal dan dilandasi empati termasuk sila 2. Ban
 
 Contoh pengamalan sila 2: menolong nenek atau kakek menyeberang jalan, berbelasungkawa atas kematian keluarga teman, memberi kesaksian yang benar di persidangan, menolong teman yang dibully, donor darah, dan membantu korban bencana secara personal. Berani membela kebenaran dan keadilan tampak pada sikap tidak main hakim sendiri dan tidak menutupi kesalahan orang lain. Menjunjung tinggi kemanusiaan tampak pada sikap tidak membunuh atau melukai orang lain.
 
-Pelanggaran sila 2 antara lain bullying fisik atau verbal, menghina fisik, rasisme, main hakim sendiri, serta eksploitasi anak dan lansia. Eksploitasi anak dapat berbentuk mengajak anak mengemis, mengamen, atau live TikTok untuk mencari uang; eksploitasi lansia juga dapat terjadi lewat live TikTok. Catatan 35 mengarahkan ketidakjujuran yang disadari, seperti menyontek, ke sila 2. Pelanggaran norma susila, sopan santun, adab, dan moral masyarakat yang tidak terkait norma agama juga diarahkan ke sila 2, misalnya konten mandi lumpur demi donasi.
+Pelanggaran sila 2 antara lain bullying fisik atau verbal, menghina fisik, rasisme, main hakim sendiri, serta eksploitasi anak dan lansia. Eksploitasi anak dapat berbentuk mengajak anak mengemis, mengamen, atau live TikTok untuk mencari uang; eksploitasi lansia juga dapat terjadi lewat live TikTok. Video 35 mengarahkan ketidakjujuran yang disadari, seperti menyontek, ke sila 2. Pelanggaran norma susila, sopan santun, adab, dan moral masyarakat yang tidak terkait norma agama juga diarahkan ke sila 2, misalnya konten mandi lumpur demi donasi.
 
 Diskriminasi berdasarkan agama tanpa menyangkut ibadah, misalnya tidak diterima bekerja, termasuk sila 2. Larangan ibadah atau identitas keyakinan termasuk sila 1. Diskriminasi yang menyentuh harkat, derajat, dan martabat manusia, misalnya karena gender, termasuk sila 2. Diskriminasi tanpa penjelasan bidangnya dimaknai luas dan terkait HAM, jadi diarahkan ke sila 2.
 
@@ -143,7 +143,7 @@ Bhinneka Tunggal Ika lebih kepada sikap dan perilaku menghargai perbedaan. Integ
 
 Pelanggaran sila 3 antara lain separatisme, konflik SARA, provokasi yang memicu kerusuhan, isu SARA dalam kampanye, ujaran kebencian yang menimbulkan ketegangan antarkelompok, dan hoaks yang memecah masyarakat. Menghindari konflik dan mengamankan provokator juga diarahkan ke sila 3.
 
-Catatan 02 dan 04 mengarahkan pilihan gotong royong, kerja bakti, dan kekeluargaan ke sila 5 bila soal meminta satu sila, meskipun gotong royong juga mengandung dimensi persatuan.
+Video 02 dan 04 mengarahkan pilihan gotong royong, kerja bakti, dan kekeluargaan ke sila 5 bila soal meminta satu sila, meskipun gotong royong juga mengandung dimensi persatuan.
 
 ### Sila 4: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan
 
@@ -184,7 +184,7 @@ Penjabaran sila 5 dalam batang tubuh UUD 1945:
 
 - Pasal 23: APBN untuk kemakmuran rakyat; DPR bersama Presiden menyusun APBN, dengan tujuan utama kesejahteraan dan kemakmuran rakyat.
 - Pasal 27 ayat 2: tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan. Contoh turunannya: BPJS, KIP/Kartu Indonesia Pintar, bansos, dan MBG.
-- Pasal 31: hak mendapat pendidikan dan wajib belajar. Pembicara menyebut wajib belajar 12 tahun. [CEK: angka 12 tahun disebut dengan ragu di catatan 02.] Contoh turunannya: KIP dan pembangunan fasilitas sekolah di setiap daerah.
+- Pasal 31: hak mendapat pendidikan dan wajib belajar. Pembicara menyebut wajib belajar 12 tahun. [CEK: angka 12 tahun disebut dengan ragu di video 02.] Contoh turunannya: KIP dan pembangunan fasilitas sekolah di setiap daerah.
 - Pasal 33: prinsip ekonomi kekeluargaan dan kedaulatan sumber daya alam. Contohnya PDAM dan BBM subsidi melalui Pertamina.
 - Pasal 34: fakir miskin dan anak terlantar dipelihara negara. Contohnya bansos, PKH, dan MBG.
 
@@ -202,19 +202,19 @@ Butir pengamalan sila 5:
 10. Menghargai hasil karya orang lain.
 11. Melakukan kegiatan untuk mewujudkan kemajuan yang merata dan keadilan sosial.
 
-[CEK: penomoran butir 6 sampai 8 tidak jelas di catatan 02; pembicara juga menyebut "pemborosan" dan "pemerasan" bergantian.]
+[CEK: penomoran butir 6 sampai 8 tidak jelas di video 02; pembicara juga menyebut "pemborosan" dan "pemerasan" bergantian.]
 
-Gotong royong beririsan dengan sila 3. Dari gotong royong lahir persatuan. Kerja bakti membersihkan lingkungan termasuk sila 5. Koperasi dengan asas kekeluargaan dan kegotongroyongan juga termasuk sila 5. Bila pilihan sila 3 atau sila 5 diminta untuk gotong royong, catatan 02 mengarahkan pilihan ke sila 5.
+Gotong royong beririsan dengan sila 3. Dari gotong royong lahir persatuan. Kerja bakti membersihkan lingkungan termasuk sila 5. Koperasi dengan asas kekeluargaan dan kegotongroyongan juga termasuk sila 5. Bila pilihan sila 3 atau sila 5 diminta untuk gotong royong, video 02 mengarahkan pilihan ke sila 5.
 
 Contoh perilaku sila 5: guru menilai objektif tanpa melihat kekeluargaan atau kaya-miskin; ASN melayani publik tanpa membeda-bedakan; warga memakai fasilitas umum lalu ikut menjaganya; karyawan digaji dan bekerja sesuai kontrak; membayar pajak dikaitkan dengan fasilitas umum; menaati peraturan lalu lintas sebagai keseimbangan hak memakai jalan dan kewajiban menaati aturan; tidak memarkir mobil pribadi di badan jalan; tidak membeli barang bajakan; bekerja keras; belajar tekun; dan berprestasi untuk membanggakan Indonesia (yang terakhir diarahkan ke sila 3).
 
-Menghargai hasil karya orang lain tampak pada sikap tidak melakukan plagiat dan tidak memakai barang bajakan. Untuk kasus mencontek, catatan 02 memasukkannya ke butir menghargai hasil karya, sedangkan catatan 35 membedakan arah silanya menurut narasi. Rinciannya ada di bagian membedakan pelanggaran.
+Menghargai hasil karya orang lain tampak pada sikap tidak melakukan plagiat dan tidak memakai barang bajakan. Untuk kasus mencontek, video 02 memasukkannya ke butir menghargai hasil karya, sedangkan video 35 membedakan arah silanya menurut narasi. Rinciannya ada di bagian membedakan pelanggaran.
 
 Fungsi sosial hak milik: harta, kekayaan, atau jabatan tidak boleh dipakai untuk pemerasan. Korupsi, suap, dan pemakaian jabatan untuk keuntungan pribadi termasuk pelanggaran sila 5. Rentenir dengan bunga tinggi juga masuk pemerasan. Pamer harta atau flexing oleh pejabat dan istrinya melanggar sila 5 karena mencederai masyarakat, termasuk yang berada di bawah garis kemiskinan.
 
 Adil di sila 5 tidak selalu berarti sama. Porsi anggaran daerah disesuaikan dengan kebutuhan. Bansos diberikan kepada fakir miskin, anak terlantar, dan orang tidak mampu, bukan kepada kelompok tertentu yang berpengaruh. Fasilitas kesehatan gratis untuk semua warga tanpa pengecualian dinilai tidak mencerminkan keadilan; bantuan yang tepat adalah untuk yang kurang mampu, misalnya BPJS yang iurannya dibayari pemerintah. Pembangunan infrastruktur harus adil dan merata. Prioritas boleh ada, tetapi daerah lain tidak boleh ditinggalkan.
 
-Program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat dinilai paling pas untuk keadilan sosial. Pendidikan inklusif memberi kesempatan kepada semua peserta didik, termasuk yang berkebutuhan khusus dan yang berlatar belakang berbeda atau miskin, untuk mendapat pendidikan berkualitas. Catatan 40 mengaitkan gagasan ini dengan Taman Siswa Ki Hajar Dewantara.
+Program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat dinilai paling pas untuk keadilan sosial. Pendidikan inklusif memberi kesempatan kepada semua peserta didik, termasuk yang berkebutuhan khusus dan yang berlatar belakang berbeda atau miskin, untuk mendapat pendidikan berkualitas. Video 40 mengaitkan gagasan ini dengan Taman Siswa Ki Hajar Dewantara.
 
 Kesenjangan pembangunan di wilayah NKRI dapat memicu gerakan separatisme. Solusinya adalah pembangunan yang adil dan merata. Indonesia menganut desentralisasi, bukan sentralisasi. Menumpas gerakan separatis diarahkan ke sila 3, sedangkan akar masalah kesenjangannya terkait sila 5.
 
@@ -264,10 +264,10 @@ Pembicara menegaskan bahwa jawaban bergantung pada narasi utuh dan dampaknya. Ka
 | Bantuan korban bencana secara personal | Sila 2. |
 | Bantuan korban bencana oleh pemerintah atau program negara | Sila 5. |
 
-Dua catatan sumber yang perlu dibaca bersama:
+Dua video sumber yang perlu dibaca bersama:
 
-- Catatan 16 merangkum diskriminasi karena perbedaan agama sebagai sila 1, sedangkan catatan 35 membedakan berdasarkan ada tidaknya kaitan dengan ibadah. Untuk soal, periksa narasi: larangan ibadah atau identitas keyakinan diarahkan ke sila 1; diskriminasi agama di luar ibadah, misalnya dalam rekrutmen kerja, diarahkan ke sila 2. [CEK: dua catatan memakai penekanan berbeda.]
-- Catatan 02 memasukkan "tidak mencontek" ke butir menghargai hasil karya (sila 5), sedangkan catatan 35 mengarahkan menyontek karena tidak jujur ke sila 2. Catatan 35 juga menyebut protes karena penilaian tidak adil sebagai sila 5, melaporkan penyontek sebagai sila 2, serta plagiat dan lagu tanpa royalti sebagai sila 5. [CEK: arah sila untuk menyontek berubah mengikuti narasi dan antar-catatan.]
+- Video 16 merangkum diskriminasi karena perbedaan agama sebagai sila 1, sedangkan video 35 membedakan berdasarkan ada tidaknya kaitan dengan ibadah. Untuk soal, periksa narasi: larangan ibadah atau identitas keyakinan diarahkan ke sila 1; diskriminasi agama di luar ibadah, misalnya dalam rekrutmen kerja, diarahkan ke sila 2. [CEK: dua video memakai penekanan berbeda.]
+- Video 02 memasukkan "tidak mencontek" ke butir menghargai hasil karya (sila 5), sedangkan video 35 mengarahkan menyontek karena tidak jujur ke sila 2. Video 35 juga menyebut protes karena penilaian tidak adil sebagai sila 5, melaporkan penyontek sebagai sila 2, serta plagiat dan lagu tanpa royalti sebagai sila 5. [CEK: arah sila untuk menyontek berubah mengikuti narasi dan antar-video.]
 
 Pembicara juga menegaskan bahwa nilai Pancasila hanya lima: ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan. Tidak ada "nilai agama", "nilai kesopanan", atau "nilai susila" sebagai nilai Pancasila. Perilaku yang melanggar norma susila, sopan santun, adab, atau moral masyarakat dan tidak terkait agama diarahkan ke sila 2.
 
@@ -341,7 +341,7 @@ Jawaban: B. Memastikan setiap kebijakan pemerintah mengutamakan kesejahteraan be
 
 Pembahasan: Pilihan A adalah pengamalan sila 4 (kebebasan berpendapat). Pilihan B, C, D, dan E sama-sama bernuansa sila 2, tetapi soal meminta penerapan yang sesuai dengan konteks menjaga ketertiban dan keharmonisan. C kurang tepat karena hanya melindungi minoritas dan kelompok rentan, sedangkan yang dilindungi adalah hak semua warga. D lebih menekankan ketertiban dan belum menyentuh keharmonisan. E juga kurang tepat. B paling lengkap karena mencakup kebijakan apa pun tanpa diskriminasi. Diskriminasi tanpa penjelasan bidangnya dimaknai luas dan terkait HAM, sehingga diarahkan ke sila 2.
 
-(Sumber: catatan 35, soal 2)
+(Sumber: video 35, soal 2)
 
 ### Contoh soal 2
 
@@ -357,7 +357,7 @@ Jawaban: E. Mengajukan gugatan hasil pemilu ke MK
 
 Pembahasan: Demokrasi sila 4 harus berjalan berdasarkan hukum, peraturan, dan konstitusi. MK berwenang mengadili perselisihan hasil pemilu. Bukti kecurangan dilampirkan, lalu MK memutuskan ada atau tidak kecurangan. Pemilu ulang tidak boleh langsung dilakukan; pemilu ulang harus berdasarkan bukti kecurangan dan keputusan MK. Mengamankan provokator yang menimbulkan kerusuhan diarahkan ke sila 3. Menolak hasil pemilu dengan berat hati belum menunjukkan sikap tanggung jawab; menerima hasil pemilu harus dengan penuh tanggung jawab.
 
-(Sumber: catatan 03, soal 4)
+(Sumber: video 03, soal 4)
 
 ### Contoh soal 3
 
@@ -373,7 +373,7 @@ Jawaban: C. Memberikan jaminan kebutuhan dasar bagi kelompok rentan
 
 Pembahasan: Makanan adalah kebutuhan dasar. Anak sekolah, balita, dan ibu hamil adalah kelompok rentan sesuai narasi, dan program ini mencegah stunting. Pilihan B diarahkan ke sila 2 (HAM). Pilihan D salah karena program ini adalah pemenuhan kebutuhan dasar, bukan jaminan sosial. Pilihan E salah karena frasa yang dipakai adalah pemerataan pembangunan. Pilihan A sempat dinilai masih masuk, tetapi C lebih tepat.
 
-(Sumber: catatan 02, soal 5)
+(Sumber: video 02, soal 5)
 
 ## Latihan
 
@@ -429,11 +429,11 @@ E. Menciptakan lapangan kerja yang adil dan merata di seluruh wilayah Indonesia
 
 ## Kunci jawaban
 
-1. E — Melaksanakan musyawarah ulang sampai tercapai kesepakatan mufakat (catatan 03, soal 3)
-2. C — Menumbuhkan sikap yang mencerminkan semangat gotong royong (catatan 18, soal 3)
-3. C — Toleransi akan mempererat persaudaraan antar pemeluk agama (catatan 18, soal 6)
-4. D — Dedi memberikan bantuan modal usaha kepada temannya dengan bunga 0% (catatan 40, soal 3)
-5. B — Mengembangkan program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat (catatan 40, soal 4)
+1. E — Melaksanakan musyawarah ulang sampai tercapai kesepakatan mufakat (video 03, soal 3)
+2. C — Menumbuhkan sikap yang mencerminkan semangat gotong royong (video 18, soal 3)
+3. C — Toleransi akan mempererat persaudaraan antar pemeluk agama (video 18, soal 6)
+4. D — Dedi memberikan bantuan modal usaha kepada temannya dengan bunga 0% (video 40, soal 3)
+5. B — Mengembangkan program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat (video 40, soal 4)
 
 ## Rangkuman
 
@@ -443,7 +443,7 @@ E. Menciptakan lapangan kerja yang adil dan merata di seluruh wilayah Indonesia
 - Sila 3 menuntut kepentingan bangsa di atas pribadi dan golongan, rela berkorban, cinta tanah air, serta Bhinneka Tunggal Ika. Separatisme, konflik SARA, dan hoaks yang memecah masyarakat diarahkan ke sila 3.
 - Sila 4 menekankan musyawarah mufakat, voting sebagai cara terakhir, kedaulatan rakyat, dan perwakilan. Golput tidak melanggar hukum, tetapi sebagai pelanggaran nilai Pancasila diarahkan ke sila 4.
 - Keadilan sosial tidak berarti sama rata. Bansos diberikan kepada yang tidak mampu, fasilitas kesehatan gratis untuk semua warga dinilai tidak mencerminkan keadilan, dan kesenjangan pembangunan dapat memicu separatisme.
-- Banyak perilaku mengandung dua sila. Penentuan sila bergantung pada narasi utuh, subjek, dan dampak. Menyontek dan diskriminasi agama memiliki arah berbeda antarcatatan sehingga perlu dibaca konteksnya.
+- Banyak perilaku mengandung dua sila. Penentuan sila bergantung pada narasi utuh, subjek, dan dampak. Menyontek dan diskriminasi agama memiliki arah berbeda antarvideo sehingga perlu dibaca konteksnya.
 - Opsi "paling tepat" dipilih dengan mencocokkan pertanyaan, subjek, dan kata kunci. Jika semua opsi positif, pilih yang paling sesuai narasi atau yang merangkum opsi lain.
 
-Sumber catatan: 02, 03, 04, 05, 06, 07, 16, 18, 35, 40, 49.
+Sumber video: 02, 03, 04, 05, 06, 07, 16, 18, 35, 40, 49.

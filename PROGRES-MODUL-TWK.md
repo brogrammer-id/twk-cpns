@@ -9,6 +9,7 @@ Checkpoint: 31 Desember 2026. Status: **selesai**, belum di-commit. **Sisa bab: 
 - [x] `bab/` — `00-panduan.md` + `bab-01.md` s.d. `bab-07.md` (7 bab lengkap).
 - [x] Kredit video — tiap bab memuat nama Dedi R Ghazali, link video sumber, dan playlist; panduan memuat disclaimer modul tidak resmi. Izin tertulis belum ada.
 - [x] `modul.md` — gabungan panduan + 7 bab. 1.926 baris.
+- [x] Rujukan pembaca — `catatan NN` di bab diganti `video NN` agar cocok dengan daftar tautan di awal bab; panduan tidak lagi menyebut folder internal (`catatan/`, `subs/`, `cek.md`).
 - [x] `cek.md` — kunci bermasalah, hasil verifikasi, rekap `[CEK]`/`[REKONSTRUKSI]`.
 
 ## Status per tahap

@@ -1,18 +1,18 @@
 # Bab 6 — Integritas
 
-Sumber: catatan 10, 24, 25, 33, 41, 51, 57, 61, 62.
+Sumber: video 10, 24, 25, 33, 41, 51, 57, 61, 62.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 10 — https://www.youtube.com/watch?v=0-j0vNXfW_w
-- Catatan 24 — https://www.youtube.com/watch?v=AVkBQsP3vP0
-- Catatan 25 — https://www.youtube.com/watch?v=iT3j4Hzv0Ks
-- Catatan 33 — https://www.youtube.com/watch?v=Cvl4PL9ZUtU
-- Catatan 41 — https://www.youtube.com/watch?v=zAEgaQvtsQI
-- Catatan 44 — https://www.youtube.com/watch?v=Kcdn2zmYrjM
-- Catatan 51 — https://www.youtube.com/watch?v=ZXLzPxhhd80
-- Catatan 57 — https://www.youtube.com/watch?v=VMMV2VNyDJM
-- Catatan 61 — https://www.youtube.com/watch?v=nC8RDbto8Qo
-- Catatan 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
+- Video 10 — https://www.youtube.com/watch?v=0-j0vNXfW_w
+- Video 24 — https://www.youtube.com/watch?v=AVkBQsP3vP0
+- Video 25 — https://www.youtube.com/watch?v=iT3j4Hzv0Ks
+- Video 33 — https://www.youtube.com/watch?v=Cvl4PL9ZUtU
+- Video 41 — https://www.youtube.com/watch?v=zAEgaQvtsQI
+- Video 44 — https://www.youtube.com/watch?v=Kcdn2zmYrjM
+- Video 51 — https://www.youtube.com/watch?v=ZXLzPxhhd80
+- Video 57 — https://www.youtube.com/watch?v=VMMV2VNyDJM
+- Video 61 — https://www.youtube.com/watch?v=nC8RDbto8Qo
+- Video 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -45,7 +45,7 @@ Rumus menjawab soal integritas: hindari opsi yang hanya menguntungkan diri sendi
 
 ### Sembilan nilai integritas KPK
 
-Pembicara membagi sembilan nilai KPK ke dalam tiga kelompok: aspek inti (jujur, disiplin, tanggung jawab), etos kerja (mandiri, kerja keras, sederhana), dan sikap (berani, adil, peduli). [CEK: pembagian kelompok ini mengikuti catatan 33; pembicara menekankan tiap nilai punya penjabaran.]
+Pembicara membagi sembilan nilai KPK ke dalam tiga kelompok: aspek inti (jujur, disiplin, tanggung jawab), etos kerja (mandiri, kerja keras, sederhana), dan sikap (berani, adil, peduli). [CEK: pembagian kelompok ini mengikuti video 33; pembicara menekankan tiap nilai punya penjabaran.]
 
 1. Jujur: tidak bohong, tidak curang, tidak korupsi, berani menolak ketidakjujuran, dan transparan dalam penggunaan anggaran.
 2. Tanggung jawab: mengakui dan memperbaiki kesalahan, menyelesaikan pekerjaan sesuai standar, melaksanakan amanah, siap menanggung risiko.
@@ -57,7 +57,7 @@ Pembicara membagi sembilan nilai KPK ke dalam tiga kelompok: aspek inti (jujur, 
 8. Peduli: memperhatikan kesulitan orang lain, membantu dengan ikhlas tanpa pamrih.
 9. Adil: tidak diskriminatif, memihak kebenaran, menegakkan supremasi hukum.
 
-Sikap integritas juga bisa dikaitkan dengan Pancasila. Catatan 41 menyebut sila pertama dengan agama, sila kedua dengan hukum dan HAM, sila ketiga dengan persatuan, sila keempat dengan politik dan musyawarah, serta sila kelima dengan keadilan sosial. Contohnya, berani membela rekan yang tidak bersalah selaras dengan sila kedua. Konsisten menjalankan hasil musyawarah dan peraturan mengarah ke sila keempat. Hidup sederhana mengarah ke sila kelima.
+Sikap integritas juga bisa dikaitkan dengan Pancasila. Video 41 menyebut sila pertama dengan agama, sila kedua dengan hukum dan HAM, sila ketiga dengan persatuan, sila keempat dengan politik dan musyawarah, serta sila kelima dengan keadilan sosial. Contohnya, berani membela rekan yang tidak bersalah selaras dengan sila kedua. Konsisten menjalankan hasil musyawarah dan peraturan mengarah ke sila keempat. Hidup sederhana mengarah ke sila kelima.
 
 ### Internalisasi, pencegahan, dan penindakan
 
@@ -65,15 +65,15 @@ KPK memberantas korupsi melalui tiga jalur: pendidikan, pencegahan, dan penindak
 
 Pencegahan adalah memperbaiki sistem agar korupsi tidak terjadi. Contohnya aturan larangan menerima hadiah, pengawasan ketat, sistem pelaporan, layanan digital, dan laporan LHKPN. Penindakan adalah penyelidikan, penyidikan, penuntutan, dan penangkapan terhadap korupsi yang sudah terjadi. [CEK: transkrip menyebut istilah "lkhpn"; kemungkinan LHKPN.]
 
-Soal yang menanyakan "penguatan integritas" atau "internalisasi" dijawab dengan pendidikan atau diskusi nilai. Soal yang menanyakan "pencegahan" dijawab dengan aturan, pengawasan, atau sistem pelaporan. Perekrutan berdasarkan rekam jejak bersih sebelumnya bukan internalisasi; pembicara justru menyebutnya diskriminasi. [CEK: penilaian pembicara di catatan 25.]
+Soal yang menanyakan "penguatan integritas" atau "internalisasi" dijawab dengan pendidikan atau diskusi nilai. Soal yang menanyakan "pencegahan" dijawab dengan aturan, pengawasan, atau sistem pelaporan. Perekrutan berdasarkan rekam jejak bersih sebelumnya bukan internalisasi; pembicara justru menyebutnya diskriminasi. [CEK: penilaian pembicara di video 25.]
 
 ### Integritas dalam peristiwa dan tokoh bangsa
 
 - Sumpah jabatan presiden menekankan tanggung jawab moral dan hukum untuk menjalankan amanah sesuai konstitusi. Janji dalam sumpah bukan janji kampanye.
 - Soekarno: keteguhan memperjuangkan kemerdekaan tanpa kompromi dengan penjajah menunjukkan komitmen tinggi, yang mencakup keberanian, kejujuran, dan tanggung jawab.
-- Muhammad Hatta: berjanji tidak menikah sebelum Indonesia merdeka. Ia menikah dengan Rahmi Rahim pada 18 November 1945, tiga bulan setelah proklamasi. Maharnya buku "Alam Pikiran Yunani" yang ditulis selama pembuangan di Bandaneira. [CEK: detail tanggal dan nama mengikuti catatan 10.]
+- Muhammad Hatta: berjanji tidak menikah sebelum Indonesia merdeka. Ia menikah dengan Rahmi Rahim pada 18 November 1945, tiga bulan setelah proklamasi. Maharnya buku "Alam Pikiran Yunani" yang ditulis selama pembuangan di Bandaneira. [CEK: detail tanggal dan nama mengikuti video 10.]
 - Sutan Syahrir: berkomitmen agar kemerdekaan segera diproklamasikan dan mendesak golongan tua. Sikap ini mencerminkan komitmen dan disiplin.
-- Moh. Husni Tamrin: disebut pembicara sebagai contoh integritas tokoh sejarah; ia mengutamakan kepentingan bangsa. [CEK: rincian cerita tidak terdengar lengkap di catatan 44.]
+- Moh. Husni Tamrin: disebut pembicara sebagai contoh integritas tokoh sejarah; ia mengutamakan kepentingan bangsa. [CEK: rincian cerita tidak terdengar lengkap di video 44.]
 - Syafruddin: sebagai Menteri Keuangan ia membuat "gunting Syafruddin", kebijakan memotong nilai uang menjadi setengahnya. Kebijakan itu rahasia, termasuk dari istrinya, Tengku Halimah. Sikap yang diteladani: memegang rahasia jabatan dan negara serta mendahulukan kepentingan negara di atas kepentingan pribadi.
 - Ki Hajar Dewantoro: mendirikan Taman Siswa pada 3 Juli 1922 untuk mengangkat derajat pribumi. Sikapnya: peduli pada pendidikan. Ketika mengkritik ketidakadilan pemerintah kolonial lewat tulisan, ia berani menanggung risiko dibuang ke Belanda. Keberaniannya terlihat karena risiko itu ada dalam narasi.
 - Bandung Lautan Api, 23 Maret 1946: penduduk diungsikan, bangunan penting dibakar agar Sekutu dan tentara NICA/Belanda tidak bisa memakainya sebagai markas. Sikap yang ditonjolkan: kerelaan dan semangat juang mempertahankan kemerdekaan.
@@ -110,7 +110,7 @@ Jawaban: C. Tanggung jawab moral dan hukum dalam menjalankan amanah sesuai denga
 
 Pembahasan: Sumpah jabatan berkaitan dengan komitmen dan tanggung jawab, bukan kejujuran secara umum. Opsi B keliru karena yang dijanjikan adalah menjalankan konstitusi, bukan program kampanye. Opsi E salah karena kesetiaan seharusnya kepada konstitusi. Antara A dan C, C paling tepat: tanggung jawab moral kepada rakyat dan tanggung jawab hukum kepada konstitusi.
 
-(Sumber: catatan 33, soal 3)
+(Sumber: video 33, soal 3)
 
 ### Contoh soal 2
 
@@ -125,7 +125,7 @@ Jawaban: E. Memprioritaskan kepentingan negara di atas kepentingan pribadi meski
 
 Pembahasan: Opsi B dan C jelas salah. Opsi D salah karena transparansi berarti keterbukaan, sedangkan narasinya rahasia jabatan. Opsi A dan E sama-sama menunjukkan tanggung jawab, tetapi E lebih sesuai dengan narasi: menyembunyikan kebijakan dari istri demi kepentingan negara.
 
-(Sumber: catatan 33, soal 6)
+(Sumber: video 33, soal 6)
 
 ### Contoh soal 3
 
@@ -140,7 +140,7 @@ Jawaban: C. Memberikan hadiah kepada dosen saat sidang skripsi agar mendapat nil
 
 Pembahasan: Soal meminta contoh yang bukan integritas. Opsi A menunjukkan kejujuran. Opsi B menunjukkan guru menolak hadiah. Opsi D dan E termasuk pendidikan antikorupsi dan pendidikan karakter. Opsi C justru tidak jujur karena memberi hadiah agar mendapat kemudahan nilai.
 
-(Sumber: catatan 62, soal 5)
+(Sumber: video 62, soal 5)
 
 ## Latihan
 
@@ -153,7 +153,7 @@ C. Haji Agus Salim yang menghargai penawaran R.A. Kartini meskipun memilih tidak
 D. R.A. Kartini yang dengan tulus menawarkan beasiswa kepada sahabatnya tanpa memikirkan manfaat pribadi, mencerminkan nilai kepedulian sosial
 E. Kedua tokoh yang menunjukkan komitmen terhadap prinsip-prinsip pendidikan dan keadilan sosial dengan cara masing-masing meskipun hasilnya berbeda
 
-(Sumber: catatan 33, soal 7)
+(Sumber: video 33, soal 7)
 
 ### 2.
 
@@ -164,7 +164,7 @@ C. Seorang pejabat harus mendahulukan kepentingan bangsa dan negara di atas sega
 D. Seorang pejabat harus menjaga rahasia jabatan dan negara
 E. Seorang pejabat hendaknya mendahulukan kepentingan rakyat di atas kepentingan pribadi
 
-(Sumber: catatan 41, soal 2)
+(Sumber: video 41, soal 2)
 
 ### 3.
 
@@ -175,7 +175,7 @@ C. Kepedulian tinggi dalam mempertahankan kemerdekaan
 D. Kerelaan dan semangat juang dalam mempertahankan kemerdekaan
 E. Kesetiaan kepada bangsa dan negara di atas segalanya
 
-(Sumber: catatan 41, soal 3)
+(Sumber: video 41, soal 3)
 
 ### 4.
 
@@ -186,7 +186,7 @@ C. Sikap tegas Ki Hajar Dewantoro terhadap ketidakadilan Belanda kepada rakyat p
 D. Tegas dan mantap menyuarakan keadilan serta kebenaran meskipun tahu risiko yang akan didapatkan
 E. Kejujuran dalam menulis sebagai bentuk perlawanan terhadap penjajah
 
-(Sumber: catatan 57, soal 5)
+(Sumber: video 57, soal 5)
 
 ### 5.
 
@@ -197,7 +197,7 @@ C. Mengadakan sesi diskusi rutin untuk membahas etika dan nilai-nilai kejujuran 
 D. Menerapkan sistem pelaporan
 E. Mengutamakan perekrutan karyawan dalam latar belakang yang memiliki rekam jejak bersih dalam pekerjaan sebelumnya
 
-(Sumber: catatan 25, soal 7)
+(Sumber: video 25, soal 7)
 
 ### 6.
 
@@ -208,7 +208,7 @@ C. Soekarno senantiasa menunjukkan sikap tegas dalam menghadapi tantangan politi
 D. Soekarno sering berkolaborasi dengan berbagai pihak untuk mencari solusi terbaik bagi masalah bangsa
 E. Soekarno selalu mendorong semangat persatuan dan kesatuan bangsa dalam setiap pidatonya, menginspirasi rakyat untuk bersatu
 
-(Sumber: catatan 24, soal 3)
+(Sumber: video 24, soal 3)
 
 ### 7.
 
@@ -219,17 +219,17 @@ C. Meminta maaf kepada kliennya dan berjanji akan dengan segera menyelesaikan pr
 D. Memanggil Rinto dan mencari tahu alasan Rinto belum menyelesaikan proyek dan meminta Rinto untuk meminta maaf
 E. Meminta Rinto untuk meminta maaf kepada klien dan memintanya untuk segera menyelesaikan proyek tersebut
 
-(Sumber: catatan 61, soal 10)
+(Sumber: video 61, soal 10)
 
 ## Kunci jawaban
 
-1. B — Sikap Haji Agus Salim yang mengedepankan prinsip bahwa pendidikan harus diperoleh melalui usaha sendiri meskipun harus menolak bantuan dari sahabat (catatan 33, soal 7)
-2. D — Seorang pejabat harus menjaga rahasia jabatan dan negara (catatan 41, soal 2)
-3. D — Kerelaan dan semangat juang dalam mempertahankan kemerdekaan (catatan 41, soal 3)
-4. D — Tegas dan mantap menyuarakan keadilan serta kebenaran meskipun tahu risiko yang akan didapatkan (catatan 57, soal 5)
-5. C — Mengadakan sesi diskusi rutin untuk membahas etika dan nilai-nilai kejujuran di lingkungan kerja (catatan 25, soal 7)
-6. B — Soekarno dikenal karena keteguhannya dalam memperjuangkan kemerdekaan Indonesia tanpa kompromi dengan penjajah (catatan 24, soal 3)
-7. C — Meminta maaf kepada kliennya dan berjanji akan dengan segera menyelesaikan proyek tersebut serta menegur Rinto atas kesalahannya (catatan 61, soal 10)
+1. B — Sikap Haji Agus Salim yang mengedepankan prinsip bahwa pendidikan harus diperoleh melalui usaha sendiri meskipun harus menolak bantuan dari sahabat (video 33, soal 7)
+2. D — Seorang pejabat harus menjaga rahasia jabatan dan negara (video 41, soal 2)
+3. D — Kerelaan dan semangat juang dalam mempertahankan kemerdekaan (video 41, soal 3)
+4. D — Tegas dan mantap menyuarakan keadilan serta kebenaran meskipun tahu risiko yang akan didapatkan (video 57, soal 5)
+5. C — Mengadakan sesi diskusi rutin untuk membahas etika dan nilai-nilai kejujuran di lingkungan kerja (video 25, soal 7)
+6. B — Soekarno dikenal karena keteguhannya dalam memperjuangkan kemerdekaan Indonesia tanpa kompromi dengan penjajah (video 24, soal 3)
+7. C — Meminta maaf kepada kliennya dan berjanji akan dengan segera menyelesaikan proyek tersebut serta menegur Rinto atas kesalahannya (video 61, soal 10)
 
 ## Rangkuman
 

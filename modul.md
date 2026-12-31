@@ -2,11 +2,11 @@
 
 ## Tentang modul ini
 
-Modul ini disusun dari 63 transkrip video latihan TWK di folder `subs/`. Teks aslinya adalah takarir otomatis YouTube, jadi ejaan, istilah, dan batas antarkalimat kadang keliru. Catatan mentah per video ada di folder `catatan/`.
+Modul ini disusun dari 63 transkrip video latihan TWK. Teks aslinya adalah takarir otomatis YouTube, jadi ejaan, istilah, dan batas antarkalimat kadang keliru.
 
 Video aslinya dibuat oleh Dedi R Ghazali. Setiap bab mencantumkan tautan langsung ke video sumber yang menjadi bahan catatannya. Playlist lengkap: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V. Modul ini disusun mandiri sebagai catatan belajar, bukan produk resmi Dedi R Ghazali. Pembahasan lengkap ada di video aslinya.
 
-Isi modul dikelompokkan menjadi tujuh bab. Setiap bab memuat tujuan, materi, contoh soal dan pembahasan, latihan, kunci jawaban, serta rangkuman. Penulis tidak menambahkan fakta di luar transkrip. Bagian yang meragukan ditandai `[CEK]`, sedangkan soal atau opsi yang disusun ulang dari pembahasan ditandai `[REKONSTRUKSI]`. Soal dengan tanda tersebut tidak dipakai sebagai latihan. Daftar lengkapnya ada di `cek.md`.
+Isi modul dikelompokkan menjadi tujuh bab. Setiap bab memuat tujuan, materi, contoh soal dan pembahasan, latihan, kunci jawaban, serta rangkuman. Penulis tidak menambahkan fakta di luar transkrip. Bagian yang meragukan ditandai `[CEK]`, sedangkan soal atau opsi yang disusun ulang dari pembahasan ditandai `[REKONSTRUKSI]`. Soal dengan tanda tersebut tidak dipakai sebagai latihan.
 
 Modul ini bukan materi resmi. Beberapa konsep berasal dari ucapan pembicara dan belum dicocokkan dengan peraturan atau buku rujukan. Sebelum memakai angka, pasal, atau kunci yang ditandai `[CEK]`, periksa ke sumber resmi.
 
@@ -44,24 +44,24 @@ Saat membaca soal, tandai dua hal: topik yang ditanyakan dan subjek pertanyaanny
 
 ## Bantuan dan sumber catatan
 
-Setiap bab mencantumkan nomor catatan yang menjadi sumber. Untuk melihat ucapan pembicara, buka file `catatan/NN.md` dan file transkrip di `subs/`. Bagian yang belum jelas dicantumkan di `cek.md`.
+Setiap bab mencantumkan daftar video sumber beserta tautannya. Untuk melihat ucapan pembicara, tonton video aslinya melalui tautan tersebut. Bagian yang belum jelas ditandai `[CEK]`.
 
 # Bab 1 — Pancasila: kedudukan, fungsi, dan sejarah perumusan
 
-Sumber: catatan 01, 22, 34, 37, 42, 43, 44, 54, 60, 64; catatan 16 untuk bagian PPKI dan Piagam Jakarta.
+Sumber: video 01, 22, 34, 37, 42, 43, 44, 54, 60, 64; video 16 untuk bagian PPKI dan Piagam Jakarta.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 01 — https://www.youtube.com/watch?v=WechJ_mWqNQ
-- Catatan 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
-- Catatan 22 — https://www.youtube.com/watch?v=4qv9amJfQFM
-- Catatan 34 — https://www.youtube.com/watch?v=8tWyO0w8Dp0
-- Catatan 37 — https://www.youtube.com/watch?v=gukEXoLuHFM
-- Catatan 42 — https://www.youtube.com/watch?v=6TAd1Z4uK_g
-- Catatan 43 — https://www.youtube.com/watch?v=Tk1hSSWCz7Q
-- Catatan 44 — https://www.youtube.com/watch?v=Kcdn2zmYrjM
-- Catatan 54 — https://www.youtube.com/watch?v=RZG1yM8h2fA
-- Catatan 60 — https://www.youtube.com/watch?v=wOp3yOrZS2g
-- Catatan 64 — https://www.youtube.com/watch?v=HRl4OBGQYwQ
+- Video 01 — https://www.youtube.com/watch?v=WechJ_mWqNQ
+- Video 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
+- Video 22 — https://www.youtube.com/watch?v=4qv9amJfQFM
+- Video 34 — https://www.youtube.com/watch?v=8tWyO0w8Dp0
+- Video 37 — https://www.youtube.com/watch?v=gukEXoLuHFM
+- Video 42 — https://www.youtube.com/watch?v=6TAd1Z4uK_g
+- Video 43 — https://www.youtube.com/watch?v=Tk1hSSWCz7Q
+- Video 44 — https://www.youtube.com/watch?v=Kcdn2zmYrjM
+- Video 54 — https://www.youtube.com/watch?v=RZG1yM8h2fA
+- Video 60 — https://www.youtube.com/watch?v=wOp3yOrZS2g
+- Video 64 — https://www.youtube.com/watch?v=HRl4OBGQYwQ
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -80,106 +80,106 @@ Modul belajar tidak resmi; pembahasan lengkap ada di video aslinya.
 
 ### Kedudukan dan fungsi Pancasila
 
-Pancasila muncul dalam beberapa kedudukan. Kata kunci pada soal biasanya menunjuk salah satu kedudukan itu. Catatan 64 menyebut enam kedudukan dan fungsi berikut.
+Pancasila muncul dalam beberapa kedudukan. Kata kunci pada soal biasanya menunjuk salah satu kedudukan itu. Video 64 menyebut enam kedudukan dan fungsi berikut.
 
-- Pandangan hidup, pedoman hidup, atau falsafah. Pancasila merupakan kristalisasi pengalaman hidup dalam sejarah panjang bangsa Indonesia dan menjadi way of life. Catatan 37 menambahkan bahwa nilai ketuhanan sampai keadilan dijadikan pedoman menjalani kehidupan berbangsa, bernegara, dan bermasyarakat.
+- Pandangan hidup, pedoman hidup, atau falsafah. Pancasila merupakan kristalisasi pengalaman hidup dalam sejarah panjang bangsa Indonesia dan menjadi way of life. Video 37 menambahkan bahwa nilai ketuhanan sampai keadilan dijadikan pedoman menjalani kehidupan berbangsa, bernegara, dan bermasyarakat.
 - Dasar negara. Pancasila berisi nilai dan norma yang dipakai untuk penyelenggaraan negara. Uraiannya ada di bagian tersendiri.
 - Ideologi nasional atau cita-cita bangsa. Pancasila menjadi pedoman cara berpikir masyarakat Indonesia untuk mencapai cita-cita luhur bangsa. Cita-cita itu ada di alinea keempat Pembukaan UUD 1945.
 - Perjanjian luhur. Pancasila merupakan kesepakatan seluruh rakyat yang dijadikan dasar negara oleh founding father sesuai cita-cita dan sejarah luhur leluhur bangsa.
-- Kepribadian bangsa. Pancasila tercermin dalam sikap mental dan perilaku sehari-hari. Catatan 01 menyebut kepribadian sebagai ciri khas yang membedakan bangsa Indonesia dengan bangsa lain.
-- Sumber dari segala sumber hukum. Pancasila menjadi sumber produk hukum di Indonesia. UUD 1945, GBHN, KUHP, KUHAP, dan peraturan lain merupakan penjabaran Pancasila. Catatan 64 memakai istilah "produk hukum tertinggi" untuk kedudukan ini [CEK: istilah itu perlu dicek karena Pancasila berkedudukan sebagai sumber hukum].
+- Kepribadian bangsa. Pancasila tercermin dalam sikap mental dan perilaku sehari-hari. Video 01 menyebut kepribadian sebagai ciri khas yang membedakan bangsa Indonesia dengan bangsa lain.
+- Sumber dari segala sumber hukum. Pancasila menjadi sumber produk hukum di Indonesia. UUD 1945, GBHN, KUHP, KUHAP, dan peraturan lain merupakan penjabaran Pancasila. Video 64 memakai istilah "produk hukum tertinggi" untuk kedudukan ini [CEK: istilah itu perlu dicek karena Pancasila berkedudukan sebagai sumber hukum].
 
-Catatan 37, 01, dan 60 menyebut fungsi lain.
+Video 37, 01, dan 60 menyebut fungsi lain.
 
-- Pemersatu bangsa dan negara (catatan 37) dan alat pemersatu di tengah keberagaman (catatan 01).
+- Pemersatu bangsa dan negara (video 37) dan alat pemersatu di tengah keberagaman (video 01).
 - Paradigma pembangunan. Pembangunan nasional menempatkan Pancasila sebagai landasan, acuan, metode, nilai, dan tujuan. Konsekuensinya, pembangunan dilaksanakan dengan dasar nilai-nilai Pancasila: memperhatikan nilai ketuhanan/moral/etik; kemanusiaan dan HAM; persatuan (dilaksanakan bersama seluruh masyarakat); kerakyatan (kesejahteraan rakyat); keadilan sosial.
-- Moral pembangunan nasional. Nilai luhur Pancasila menjadi tolok ukur dalam perencanaan, pengorganisasian, pelaksanaan, pengawasan, dan evaluasi pembangunan. Catatan 60 membedakan moral pembangunan sebagai tolok ukur dan paradigma pembangunan sebagai acuan, landasan, dan dasar.
+- Moral pembangunan nasional. Nilai luhur Pancasila menjadi tolok ukur dalam perencanaan, pengorganisasian, pelaksanaan, pengawasan, dan evaluasi pembangunan. Video 60 membedakan moral pembangunan sebagai tolok ukur dan paradigma pembangunan sebagai acuan, landasan, dan dasar.
 
 ### Pancasila sebagai dasar negara
 
-Pancasila sebagai dasar negara dikaitkan dengan beberapa istilah: landasan filosofis; staat fundamental norm (norma dasar); dasar pembentukan undang-undang; dasar penyelenggaraan negara; sumber dari segala sumber hukum; dan cita-cita hukum (catatan 01).
+Pancasila sebagai dasar negara dikaitkan dengan beberapa istilah: landasan filosofis; staat fundamental norm (norma dasar); dasar pembentukan undang-undang; dasar penyelenggaraan negara; sumber dari segala sumber hukum; dan cita-cita hukum (video 01).
 
-Dalam merancang undang-undang, DPR bersama pemerintah/Presiden merumuskan RUU melalui musyawarah. RUU itu harus berpedoman pada Pancasila sebagai landasan filosofis (catatan 01). Setiap undang-undang dan setiap pasalnya tidak boleh bertentangan dengan Pancasila (catatan 22).
+Dalam merancang undang-undang, DPR bersama pemerintah/Presiden merumuskan RUU melalui musyawarah. RUU itu harus berpedoman pada Pancasila sebagai landasan filosofis (video 01). Setiap undang-undang dan setiap pasalnya tidak boleh bertentangan dengan Pancasila (video 22).
 
-Dasar negara hanya satu, yaitu Pancasila. UUD 1945 adalah konstitusi (catatan 37). Catatan 34 sempat menyebut UUD 1945 juga dapat disebut dasar negara. Catatan yang sama menyebut Pancasila sebagai dasar negara yang dijabarkan di UUD 1945 [CEK: terdapat perbedaan penekanan antara catatan 34 dan 37 tentang penyebutan UUD 1945 sebagai dasar negara].
+Dasar negara hanya satu, yaitu Pancasila. UUD 1945 adalah konstitusi (video 37). Video 34 sempat menyebut UUD 1945 juga dapat disebut dasar negara. Video yang sama menyebut Pancasila sebagai dasar negara yang dijabarkan di UUD 1945 [CEK: terdapat perbedaan penekanan antara video 34 dan 37 tentang penyebutan UUD 1945 sebagai dasar negara].
 
 ### Pancasila sebagai ideologi terbuka
 
-Catatan 01 menyebut penanda Pancasila sebagai ideologi negara: ideologi terbuka (dimensi realitas dan fleksibilitas), filter budaya atau ideologi dari luar, alat pemersatu di tengah keberagaman, serta visi, arah, tujuan, pedoman, dan cita-cita bangsa. Pedoman dan tujuan itu juga menjadi pedoman dan tujuan pembangunan nasional.
+Video 01 menyebut penanda Pancasila sebagai ideologi negara: ideologi terbuka (dimensi realitas dan fleksibilitas), filter budaya atau ideologi dari luar, alat pemersatu di tengah keberagaman, serta visi, arah, tujuan, pedoman, dan cita-cita bangsa. Pedoman dan tujuan itu juga menjadi pedoman dan tujuan pembangunan nasional.
 
-Pancasila sebagai ideologi terbuka berarti Pancasila mampu berinteraksi secara dinamis dengan perkembangan zaman, globalisasi, dan kehidupan masyarakat. Nilai moral, etika, dan norma Pancasila sudah melekat di masyarakat bahkan sebelum Indonesia merdeka. Pancasila bersifat luwes; jati dirinya tetap terjaga. Alasan utamanya, kehidupan masyarakat terus berkembang mengikuti zaman dan globalisasi (catatan 60). Kata kunci "ideologi terbuka" adalah dinamis dan tidak kaku.
+Pancasila sebagai ideologi terbuka berarti Pancasila mampu berinteraksi secara dinamis dengan perkembangan zaman, globalisasi, dan kehidupan masyarakat. Nilai moral, etika, dan norma Pancasila sudah melekat di masyarakat bahkan sebelum Indonesia merdeka. Pancasila bersifat luwes; jati dirinya tetap terjaga. Alasan utamanya, kehidupan masyarakat terus berkembang mengikuti zaman dan globalisasi (video 60). Kata kunci "ideologi terbuka" adalah dinamis dan tidak kaku.
 
-Filter budaya memakai ukuran kesesuaian dengan nilai Pancasila. Pertimbangan "berguna atau tidak" tidak menjadi dasarnya. Budaya atau ideologi asing yang bertentangan dengan Pancasila tetap ditolak walaupun membawa dampak positif (catatan 01).
+Filter budaya memakai ukuran kesesuaian dengan nilai Pancasila. Pertimbangan "berguna atau tidak" tidak menjadi dasarnya. Budaya atau ideologi asing yang bertentangan dengan Pancasila tetap ditolak walaupun membawa dampak positif (video 01).
 
-Menurut catatan 34, nilai persatuan dan keadilan sosial dipakai untuk menilai persoalan zaman, antara lain penyebaran misinformasi dan konflik sosial di media sosial.
+Menurut video 34, nilai persatuan dan keadilan sosial dipakai untuk menilai persoalan zaman, antara lain penyebaran misinformasi dan konflik sosial di media sosial.
 
-Soal sering meminta peserta membedakan dasar negara dan ideologi negara. Proses pembuatan undang-undang yang merujuk Pancasila menunjukkan kedudukan sebagai dasar negara. Undang-undang atau program yang tujuannya mensejahterakan dan memakmurkan rakyat menunjukkan fungsi ideologi negara. Catatan 01 merangkum dasar negara sebagai proses dan sumber hukum, sedangkan ideologi negara sebagai tujuan, arah, pemersatu, dan filter.
+Soal sering meminta peserta membedakan dasar negara dan ideologi negara. Proses pembuatan undang-undang yang merujuk Pancasila menunjukkan kedudukan sebagai dasar negara. Undang-undang atau program yang tujuannya mensejahterakan dan memakmurkan rakyat menunjukkan fungsi ideologi negara. Video 01 merangkum dasar negara sebagai proses dan sumber hukum, sedangkan ideologi negara sebagai tujuan, arah, pemersatu, dan filter.
 
 ### Sejarah perumusan: BPUPKI, PPKI, dan Piagam Jakarta
 
-Perumusan Pancasila berlangsung dalam perbedaan pandangan yang tajam di antara golongan sekuler, sosialis, dan agama. Pancasila akhirnya dipilih sebagai dasar dan ideologi negara. Catatan 01 menyebut alasan Pancasila dapat diterima semua golongan: digali dari kepribadian dan nilai luhur bangsa; menjadi jalan tengah atau titik temu antargolongan; bersifat inklusif dan integratif; menempatkan persatuan nasional; dan menjadi penyatu paham yang ada. Contohnya, gotong royong mewakili nilai sosialis dan keyakinan adanya Tuhan mewakili nilai agama.
+Perumusan Pancasila berlangsung dalam perbedaan pandangan yang tajam di antara golongan sekuler, sosialis, dan agama. Pancasila akhirnya dipilih sebagai dasar dan ideologi negara. Video 01 menyebut alasan Pancasila dapat diterima semua golongan: digali dari kepribadian dan nilai luhur bangsa; menjadi jalan tengah atau titik temu antargolongan; bersifat inklusif dan integratif; menempatkan persatuan nasional; dan menjadi penyatu paham yang ada. Contohnya, gotong royong mewakili nilai sosialis dan keyakinan adanya Tuhan mewakili nilai agama.
 
-Catatan 16 menyebut BPUPKI dibentuk pada 1945 untuk merumuskan dasar negara. Catatan 34 menambahkan bahwa dalam sidang BPUPKI ada dua hal yang dirumuskan: dasar negara dan UUD. Salah satu perdebatan besar di BPUPKI adalah bentuk pemerintahan; seiring waktu demokrasi menjadi pilihan. Soekarno dalam sidang BPUPKI menyebut Pancasila yang terdiri atas lima sila dapat diperas menjadi satu sila, yaitu gotong royong. Gotong royong berarti kebersamaan, kekeluargaan, dan usaha bersama mencapai tujuan yang sama. Catatan 34 menyebut gotong royong sebagai tradisi lokal Indonesia. Tujuan nasional ada empat dan termuat di alinea keempat Pembukaan UUD 1945.
+Video 16 menyebut BPUPKI dibentuk pada 1945 untuk merumuskan dasar negara. Video 34 menambahkan bahwa dalam sidang BPUPKI ada dua hal yang dirumuskan: dasar negara dan UUD. Salah satu perdebatan besar di BPUPKI adalah bentuk pemerintahan; seiring waktu demokrasi menjadi pilihan. Soekarno dalam sidang BPUPKI menyebut Pancasila yang terdiri atas lima sila dapat diperas menjadi satu sila, yaitu gotong royong. Gotong royong berarti kebersamaan, kekeluargaan, dan usaha bersama mencapai tujuan yang sama. Video 34 menyebut gotong royong sebagai tradisi lokal Indonesia. Tujuan nasional ada empat dan termuat di alinea keempat Pembukaan UUD 1945.
 
-Peristiwa yang sering diangkat dari masa perumusan adalah perubahan sila pertama dalam Piagam Jakarta, dari "kewajiban menjalankan syariat Islam" menjadi "Ketuhanan Yang Maha Esa". Catatan 44 menyebut alasan yang dicatat: ketidaksetujuan saudara-saudara di wilayah timur yang beragama nonmuslim. Perbedaan tidak bisa diseragamkan; perbedaan bisa disatukan, tetapi tidak disamakan. Yang diutamakan adalah kepentingan bangsa dan negara, di atas kepentingan pribadi, golongan, atau kelompok.
+Peristiwa yang sering diangkat dari masa perumusan adalah perubahan sila pertama dalam Piagam Jakarta, dari "kewajiban menjalankan syariat Islam" menjadi "Ketuhanan Yang Maha Esa". Video 44 menyebut alasan yang dicatat: ketidaksetujuan saudara-saudara di wilayah timur yang beragama nonmuslim. Perbedaan tidak bisa diseragamkan; perbedaan bisa disatukan, tetapi tidak disamakan. Yang diutamakan adalah kepentingan bangsa dan negara, di atas kepentingan pribadi, golongan, atau kelompok.
 
-Catatan 44 menekankan bahwa perumusan Pancasila mengedepankan persatuan dan musyawarah mufakat. Catatan 16 membedakan dua narasi. Narasi sidang PPKI pada 18 Agustus yang menetapkan UUD 1945 menonjolkan nilai musyawarah. Narasi Piagam Jakarta yang memuat perubahan sila pertama menonjolkan semangat persatuan dan kesatuan.
+Video 44 menekankan bahwa perumusan Pancasila mengedepankan persatuan dan musyawarah mufakat. Video 16 membedakan dua narasi. Narasi sidang PPKI pada 18 Agustus yang menetapkan UUD 1945 menonjolkan nilai musyawarah. Narasi Piagam Jakarta yang memuat perubahan sila pertama menonjolkan semangat persatuan dan kesatuan.
 
-Catatan 43 menyebut Soekarno, Muhammad Hatta, dan Muhammad Yamin menunjukkan sikap kebersamaan dan musyawarah saat menyusun dasar negara. Mereka mendengarkan dan menghargai pendapat satu sama lain meskipun ada perbedaan pandangan. Catatan 43 menempatkan sikap itu sebagai integritas dalam kerangka Bhinneka Tunggal Ika.
+Video 43 menyebut Soekarno, Muhammad Hatta, dan Muhammad Yamin menunjukkan sikap kebersamaan dan musyawarah saat menyusun dasar negara. Mereka mendengarkan dan menghargai pendapat satu sama lain meskipun ada perbedaan pandangan. Video 43 menempatkan sikap itu sebagai integritas dalam kerangka Bhinneka Tunggal Ika.
 
-Soal sejarah di TWK mengaitkan peristiwa dengan nilai Pancasila atau nasionalisme. Hafalan nama tokoh, tanggal, dan hasil sidang tidak menjadi titik beratnya (catatan 01). Untuk soal keteladanan, catatan 34 menyarankan memilih opsi yang berupa perilaku aktif yang sudah diterapkan; opsi yang hanya "membangun" atau "mendorong" kesadaran kurang tepat.
+Soal sejarah di TWK mengaitkan peristiwa dengan nilai Pancasila atau nasionalisme. Hafalan nama tokoh, tanggal, dan hasil sidang tidak menjadi titik beratnya (video 01). Untuk soal keteladanan, video 34 menyarankan memilih opsi yang berupa perilaku aktif yang sudah diterapkan; opsi yang hanya "membangun" atau "mendorong" kesadaran kurang tepat.
 
 ### Nilai dasar, nilai instrumental, dan nilai praksis
 
-Pancasila sebagai sumber nilai dibedakan menjadi tiga tingkat (catatan 64).
+Pancasila sebagai sumber nilai dibedakan menjadi tiga tingkat (video 64).
 
-- Nilai dasar: nilai yang ada dalam sila 1–5, yaitu ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan. Catatan 64 sempat menyebut sila keempat sebagai kekeluargaan di satu bagian dan kerakyatan di bagian lain [CEK: penyebutan sila keempat dalam catatan 64 bergantian].
-- Nilai instrumental: Pancasila dijabarkan ke dalam UUD 1945 dan GBHN. Contohnya, sila pertama (Ketuhanan Yang Maha Esa) dijabarkan dalam UUD 1945 sebagai jaminan hak masyarakat memeluk keyakinan dan beribadah sesuai keyakinannya. Catatan 22 menyebut Pancasila sebagai landasan pembentukan undang-undang juga termasuk nilai instrumental: setiap undang-undang dan setiap pasalnya tidak boleh bertentangan dengan Pancasila. Catatan 42 menyebut nilai instrumental Pancasila dijabarkan dalam pasal-pasal UUD 1945.
-- Nilai praksis: implementasi sila-sila, yaitu 45 butir penerapan Pancasila dalam kehidupan bermasyarakat, berbangsa, dan bernegara. Catatan 60 menyebut implementasi Pancasila harus mengacu pada 45 butir pengamalan sesuai TAP MPR.
+- Nilai dasar: nilai yang ada dalam sila 1–5, yaitu ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan. Video 64 sempat menyebut sila keempat sebagai kekeluargaan di satu bagian dan kerakyatan di bagian lain [CEK: penyebutan sila keempat dalam video 64 bergantian].
+- Nilai instrumental: Pancasila dijabarkan ke dalam UUD 1945 dan GBHN. Contohnya, sila pertama (Ketuhanan Yang Maha Esa) dijabarkan dalam UUD 1945 sebagai jaminan hak masyarakat memeluk keyakinan dan beribadah sesuai keyakinannya. Video 22 menyebut Pancasila sebagai landasan pembentukan undang-undang juga termasuk nilai instrumental: setiap undang-undang dan setiap pasalnya tidak boleh bertentangan dengan Pancasila. Video 42 menyebut nilai instrumental Pancasila dijabarkan dalam pasal-pasal UUD 1945.
+- Nilai praksis: implementasi sila-sila, yaitu 45 butir penerapan Pancasila dalam kehidupan bermasyarakat, berbangsa, dan bernegara. Video 60 menyebut implementasi Pancasila harus mengacu pada 45 butir pengamalan sesuai TAP MPR.
 
-Catatan 64 memberi contoh untuk membedakan ketiganya: penjabaran sila pertama ke dalam pasal UUD 1945 termasuk nilai instrumental; menjaga ketenangan saat hari raya dan pelaksanaan pemilihan umum presiden termasuk nilai praksis; penyelenggaraan pemerintahan yang bersih juga termasuk nilai instrumental. Nilai dasar berupa nilai-nilai yang terkandung dalam sila 1–5.
+Video 64 memberi contoh untuk membedakan ketiganya: penjabaran sila pertama ke dalam pasal UUD 1945 termasuk nilai instrumental; menjaga ketenangan saat hari raya dan pelaksanaan pemilihan umum presiden termasuk nilai praksis; penyelenggaraan pemerintahan yang bersih juga termasuk nilai instrumental. Nilai dasar berupa nilai-nilai yang terkandung dalam sila 1–5.
 
-Catatan 60 menyebut nilai luhur berkaitan dengan etika dan moral, misalnya jujur. Soal yang memakai kata "nilai" pada dasarnya menanyakan implementasi Pancasila. Catatan 22 memetakan "nilai persatuan" ke sila 3, "nilai kemanusiaan" ke sila 2, "nilai ketuhanan" ke sila 1, "nilai demokrasi/musyawarah" ke sila 4, dan "nilai keadilan" ke sila 5. Catatan 22 juga mengingatkan agar peserta mewaspadai kata "kecuali". Catatan 60 mencontohkan koperasi sebagai usaha bersama yang berasas kekeluargaan dan gotong royong untuk sila keempat.
+Video 60 menyebut nilai luhur berkaitan dengan etika dan moral, misalnya jujur. Soal yang memakai kata "nilai" pada dasarnya menanyakan implementasi Pancasila. Video 22 memetakan "nilai persatuan" ke sila 3, "nilai kemanusiaan" ke sila 2, "nilai ketuhanan" ke sila 1, "nilai demokrasi/musyawarah" ke sila 4, dan "nilai keadilan" ke sila 5. Video 22 juga mengingatkan agar peserta mewaspadai kata "kecuali". Video 60 mencontohkan koperasi sebagai usaha bersama yang berasas kekeluargaan dan gotong royong untuk sila keempat.
 
 ### Hubungan Pancasila dengan UUD 1945
 
-Pancasila dan UUD 1945 memiliki hubungan kausal organis, yaitu hubungan ideologis dan filosofis (catatan 42). Kedudukan dasar negara lebih tinggi daripada UUD 1945. Dasar negara menjadi sumber konstitusi, sehingga UUD 1945 tidak boleh bertentangan dengan Pancasila. Pancasila merupakan sumber dari segala sumber hukum, sedangkan UUD 1945 merupakan sumber tertib hukum tertinggi atau sumber hukum tertulis tertinggi. Nilai instrumental Pancasila dijabarkan dalam pasal-pasal UUD 1945.
+Pancasila dan UUD 1945 memiliki hubungan kausal organis, yaitu hubungan ideologis dan filosofis (video 42). Kedudukan dasar negara lebih tinggi daripada UUD 1945. Dasar negara menjadi sumber konstitusi, sehingga UUD 1945 tidak boleh bertentangan dengan Pancasila. Pancasila merupakan sumber dari segala sumber hukum, sedangkan UUD 1945 merupakan sumber tertib hukum tertinggi atau sumber hukum tertulis tertinggi. Nilai instrumental Pancasila dijabarkan dalam pasal-pasal UUD 1945.
 
-Catatan 37 menegaskan UUD 1945 berkedudukan sebagai sumber hukum tertinggi. Pancasila merupakan sumber dari segala sumber hukum dan norma dasar tertinggi. Catatan 37 menyebut istilah "konstitusi tertulis tertinggi" dalam kaitannya dengan sistem pemerintahan, sedangkan soal dengan kata kunci "sistem hukum" diarahkan ke sumber hukum tertinggi [CEK: pembedaan ini disampaikan agak berbelit].
+Video 37 menegaskan UUD 1945 berkedudukan sebagai sumber hukum tertinggi. Pancasila merupakan sumber dari segala sumber hukum dan norma dasar tertinggi. Video 37 menyebut istilah "konstitusi tertulis tertinggi" dalam kaitannya dengan sistem pemerintahan, sedangkan soal dengan kata kunci "sistem hukum" diarahkan ke sumber hukum tertinggi [CEK: pembedaan ini disampaikan agak berbelit].
 
-Pembukaan UUD 1945 alinea keempat memuat dasar negara Pancasila, tujuan negara, asas politik, dan ketentuan undang-undang (catatan 64). Empat tujuan nasional yang disebut catatan 54:
+Pembukaan UUD 1945 alinea keempat memuat dasar negara Pancasila, tujuan negara, asas politik, dan ketentuan undang-undang (video 64). Empat tujuan nasional yang disebut video 54:
 
 1. Melindungi segenap bangsa dan seluruh tumpah darah Indonesia.
 2. Memajukan kesejahteraan umum.
 3. Mencerdaskan kehidupan bangsa.
 4. Ikut melaksanakan ketertiban dunia berdasarkan perdamaian abadi.
 
-Catatan 34 menambahkan bahwa setelah reformasi dan amandemen UUD 1945, peran eksekutif (presiden) dibatasi melalui check and balance. Lembaga negara yang independen, seperti KPU, KPK, BPK, Komisi Yudisial, dan Mahkamah Konstitusi, disebut perlu diperkuat untuk mengawasi jalannya demokrasi.
+Video 34 menambahkan bahwa setelah reformasi dan amandemen UUD 1945, peran eksekutif (presiden) dibatasi melalui check and balance. Lembaga negara yang independen, seperti KPU, KPK, BPK, Komisi Yudisial, dan Mahkamah Konstitusi, disebut perlu diperkuat untuk mengawasi jalannya demokrasi.
 
 ### Nilai ketuhanan dalam pembentukan undang-undang
 
-Nilai ketuhanan menjiwai pembentukan undang-undang oleh Presiden dan DPR sehingga undang-undang yang dihasilkan memperhatikan aspek spiritualitas (catatan 42). Catatan 42 menyebut setiap undang-undang setelah judul memuat frasa "Dengan Rahmat Tuhan Yang Maha Esa". Frasa itu menandakan Pancasila, khususnya sila pertama, sebagai dasar negara.
+Nilai ketuhanan menjiwai pembentukan undang-undang oleh Presiden dan DPR sehingga undang-undang yang dihasilkan memperhatikan aspek spiritualitas (video 42). Video 42 menyebut setiap undang-undang setelah judul memuat frasa "Dengan Rahmat Tuhan Yang Maha Esa". Frasa itu menandakan Pancasila, khususnya sila pertama, sebagai dasar negara.
 
-Pembukaan UUD 1945 alinea ketiga memuat "Atas berkat rahmat Allah" dan mengandung nilai religius. Kemerdekaan diraih juga atas berkat rahmat Tuhan Yang Maha Esa (catatan 64).
+Pembukaan UUD 1945 alinea ketiga memuat "Atas berkat rahmat Allah" dan mengandung nilai religius. Kemerdekaan diraih juga atas berkat rahmat Tuhan Yang Maha Esa (video 64).
 
-Catatan 22 menyebut pembentukan undang-undang melibatkan DPR. DPR merupakan perwakilan rakyat dan sudah mewakili tokoh agama. Perlindungan hak harus berlaku untuk seluruh warga negara, baik minoritas maupun mayoritas. Catatan 22 juga menyebut pembukaan undang-undang berbunyi "atas berkat rahmat Tuhan Yang Maha Esa" dan karena itu opsi tentang pencantuman sila pertama dalam pembukaan setiap undang-undang tidak dipilih pada soal yang dibahasnya [CEK: catatan 22 menyebut "pembukaan undang-undang", catatan 42 menyebut frasa setelah judul. Redaksi dan letak frasa dalam kedua catatan berbeda].
+Video 22 menyebut pembentukan undang-undang melibatkan DPR. DPR merupakan perwakilan rakyat dan sudah mewakili tokoh agama. Perlindungan hak harus berlaku untuk seluruh warga negara, baik minoritas maupun mayoritas. Video 22 juga menyebut pembukaan undang-undang berbunyi "atas berkat rahmat Tuhan Yang Maha Esa" dan karena itu opsi tentang pencantuman sila pertama dalam pembukaan setiap undang-undang tidak dipilih pada soal yang dibahasnya [CEK: video 22 menyebut "pembukaan undang-undang", video 42 menyebut frasa setelah judul. Redaksi dan letak frasa dalam kedua video berbeda].
 
-Contoh nilai instrumental: UUD 1945 menjamin hak masyarakat memeluk keyakinan dan beribadah sesuai keyakinannya (catatan 64).
+Contoh nilai instrumental: UUD 1945 menjamin hak masyarakat memeluk keyakinan dan beribadah sesuai keyakinannya (video 64).
 
 ### Pokok pikiran Pembukaan UUD 1945 dan kaitannya dengan sila
 
-Catatan 54 menyebut empat pokok pikiran Pembukaan UUD 1945.
+Video 54 menyebut empat pokok pikiran Pembukaan UUD 1945.
 
 1. Persatuan, yang merupakan implementasi sila ke-3.
 2. Keadilan, yang merupakan implementasi sila ke-5.
 3. Kerakyatan, yang merupakan implementasi sila ke-4.
 4. Ketuhanan dan kemanusiaan yang beradab, yang merupakan implementasi sila ke-1 dan ke-2.
 
-Catatan 54 menambahkan bahwa pokok pikiran terdapat dalam alinea Pembukaan, tetapi tidak berurutan dengan alinea. Catatan 54 menyarankan pemetaan ini dihafal.
+Video 54 menambahkan bahwa pokok pikiran terdapat dalam alinea Pembukaan, tetapi tidak berurutan dengan alinea. Video 54 menyarankan pemetaan ini dihafal.
 
-Catatan 60 menyebut pokok-pokok pikiran termuat dalam Penjelasan UUD 1945. Salah satunya kedaulatan rakyat yang diilhami sila keempat, yaitu negara demokrasi dari, oleh, dan untuk rakyat. Contohnya pemilu untuk memilih presiden, wakil presiden, dan pemerintah daerah [CEK: catatan 54 menyebut pokok pikiran ada di Pembukaan, catatan 60 menyebut Penjelasan UUD 1945; letaknya perlu dicek].
+Video 60 menyebut pokok-pokok pikiran termuat dalam Penjelasan UUD 1945. Salah satunya kedaulatan rakyat yang diilhami sila keempat, yaitu negara demokrasi dari, oleh, dan untuk rakyat. Contohnya pemilu untuk memilih presiden, wakil presiden, dan pemerintah daerah [CEK: video 54 menyebut pokok pikiran ada di Pembukaan, video 60 menyebut Penjelasan UUD 1945; letaknya perlu dicek].
 
-Pemetaan opsi yang disebut catatan 54: diskriminasi dan merendahkan harkat orang lain termasuk pokok pikiran keempat (sila 1 dan 2); sistem pemerintahan berdasarkan kedaulatan rakyat termasuk pokok pikiran ketiga (sila 4); keteguhan membela kemerdekaan melawan penjajah termasuk pokok pikiran pertama (sila 3); belajar tekun untuk mencerdaskan kehidupan bangsa termasuk pokok pikiran kedua (sila 5).
+Pemetaan opsi yang disebut video 54: diskriminasi dan merendahkan harkat orang lain termasuk pokok pikiran keempat (sila 1 dan 2); sistem pemerintahan berdasarkan kedaulatan rakyat termasuk pokok pikiran ketiga (sila 4); keteguhan membela kemerdekaan melawan penjajah termasuk pokok pikiran pertama (sila 3); belajar tekun untuk mencerdaskan kehidupan bangsa termasuk pokok pikiran kedua (sila 5).
 
 ## Contoh soal dan pembahasan
 
@@ -201,7 +201,7 @@ Jawaban: C. Adanya undang-undang yang mengatur kebebasan beragama dan beribadah
 
 Pembahasan: Nilai ketuhanan dalam pembentukan undang-undang termasuk nilai instrumental Pancasila: setiap pasal dalam undang-undang tidak boleh bertentangan dengan Pancasila. Bukti yang diminta soal adalah adanya undang-undang yang mengatur kebebasan beragama dan beribadah. Opsi B tidak tepat karena pembukaan undang-undang berbunyi "atas berkat rahmat Tuhan Yang Maha Esa", bukan mencantumkan sila pertama. Opsi A salah karena pembentukan undang-undang melibatkan DPR, perwakilan rakyat yang sudah mewakili tokoh agama. Opsi D salah karena penetapan hari libur nasional bukan produk undang-undang. Opsi E salah karena perlindungan hak berlaku untuk seluruh warga negara, bukan hanya minoritas.
 
-(Sumber: catatan 22, soal 3)
+(Sumber: video 22, soal 3)
 
 ### Soal 2
 
@@ -221,7 +221,7 @@ Jawaban: E. Perbedaan dalam masyarakat tidak menjadi penghalang tercapainya mufa
 
 Pembahasan: Perumusan Pancasila menekankan persatuan dan musyawarah mufakat. Perubahan sila pertama menjadi "Ketuhanan Yang Maha Esa" menunjukkan hal itu. Opsi A salah karena perbedaan tidak bisa diseragamkan. Opsi B tidak sesuai konteks karena yang ditanyakan perumusan Pancasila, bukan perjuangan kemerdekaan. Opsi C salah karena yang dipentingkan adalah bangsa dan negara. Opsi D hanya menyebut perbedaan pendapat sebagai tantangan tanpa unsur persatuan. Opsi E lebih lengkap karena memuat tercapainya persatuan dan mufakat.
 
-(Sumber: catatan 44, soal 2)
+(Sumber: video 44, soal 2)
 
 ### Soal 3
 
@@ -241,7 +241,7 @@ Jawaban: D. Membangun koperasi sebagai usaha bersama
 
 Pembahasan: Koperasi adalah soko guru perekonomian bangsa Indonesia yang berasas kekeluargaan dan gotong royong, sesuai sila keempat. Opsi A termasuk sila kelima (desentralisasi/APBDES; adil bukan berarti sama). Opsi B termasuk sila kedua (kerja sama dengan bangsa lain, ekonomi kerakyatan). Opsi C termasuk sila kedua (kemanusiaan yang adil dan beradab). Opsi E termasuk sila pertama (moral dan sosial).
 
-(Sumber: catatan 60, soal 6)
+(Sumber: video 60, soal 6)
 
 ## Latihan
 
@@ -317,11 +317,11 @@ E. Keberanian dan semangat juang dalam perumusan dasar negara
 
 ## Kunci jawaban
 
-1. E — Ikut berpartisipasi aktif dalam kegiatan kemanusiaan (catatan 22, soal 4)
-2. A — Memperkuat peran lembaga negara yang independen untuk mengawasi jalannya demokrasi (catatan 34, soal 1)
-3. C — Mengedepankan pendidikan literasi digital yang berfokus pada pemahaman nilai-nilai persatuan dan keadilan (catatan 34, soal 2)
-4. C — Menerapkan musyawarah dalam setiap pengambilan keputusan (catatan 34, soal 9)
-5. C — Mengedepankan persatuan dan kepentingan bangsa di atas kepentingan pribadi dan golongan (catatan 43, soal 4)
+1. E — Ikut berpartisipasi aktif dalam kegiatan kemanusiaan (video 22, soal 4)
+2. A — Memperkuat peran lembaga negara yang independen untuk mengawasi jalannya demokrasi (video 34, soal 1)
+3. C — Mengedepankan pendidikan literasi digital yang berfokus pada pemahaman nilai-nilai persatuan dan keadilan (video 34, soal 2)
+4. C — Menerapkan musyawarah dalam setiap pengambilan keputusan (video 34, soal 9)
+5. C — Mengedepankan persatuan dan kepentingan bangsa di atas kepentingan pribadi dan golongan (video 43, soal 4)
 
 ## Rangkuman
 
@@ -337,17 +337,17 @@ E. Keberanian dan semangat juang dalam perumusan dasar negara
 # Bab 2 — Pengamalan Pancasila: sila 1 sampai 5 dan hubungan antarsila
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 02 — https://www.youtube.com/watch?v=r2m2VYUCzF0
-- Catatan 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
-- Catatan 04 — https://www.youtube.com/watch?v=-gKrX4EdlFk
-- Catatan 05 — https://www.youtube.com/watch?v=z29t9kFI3zA
-- Catatan 06 — https://www.youtube.com/watch?v=Fj7z66_qPh4
-- Catatan 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
-- Catatan 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
-- Catatan 18 — https://www.youtube.com/watch?v=AVIgQ6uxm0k
-- Catatan 35 — https://www.youtube.com/watch?v=Bs9d-46urGQ
-- Catatan 40 — https://www.youtube.com/watch?v=Z4PoTew9WVU
-- Catatan 49 — https://www.youtube.com/watch?v=fLkY9FSckfA
+- Video 02 — https://www.youtube.com/watch?v=r2m2VYUCzF0
+- Video 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
+- Video 04 — https://www.youtube.com/watch?v=-gKrX4EdlFk
+- Video 05 — https://www.youtube.com/watch?v=z29t9kFI3zA
+- Video 06 — https://www.youtube.com/watch?v=Fj7z66_qPh4
+- Video 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
+- Video 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
+- Video 18 — https://www.youtube.com/watch?v=AVIgQ6uxm0k
+- Video 35 — https://www.youtube.com/watch?v=Bs9d-46urGQ
+- Video 40 — https://www.youtube.com/watch?v=Z4PoTew9WVU
+- Video 49 — https://www.youtube.com/watch?v=fLkY9FSckfA
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -384,7 +384,7 @@ Kelima sila tercantum di Pembukaan UUD 1945 alinea keempat sebagai dasar negara.
 
 ### Butir pengamalan dan cara memakainya
 
-Soal SKD dan PKn masih memakai 45 butir pengamalan Pancasila: sila 1 tujuh butir, sila 2 sepuluh butir, sila 3 tujuh butir, sila 4 sepuluh butir, dan sila 5 sebelas butir. Catatan 05 menyebut TAP MPR 2003 dan bahwa pembicara kadang menyebut aturan itu dianggap tidak berlaku. [CEK: nomor TAP dan status keberlakuannya tidak dirinci.]
+Soal SKD dan PKn masih memakai 45 butir pengamalan Pancasila: sila 1 tujuh butir, sila 2 sepuluh butir, sila 3 tujuh butir, sila 4 sepuluh butir, dan sila 5 sebelas butir. Video 05 menyebut TAP MPR 2003 dan bahwa pembicara kadang menyebut aturan itu dianggap tidak berlaku. [CEK: nomor TAP dan status keberlakuannya tidak dirinci.]
 
 Butir pengamalan berguna untuk mengenali perilaku. Soal implementasi biasanya meminta Anda menentukan sila dari sebuah tindakan, kebijakan, atau dampak. Pembicara menekankan agar pertanyaan dibaca lebih dulu: apa yang ditanyakan, siapa subjeknya, dan apa kata kuncinya. Tindakan pejabat berbeda dari kebijakan yang dibuat; aksi protes mahasiswa berbeda dari kebijakan rektorat yang diprotes.
 
@@ -414,7 +414,7 @@ Toleransi tidak menghilangkan perbedaan dan tidak menyatukan agama. Ibadah tiap 
 
 Pelanggaran sila 1 antara lain mengganggu ibadah orang lain, melarang ibadah atau identitas keyakinan (misalnya larangan memakai jilbab), dan memaksa orang pindah agama. Konflik antarumat beragama menyentuh sila 1 sekaligus sila 3; konflik antardaerah atau antarsuku dan ras hanya menyentuh sila 3.
 
-Menurut pembicara, pemerintah tidak menghukum orang yang tidak salat, sedangkan orang yang mengganggu ibadah orang lain dapat dilaporkan dan dikenai sanksi. Catatan 06 juga menyebut orang ateis melanggar sila 1 dan warga diwajibkan memeluk agama yang disahkan pemerintah. [CEK: klaim terakhir adalah ucapan pembicara dan belum dicocokkan dengan peraturan.]
+Menurut pembicara, pemerintah tidak menghukum orang yang tidak salat, sedangkan orang yang mengganggu ibadah orang lain dapat dilaporkan dan dikenai sanksi. Video 06 juga menyebut orang ateis melanggar sila 1 dan warga diwajibkan memeluk agama yang disahkan pemerintah. [CEK: klaim terakhir adalah ucapan pembicara dan belum dicocokkan dengan peraturan.]
 
 ### Sila 2: Kemanusiaan yang adil dan beradab
 
@@ -443,7 +443,7 @@ Bantuan korban bencana secara personal dan dilandasi empati termasuk sila 2. Ban
 
 Contoh pengamalan sila 2: menolong nenek atau kakek menyeberang jalan, berbelasungkawa atas kematian keluarga teman, memberi kesaksian yang benar di persidangan, menolong teman yang dibully, donor darah, dan membantu korban bencana secara personal. Berani membela kebenaran dan keadilan tampak pada sikap tidak main hakim sendiri dan tidak menutupi kesalahan orang lain. Menjunjung tinggi kemanusiaan tampak pada sikap tidak membunuh atau melukai orang lain.
 
-Pelanggaran sila 2 antara lain bullying fisik atau verbal, menghina fisik, rasisme, main hakim sendiri, serta eksploitasi anak dan lansia. Eksploitasi anak dapat berbentuk mengajak anak mengemis, mengamen, atau live TikTok untuk mencari uang; eksploitasi lansia juga dapat terjadi lewat live TikTok. Catatan 35 mengarahkan ketidakjujuran yang disadari, seperti menyontek, ke sila 2. Pelanggaran norma susila, sopan santun, adab, dan moral masyarakat yang tidak terkait norma agama juga diarahkan ke sila 2, misalnya konten mandi lumpur demi donasi.
+Pelanggaran sila 2 antara lain bullying fisik atau verbal, menghina fisik, rasisme, main hakim sendiri, serta eksploitasi anak dan lansia. Eksploitasi anak dapat berbentuk mengajak anak mengemis, mengamen, atau live TikTok untuk mencari uang; eksploitasi lansia juga dapat terjadi lewat live TikTok. Video 35 mengarahkan ketidakjujuran yang disadari, seperti menyontek, ke sila 2. Pelanggaran norma susila, sopan santun, adab, dan moral masyarakat yang tidak terkait norma agama juga diarahkan ke sila 2, misalnya konten mandi lumpur demi donasi.
 
 Diskriminasi berdasarkan agama tanpa menyangkut ibadah, misalnya tidak diterima bekerja, termasuk sila 2. Larangan ibadah atau identitas keyakinan termasuk sila 1. Diskriminasi yang menyentuh harkat, derajat, dan martabat manusia, misalnya karena gender, termasuk sila 2. Diskriminasi tanpa penjelasan bidangnya dimaknai luas dan terkait HAM, jadi diarahkan ke sila 2.
 
@@ -479,7 +479,7 @@ Bhinneka Tunggal Ika lebih kepada sikap dan perilaku menghargai perbedaan. Integ
 
 Pelanggaran sila 3 antara lain separatisme, konflik SARA, provokasi yang memicu kerusuhan, isu SARA dalam kampanye, ujaran kebencian yang menimbulkan ketegangan antarkelompok, dan hoaks yang memecah masyarakat. Menghindari konflik dan mengamankan provokator juga diarahkan ke sila 3.
 
-Catatan 02 dan 04 mengarahkan pilihan gotong royong, kerja bakti, dan kekeluargaan ke sila 5 bila soal meminta satu sila, meskipun gotong royong juga mengandung dimensi persatuan.
+Video 02 dan 04 mengarahkan pilihan gotong royong, kerja bakti, dan kekeluargaan ke sila 5 bila soal meminta satu sila, meskipun gotong royong juga mengandung dimensi persatuan.
 
 ### Sila 4: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan
 
@@ -520,7 +520,7 @@ Penjabaran sila 5 dalam batang tubuh UUD 1945:
 
 - Pasal 23: APBN untuk kemakmuran rakyat; DPR bersama Presiden menyusun APBN, dengan tujuan utama kesejahteraan dan kemakmuran rakyat.
 - Pasal 27 ayat 2: tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan. Contoh turunannya: BPJS, KIP/Kartu Indonesia Pintar, bansos, dan MBG.
-- Pasal 31: hak mendapat pendidikan dan wajib belajar. Pembicara menyebut wajib belajar 12 tahun. [CEK: angka 12 tahun disebut dengan ragu di catatan 02.] Contoh turunannya: KIP dan pembangunan fasilitas sekolah di setiap daerah.
+- Pasal 31: hak mendapat pendidikan dan wajib belajar. Pembicara menyebut wajib belajar 12 tahun. [CEK: angka 12 tahun disebut dengan ragu di video 02.] Contoh turunannya: KIP dan pembangunan fasilitas sekolah di setiap daerah.
 - Pasal 33: prinsip ekonomi kekeluargaan dan kedaulatan sumber daya alam. Contohnya PDAM dan BBM subsidi melalui Pertamina.
 - Pasal 34: fakir miskin dan anak terlantar dipelihara negara. Contohnya bansos, PKH, dan MBG.
 
@@ -538,19 +538,19 @@ Butir pengamalan sila 5:
 10. Menghargai hasil karya orang lain.
 11. Melakukan kegiatan untuk mewujudkan kemajuan yang merata dan keadilan sosial.
 
-[CEK: penomoran butir 6 sampai 8 tidak jelas di catatan 02; pembicara juga menyebut "pemborosan" dan "pemerasan" bergantian.]
+[CEK: penomoran butir 6 sampai 8 tidak jelas di video 02; pembicara juga menyebut "pemborosan" dan "pemerasan" bergantian.]
 
-Gotong royong beririsan dengan sila 3. Dari gotong royong lahir persatuan. Kerja bakti membersihkan lingkungan termasuk sila 5. Koperasi dengan asas kekeluargaan dan kegotongroyongan juga termasuk sila 5. Bila pilihan sila 3 atau sila 5 diminta untuk gotong royong, catatan 02 mengarahkan pilihan ke sila 5.
+Gotong royong beririsan dengan sila 3. Dari gotong royong lahir persatuan. Kerja bakti membersihkan lingkungan termasuk sila 5. Koperasi dengan asas kekeluargaan dan kegotongroyongan juga termasuk sila 5. Bila pilihan sila 3 atau sila 5 diminta untuk gotong royong, video 02 mengarahkan pilihan ke sila 5.
 
 Contoh perilaku sila 5: guru menilai objektif tanpa melihat kekeluargaan atau kaya-miskin; ASN melayani publik tanpa membeda-bedakan; warga memakai fasilitas umum lalu ikut menjaganya; karyawan digaji dan bekerja sesuai kontrak; membayar pajak dikaitkan dengan fasilitas umum; menaati peraturan lalu lintas sebagai keseimbangan hak memakai jalan dan kewajiban menaati aturan; tidak memarkir mobil pribadi di badan jalan; tidak membeli barang bajakan; bekerja keras; belajar tekun; dan berprestasi untuk membanggakan Indonesia (yang terakhir diarahkan ke sila 3).
 
-Menghargai hasil karya orang lain tampak pada sikap tidak melakukan plagiat dan tidak memakai barang bajakan. Untuk kasus mencontek, catatan 02 memasukkannya ke butir menghargai hasil karya, sedangkan catatan 35 membedakan arah silanya menurut narasi. Rinciannya ada di bagian membedakan pelanggaran.
+Menghargai hasil karya orang lain tampak pada sikap tidak melakukan plagiat dan tidak memakai barang bajakan. Untuk kasus mencontek, video 02 memasukkannya ke butir menghargai hasil karya, sedangkan video 35 membedakan arah silanya menurut narasi. Rinciannya ada di bagian membedakan pelanggaran.
 
 Fungsi sosial hak milik: harta, kekayaan, atau jabatan tidak boleh dipakai untuk pemerasan. Korupsi, suap, dan pemakaian jabatan untuk keuntungan pribadi termasuk pelanggaran sila 5. Rentenir dengan bunga tinggi juga masuk pemerasan. Pamer harta atau flexing oleh pejabat dan istrinya melanggar sila 5 karena mencederai masyarakat, termasuk yang berada di bawah garis kemiskinan.
 
 Adil di sila 5 tidak selalu berarti sama. Porsi anggaran daerah disesuaikan dengan kebutuhan. Bansos diberikan kepada fakir miskin, anak terlantar, dan orang tidak mampu, bukan kepada kelompok tertentu yang berpengaruh. Fasilitas kesehatan gratis untuk semua warga tanpa pengecualian dinilai tidak mencerminkan keadilan; bantuan yang tepat adalah untuk yang kurang mampu, misalnya BPJS yang iurannya dibayari pemerintah. Pembangunan infrastruktur harus adil dan merata. Prioritas boleh ada, tetapi daerah lain tidak boleh ditinggalkan.
 
-Program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat dinilai paling pas untuk keadilan sosial. Pendidikan inklusif memberi kesempatan kepada semua peserta didik, termasuk yang berkebutuhan khusus dan yang berlatar belakang berbeda atau miskin, untuk mendapat pendidikan berkualitas. Catatan 40 mengaitkan gagasan ini dengan Taman Siswa Ki Hajar Dewantara.
+Program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat dinilai paling pas untuk keadilan sosial. Pendidikan inklusif memberi kesempatan kepada semua peserta didik, termasuk yang berkebutuhan khusus dan yang berlatar belakang berbeda atau miskin, untuk mendapat pendidikan berkualitas. Video 40 mengaitkan gagasan ini dengan Taman Siswa Ki Hajar Dewantara.
 
 Kesenjangan pembangunan di wilayah NKRI dapat memicu gerakan separatisme. Solusinya adalah pembangunan yang adil dan merata. Indonesia menganut desentralisasi, bukan sentralisasi. Menumpas gerakan separatis diarahkan ke sila 3, sedangkan akar masalah kesenjangannya terkait sila 5.
 
@@ -600,10 +600,10 @@ Pembicara menegaskan bahwa jawaban bergantung pada narasi utuh dan dampaknya. Ka
 | Bantuan korban bencana secara personal | Sila 2. |
 | Bantuan korban bencana oleh pemerintah atau program negara | Sila 5. |
 
-Dua catatan sumber yang perlu dibaca bersama:
+Dua video sumber yang perlu dibaca bersama:
 
-- Catatan 16 merangkum diskriminasi karena perbedaan agama sebagai sila 1, sedangkan catatan 35 membedakan berdasarkan ada tidaknya kaitan dengan ibadah. Untuk soal, periksa narasi: larangan ibadah atau identitas keyakinan diarahkan ke sila 1; diskriminasi agama di luar ibadah, misalnya dalam rekrutmen kerja, diarahkan ke sila 2. [CEK: dua catatan memakai penekanan berbeda.]
-- Catatan 02 memasukkan "tidak mencontek" ke butir menghargai hasil karya (sila 5), sedangkan catatan 35 mengarahkan menyontek karena tidak jujur ke sila 2. Catatan 35 juga menyebut protes karena penilaian tidak adil sebagai sila 5, melaporkan penyontek sebagai sila 2, serta plagiat dan lagu tanpa royalti sebagai sila 5. [CEK: arah sila untuk menyontek berubah mengikuti narasi dan antar-catatan.]
+- Video 16 merangkum diskriminasi karena perbedaan agama sebagai sila 1, sedangkan video 35 membedakan berdasarkan ada tidaknya kaitan dengan ibadah. Untuk soal, periksa narasi: larangan ibadah atau identitas keyakinan diarahkan ke sila 1; diskriminasi agama di luar ibadah, misalnya dalam rekrutmen kerja, diarahkan ke sila 2. [CEK: dua video memakai penekanan berbeda.]
+- Video 02 memasukkan "tidak mencontek" ke butir menghargai hasil karya (sila 5), sedangkan video 35 mengarahkan menyontek karena tidak jujur ke sila 2. Video 35 juga menyebut protes karena penilaian tidak adil sebagai sila 5, melaporkan penyontek sebagai sila 2, serta plagiat dan lagu tanpa royalti sebagai sila 5. [CEK: arah sila untuk menyontek berubah mengikuti narasi dan antar-video.]
 
 Pembicara juga menegaskan bahwa nilai Pancasila hanya lima: ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan. Tidak ada "nilai agama", "nilai kesopanan", atau "nilai susila" sebagai nilai Pancasila. Perilaku yang melanggar norma susila, sopan santun, adab, atau moral masyarakat dan tidak terkait agama diarahkan ke sila 2.
 
@@ -677,7 +677,7 @@ Jawaban: B. Memastikan setiap kebijakan pemerintah mengutamakan kesejahteraan be
 
 Pembahasan: Pilihan A adalah pengamalan sila 4 (kebebasan berpendapat). Pilihan B, C, D, dan E sama-sama bernuansa sila 2, tetapi soal meminta penerapan yang sesuai dengan konteks menjaga ketertiban dan keharmonisan. C kurang tepat karena hanya melindungi minoritas dan kelompok rentan, sedangkan yang dilindungi adalah hak semua warga. D lebih menekankan ketertiban dan belum menyentuh keharmonisan. E juga kurang tepat. B paling lengkap karena mencakup kebijakan apa pun tanpa diskriminasi. Diskriminasi tanpa penjelasan bidangnya dimaknai luas dan terkait HAM, sehingga diarahkan ke sila 2.
 
-(Sumber: catatan 35, soal 2)
+(Sumber: video 35, soal 2)
 
 ### Contoh soal 2
 
@@ -693,7 +693,7 @@ Jawaban: E. Mengajukan gugatan hasil pemilu ke MK
 
 Pembahasan: Demokrasi sila 4 harus berjalan berdasarkan hukum, peraturan, dan konstitusi. MK berwenang mengadili perselisihan hasil pemilu. Bukti kecurangan dilampirkan, lalu MK memutuskan ada atau tidak kecurangan. Pemilu ulang tidak boleh langsung dilakukan; pemilu ulang harus berdasarkan bukti kecurangan dan keputusan MK. Mengamankan provokator yang menimbulkan kerusuhan diarahkan ke sila 3. Menolak hasil pemilu dengan berat hati belum menunjukkan sikap tanggung jawab; menerima hasil pemilu harus dengan penuh tanggung jawab.
 
-(Sumber: catatan 03, soal 4)
+(Sumber: video 03, soal 4)
 
 ### Contoh soal 3
 
@@ -709,7 +709,7 @@ Jawaban: C. Memberikan jaminan kebutuhan dasar bagi kelompok rentan
 
 Pembahasan: Makanan adalah kebutuhan dasar. Anak sekolah, balita, dan ibu hamil adalah kelompok rentan sesuai narasi, dan program ini mencegah stunting. Pilihan B diarahkan ke sila 2 (HAM). Pilihan D salah karena program ini adalah pemenuhan kebutuhan dasar, bukan jaminan sosial. Pilihan E salah karena frasa yang dipakai adalah pemerataan pembangunan. Pilihan A sempat dinilai masih masuk, tetapi C lebih tepat.
 
-(Sumber: catatan 02, soal 5)
+(Sumber: video 02, soal 5)
 
 ## Latihan
 
@@ -765,11 +765,11 @@ E. Menciptakan lapangan kerja yang adil dan merata di seluruh wilayah Indonesia
 
 ## Kunci jawaban
 
-1. E — Melaksanakan musyawarah ulang sampai tercapai kesepakatan mufakat (catatan 03, soal 3)
-2. C — Menumbuhkan sikap yang mencerminkan semangat gotong royong (catatan 18, soal 3)
-3. C — Toleransi akan mempererat persaudaraan antar pemeluk agama (catatan 18, soal 6)
-4. D — Dedi memberikan bantuan modal usaha kepada temannya dengan bunga 0% (catatan 40, soal 3)
-5. B — Mengembangkan program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat (catatan 40, soal 4)
+1. E — Melaksanakan musyawarah ulang sampai tercapai kesepakatan mufakat (video 03, soal 3)
+2. C — Menumbuhkan sikap yang mencerminkan semangat gotong royong (video 18, soal 3)
+3. C — Toleransi akan mempererat persaudaraan antar pemeluk agama (video 18, soal 6)
+4. D — Dedi memberikan bantuan modal usaha kepada temannya dengan bunga 0% (video 40, soal 3)
+5. B — Mengembangkan program pendidikan yang terjangkau dan berkualitas bagi seluruh lapisan masyarakat (video 40, soal 4)
 
 ## Rangkuman
 
@@ -779,26 +779,26 @@ E. Menciptakan lapangan kerja yang adil dan merata di seluruh wilayah Indonesia
 - Sila 3 menuntut kepentingan bangsa di atas pribadi dan golongan, rela berkorban, cinta tanah air, serta Bhinneka Tunggal Ika. Separatisme, konflik SARA, dan hoaks yang memecah masyarakat diarahkan ke sila 3.
 - Sila 4 menekankan musyawarah mufakat, voting sebagai cara terakhir, kedaulatan rakyat, dan perwakilan. Golput tidak melanggar hukum, tetapi sebagai pelanggaran nilai Pancasila diarahkan ke sila 4.
 - Keadilan sosial tidak berarti sama rata. Bansos diberikan kepada yang tidak mampu, fasilitas kesehatan gratis untuk semua warga dinilai tidak mencerminkan keadilan, dan kesenjangan pembangunan dapat memicu separatisme.
-- Banyak perilaku mengandung dua sila. Penentuan sila bergantung pada narasi utuh, subjek, dan dampak. Menyontek dan diskriminasi agama memiliki arah berbeda antarcatatan sehingga perlu dibaca konteksnya.
+- Banyak perilaku mengandung dua sila. Penentuan sila bergantung pada narasi utuh, subjek, dan dampak. Menyontek dan diskriminasi agama memiliki arah berbeda antarvideo sehingga perlu dibaca konteksnya.
 - Opsi "paling tepat" dipilih dengan mencocokkan pertanyaan, subjek, dan kata kunci. Jika semua opsi positif, pilih yang paling sesuai narasi atau yang merangkum opsi lain.
 
-Sumber catatan: 02, 03, 04, 05, 06, 07, 16, 18, 35, 40, 49.
+Sumber video: 02, 03, 04, 05, 06, 07, 16, 18, 35, 40, 49.
 
 # Bab 3 — UUD 1945, negara hukum, HAM, dan hak-kewajiban warga negara
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 12 — https://www.youtube.com/watch?v=Pz65kpxXDW4
-- Catatan 13 — https://www.youtube.com/watch?v=jkE98cDj2z8
-- Catatan 17 — https://www.youtube.com/watch?v=VZUlDDyfwcw
-- Catatan 18 — https://www.youtube.com/watch?v=AVIgQ6uxm0k
-- Catatan 24 — https://www.youtube.com/watch?v=AVkBQsP3vP0
-- Catatan 27 — https://www.youtube.com/watch?v=Zf1JrJdf9Jc
-- Catatan 42 — https://www.youtube.com/watch?v=6TAd1Z4uK_g
-- Catatan 45 — https://www.youtube.com/watch?v=sZWOpJke068
-- Catatan 46 — https://www.youtube.com/watch?v=8obv65JOuzs
-- Catatan 48 — https://www.youtube.com/watch?v=ndXthYWMcd0
-- Catatan 50 — https://www.youtube.com/watch?v=SNfN_UundUg
-- Catatan 61 — https://www.youtube.com/watch?v=nC8RDbto8Qo
+- Video 12 — https://www.youtube.com/watch?v=Pz65kpxXDW4
+- Video 13 — https://www.youtube.com/watch?v=jkE98cDj2z8
+- Video 17 — https://www.youtube.com/watch?v=VZUlDDyfwcw
+- Video 18 — https://www.youtube.com/watch?v=AVIgQ6uxm0k
+- Video 24 — https://www.youtube.com/watch?v=AVkBQsP3vP0
+- Video 27 — https://www.youtube.com/watch?v=Zf1JrJdf9Jc
+- Video 42 — https://www.youtube.com/watch?v=6TAd1Z4uK_g
+- Video 45 — https://www.youtube.com/watch?v=sZWOpJke068
+- Video 46 — https://www.youtube.com/watch?v=8obv65JOuzs
+- Video 48 — https://www.youtube.com/watch?v=ndXthYWMcd0
+- Video 50 — https://www.youtube.com/watch?v=SNfN_UundUg
+- Video 61 — https://www.youtube.com/watch?v=nC8RDbto8Qo
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -817,76 +817,76 @@ Modul belajar tidak resmi; pembahasan lengkap ada di video aslinya.
 
 ### Kedudukan UUD 1945
 
-UUD 1945 adalah hukum dasar yang menempati kedudukan tertinggi dalam tata hukum Indonesia. Kedudukan ini tampak dari kewenangan Mahkamah Konstitusi untuk menguji undang-undang terhadap undang-undang dasar (catatan 46). Undang-undang yang bertentangan dengan hak rakyat dapat diajukan judicial review (catatan 12), sehingga UUD 1945 menjadi ukuran keabsahan aturan di bawahnya.
+UUD 1945 adalah hukum dasar yang menempati kedudukan tertinggi dalam tata hukum Indonesia. Kedudukan ini tampak dari kewenangan Mahkamah Konstitusi untuk menguji undang-undang terhadap undang-undang dasar (video 46). Undang-undang yang bertentangan dengan hak rakyat dapat diajukan judicial review (video 12), sehingga UUD 1945 menjadi ukuran keabsahan aturan di bawahnya.
 
-UUD 1945 juga termasuk empat pilar negara. Catatan 50 menyebut empat pilar itu sebagai Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI.
+UUD 1945 juga termasuk empat pilar negara. Video 50 menyebut empat pilar itu sebagai Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI.
 
-UUD 1945 adalah hukum tertulis tertinggi. Hukum tidak tertulis yang hidup di masyarakat, seperti hukum adat dan sopan santun, tidak diatur di dalam UUD (catatan 61, soal 7). UUD 1945 mengatur hak dasar dan kewajiban warga negara (catatan 17). Tugas, fungsi, dan kekuasaan setiap lembaga negara juga diatur dalam undang-undang dan UUD 1945 (catatan 13).
+UUD 1945 adalah hukum tertulis tertinggi. Hukum tidak tertulis yang hidup di masyarakat, seperti hukum adat dan sopan santun, tidak diatur di dalam UUD (video 61, soal 7). UUD 1945 mengatur hak dasar dan kewajiban warga negara (video 17). Tugas, fungsi, dan kekuasaan setiap lembaga negara juga diatur dalam undang-undang dan UUD 1945 (video 13).
 
 ### Pokok pikiran Pembukaan UUD 1945
 
-Pembukaan UUD 1945 memuat empat pokok pikiran. Catatan 50 menghubungkan pokok pikiran ke-1 dengan sila ketiga (persatuan), ke-2 dengan sila kelima (keadilan sosial), ke-3 dengan sila keempat (demokrasi, kerakyatan, kedaulatan), dan ke-4 dengan sila pertama dan kedua. Hubungan ini membantu ketika soal menyebut pokok pikiran tanpa menyebut nomor sila.
+Pembukaan UUD 1945 memuat empat pokok pikiran. Video 50 menghubungkan pokok pikiran ke-1 dengan sila ketiga (persatuan), ke-2 dengan sila kelima (keadilan sosial), ke-3 dengan sila keempat (demokrasi, kerakyatan, kedaulatan), dan ke-4 dengan sila pertama dan kedua. Hubungan ini membantu ketika soal menyebut pokok pikiran tanpa menyebut nomor sila.
 
-Pokok pikiran pertama menekankan persatuan. Pada soal pembangunan nasional, opsi yang menekankan pelaksanaan oleh seluruh rakyat Indonesia lebih tepat daripada opsi yang hanya menyebut warga negara (catatan 50).
+Pokok pikiran pertama menekankan persatuan. Pada soal pembangunan nasional, opsi yang menekankan pelaksanaan oleh seluruh rakyat Indonesia lebih tepat daripada opsi yang hanya menyebut warga negara (video 50).
 
 ### Negara hukum dan konstitusionalisme
 
-Pasal 1 ayat 3 UUD NRI 1945 menyatakan bahwa negara Indonesia adalah negara hukum. Negara hukum berarti segala tingkah laku pemerintah dan warga negara harus diikat oleh hukum (catatan 24, soal 7). Pemerintah merupakan penyelenggara negara, sehingga dalam melaksanakan tugas dan wewenangnya terikat pada hukum yang berlaku.
+Pasal 1 ayat 3 UUD NRI 1945 menyatakan bahwa negara Indonesia adalah negara hukum. Negara hukum berarti segala tingkah laku pemerintah dan warga negara harus diikat oleh hukum (video 24, soal 7). Pemerintah merupakan penyelenggara negara, sehingga dalam melaksanakan tugas dan wewenangnya terikat pada hukum yang berlaku.
 
-Negara yang berdasarkan sistem konstitusional juga disebut negara hukum, yaitu negara yang penyelenggaraannya berdasarkan konstitusi dan peraturan perundang-undangan (catatan 13). Buktinya, tugas, fungsi, dan kekuasaan setiap lembaga negara diatur dalam undang-undang dan UUD 1945. Lawan dari sistem konstitusional adalah absolutisme.
+Negara yang berdasarkan sistem konstitusional juga disebut negara hukum, yaitu negara yang penyelenggaraannya berdasarkan konstitusi dan peraturan perundang-undangan (video 13). Buktinya, tugas, fungsi, dan kekuasaan setiap lembaga negara diatur dalam undang-undang dan UUD 1945. Lawan dari sistem konstitusional adalah absolutisme.
 
-Paham konstitusionalisme berarti lembaga negara tunduk pada UUD. Setelah amandemen, lembaga negara berkedudukan sejajar dan tidak ada lembaga tertinggi, sehingga lembaga-lembaga itu saling mengontrol dan mengawasi (catatan 42, soal 3). Pembatasan kekuasaan juga tampak pada Pasal 7: presiden dan wakil presiden menjabat selama 5 tahun dan dapat dipilih kembali untuk satu masa jabatan berikutnya (catatan 27, soal 10).
+Paham konstitusionalisme berarti lembaga negara tunduk pada UUD. Setelah amandemen, lembaga negara berkedudukan sejajar dan tidak ada lembaga tertinggi, sehingga lembaga-lembaga itu saling mengontrol dan mengawasi (video 42, soal 3). Pembatasan kekuasaan juga tampak pada Pasal 7: presiden dan wakil presiden menjabat selama 5 tahun dan dapat dipilih kembali untuk satu masa jabatan berikutnya (video 27, soal 10).
 
-Negara hukum menjamin pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum [CEK: nomor pasal tidak pasti; catatan 17 menyebut pembicara menduga Pasal 27]. Jaminan itu dijalankan melalui pengadilan negeri, pengadilan tinggi, Mahkamah Agung, banding, dan kasasi (catatan 17).
+Negara hukum menjamin pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum [CEK: nomor pasal tidak pasti; video 17 menyebut pembicara menduga Pasal 27]. Jaminan itu dijalankan melalui pengadilan negeri, pengadilan tinggi, Mahkamah Agung, banding, dan kasasi (video 17).
 
 ### HAM dan kebebasan: Pasal 28 dan Pasal 28G
 
-Pasal 28 UUD 1945 berbunyi "Kemerdekaan berserikat, berkumpul, mengeluarkan pikiran dengan lisan dan tulisan dan sebagainya ditetapkan dengan undang-undang." Pasal ini melindungi kebebasan berkumpul, berserikat, dan mengeluarkan pikiran atau pendapat. Diskusi termasuk wujud kebebasan tersebut. Demonstrasi boleh dilakukan asal berdasarkan peraturan: tidak melebihi waktu, tidak anarkis, dan tidak mengganggu kepentingan umum (catatan 48).
+Pasal 28 UUD 1945 berbunyi "Kemerdekaan berserikat, berkumpul, mengeluarkan pikiran dengan lisan dan tulisan dan sebagainya ditetapkan dengan undang-undang." Pasal ini melindungi kebebasan berkumpul, berserikat, dan mengeluarkan pikiran atau pendapat. Diskusi termasuk wujud kebebasan tersebut. Demonstrasi boleh dilakukan asal berdasarkan peraturan: tidak melebihi waktu, tidak anarkis, dan tidak mengganggu kepentingan umum (video 48).
 
-Kebebasan yang dijamin pasal itu punya batas. Kebebasan harus ada dasar hukumnya dan tidak boleh melanggar hukum (catatan 12). Catatan 12 juga menempatkan HAM dalam kaitannya dengan sila kedua.
+Kebebasan yang dijamin pasal itu punya batas. Kebebasan harus ada dasar hukumnya dan tidak boleh melanggar hukum (video 12). Video 12 juga menempatkan HAM dalam kaitannya dengan sila kedua.
 
-Pasal 28G ayat 1 UUD 1945 berbunyi "Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda yang di bawah kekuasaannya, serta berhak atas rasa aman dan perlindungan dari ancaman ketakutan untuk berbuat atau tidak berbuat sesuatu yang merupakan hak asasi." Pasal ini menekankan perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda, serta rasa aman. Contoh implementasinya adalah program perlindungan saksi (catatan 48).
+Pasal 28G ayat 1 UUD 1945 berbunyi "Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda yang di bawah kekuasaannya, serta berhak atas rasa aman dan perlindungan dari ancaman ketakutan untuk berbuat atau tidak berbuat sesuatu yang merupakan hak asasi." Pasal ini menekankan perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda, serta rasa aman. Contoh implementasinya adalah program perlindungan saksi (video 48).
 
 ### Hak dan kewajiban warga negara: Pasal 27
 
-Keseimbangan hak dan kewajiban warga negara berlandaskan konstitusi (catatan 17). Pasal 27 ayat 1 UUD 1945 berbunyi "Segala warga negara bersamaan kedudukannya dalam hukum dan pemerintahan dan wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya." Frasa "dan" menunjukkan kedudukan yang sama berlaku dalam hukum dan pemerintahan sekaligus. Pasal ini mengatur kesamaan kedudukan sekaligus kewajiban menjunjung hukum dan pemerintahan (catatan 48).
+Keseimbangan hak dan kewajiban warga negara berlandaskan konstitusi (video 17). Pasal 27 ayat 1 UUD 1945 berbunyi "Segala warga negara bersamaan kedudukannya dalam hukum dan pemerintahan dan wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya." Frasa "dan" menunjukkan kedudukan yang sama berlaku dalam hukum dan pemerintahan sekaligus. Pasal ini mengatur kesamaan kedudukan sekaligus kewajiban menjunjung hukum dan pemerintahan (video 48).
 
-Menjunjung hukum di sini berkaitan dengan hukum positif. Mematuhi peraturan kepala desa, membayar pajak tepat waktu, melaporkan pelaku tindak kriminal kepada pihak berwenang, dan tidak melakukan pungutan liar dalam lingkup pekerjaan termasuk menjunjung hukum. Menjaga toleransi dan menghindari konflik termasuk norma sosial, bukan hukum positif, sehingga tidak tepat disebut sebagai makna menjunjung hukum (catatan 18, soal 4).
+Menjunjung hukum di sini berkaitan dengan hukum positif. Mematuhi peraturan kepala desa, membayar pajak tepat waktu, melaporkan pelaku tindak kriminal kepada pihak berwenang, dan tidak melakukan pungutan liar dalam lingkup pekerjaan termasuk menjunjung hukum. Menjaga toleransi dan menghindari konflik termasuk norma sosial, bukan hukum positif, sehingga tidak tepat disebut sebagai makna menjunjung hukum (video 18, soal 4).
 
-Pasal 27 ayat 2 UUD 1945 berbunyi "Setiap warga negara berhak ...". Catatan 46 menyebut pasal ini terkait pekerjaan yang layak bagi kemanusiaan. Frasa "warga negara berhak" berarti negara wajib melindungi, menjamin, dan memberikan. Karena itu opsi yang menyebut "negara berhak" salah, sedangkan opsi yang menyebut negara wajib atau negara harus perlu diperiksa kecocokannya dengan isi pasal. Opsi tentang makanan, pakaian, dan tempat tinggal diarahkan ke ketentuan kehidupan atau penghidupan yang layak, bukan ke Pasal 27 ayat 2. Contoh yang dipakai pembicara adalah negara wajib melindungi hak berproduksi dalam ekonomi [CEK: istilah "hak berproduksi" sesuai transkrip dan tidak dijelaskan].
+Pasal 27 ayat 2 UUD 1945 berbunyi "Setiap warga negara berhak ...". Video 46 menyebut pasal ini terkait pekerjaan yang layak bagi kemanusiaan. Frasa "warga negara berhak" berarti negara wajib melindungi, menjamin, dan memberikan. Karena itu opsi yang menyebut "negara berhak" salah, sedangkan opsi yang menyebut negara wajib atau negara harus perlu diperiksa kecocokannya dengan isi pasal. Opsi tentang makanan, pakaian, dan tempat tinggal diarahkan ke ketentuan kehidupan atau penghidupan yang layak, bukan ke Pasal 27 ayat 2. Contoh yang dipakai pembicara adalah negara wajib melindungi hak berproduksi dalam ekonomi [CEK: istilah "hak berproduksi" sesuai transkrip dan tidak dijelaskan].
 
 ### Pasal 30: pertahanan dan keamanan
 
-Pasal 30 ayat 2 menegaskan bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta (sishankamrata). Catatan 12 menyebut tiga cirinya.
+Pasal 30 ayat 2 menegaskan bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta (sishankamrata). Video 12 menyebut tiga cirinya.
 
 - Kerakyatan: pertahanan dan keamanan diabdikan oleh dan untuk kepentingan rakyat; rakyat berperan aktif, antara lain sebagai komponen cadangan.
 - Kesemestaan: seluruh sumber daya nasional digunakan untuk upaya pertahanan, termasuk anggaran dan alutsista.
 - Kewilayahan: pertahanan dan keamanan digelar menyebar di seluruh wilayah NKRI, misalnya TNI AL, AU, dan AD.
 
-Pembahasan soal lintas-catatan 45 soal 4 menghubungkan Pasal 30 ayat 2 dengan bela negara di bidang militer. Jawaban yang diminta adalah upaya bela negara yang bisa dilakukan warga negara secara langsung dan bernuansa militer, misalnya mengikuti pelatihan dasar kemiliteran secara wajib. Pengabdian sebagai TNI serta komponen cadangan atau komponen pendukung juga disebut pembicara. Menaati peraturan hukum, menjaga keamanan lingkungan melalui siskamling, dan mengabdi sebagai guru di wilayah pedalaman termasuk bela negara nonmiliter (catatan 45, soal 4).
+Pembahasan soal lintas-video 45 soal 4 menghubungkan Pasal 30 ayat 2 dengan bela negara di bidang militer. Jawaban yang diminta adalah upaya bela negara yang bisa dilakukan warga negara secara langsung dan bernuansa militer, misalnya mengikuti pelatihan dasar kemiliteran secara wajib. Pengabdian sebagai TNI serta komponen cadangan atau komponen pendukung juga disebut pembicara. Menaati peraturan hukum, menjaga keamanan lingkungan melalui siskamling, dan mengabdi sebagai guru di wilayah pedalaman termasuk bela negara nonmiliter (video 45, soal 4).
 
 ### Pasal 33: perekonomian
 
-Pasal 33 ayat 1 UUD 1945 berbunyi "Perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan." Makna pasal ini menekankan usaha bersama dan asas kekeluargaan dalam perekonomian. Persaingan bebas bertentangan dengan asas kekeluargaan, sedangkan individualisme bertentangan dengan kebersamaan (catatan 48).
+Pasal 33 ayat 1 UUD 1945 berbunyi "Perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan." Makna pasal ini menekankan usaha bersama dan asas kekeluargaan dalam perekonomian. Persaingan bebas bertentangan dengan asas kekeluargaan, sedangkan individualisme bertentangan dengan kebersamaan (video 48).
 
-Pembahasan catatan 48 mengingatkan pemakaian istilah "adil dan merata". Kata "merata" dalam bahasa undang-undang dan Pancasila, terutama sila kelima, harus diawali "adil". Ada daerah yang dapat diprioritaskan karena lebih membutuhkan, tetapi daerah lain tidak ditinggalkan.
+Pembahasan video 48 mengingatkan pemakaian istilah "adil dan merata". Kata "merata" dalam bahasa undang-undang dan Pancasila, terutama sila kelima, harus diawali "adil". Ada daerah yang dapat diprioritaskan karena lebih membutuhkan, tetapi daerah lain tidak ditinggalkan.
 
-Pasal 33 ayat 2 UUD 1945 berbunyi "Cabang-cabang produksi yang penting bagi negara dan yang menguasai hajat hidup orang banyak dikuasai oleh negara." Listrik yang dikelola PLN dan BBM bersubsidi yang dikelola Pertamina menjadi contoh cabang produksi yang menguasai hajat hidup orang banyak. Pemerintah dapat mengizinkan swasta dengan tetap sesuai peraturan perundang-undangan [CEK: kalimat akhir tentang izin swasta tidak terdengar lengkap], tetapi untuk soal implementasi Pasal 33 ayat 2, pengelolaan oleh negara menjadi pilihan paling tepat (catatan 48).
+Pasal 33 ayat 2 UUD 1945 berbunyi "Cabang-cabang produksi yang penting bagi negara dan yang menguasai hajat hidup orang banyak dikuasai oleh negara." Listrik yang dikelola PLN dan BBM bersubsidi yang dikelola Pertamina menjadi contoh cabang produksi yang menguasai hajat hidup orang banyak. Pemerintah dapat mengizinkan swasta dengan tetap sesuai peraturan perundang-undangan [CEK: kalimat akhir tentang izin swasta tidak terdengar lengkap], tetapi untuk soal implementasi Pasal 33 ayat 2, pengelolaan oleh negara menjadi pilihan paling tepat (video 48).
 
 ### Pasal 34: fakir miskin dan anak terlantar
 
-Pasal 34 ayat 1 UUD 1945 berbunyi "fakir miskin dan anak-anak terlantar dipelihara oleh negara". Subjek pasal ini adalah negara, sehingga implementasinya berupa program atau kebijakan pemerintah. Program Kartu Indonesia Pintar merupakan program pemerintah, sehingga dapat menjadi contoh implementasi pasal ini. Donasi yang dikumpulkan perorangan atau organisasi masyarakat untuk keluarga miskin adalah bantuan warga, bukan pelaksanaan kewajiban negara dalam pasal tersebut (catatan 45, soal 1).
+Pasal 34 ayat 1 UUD 1945 berbunyi "fakir miskin dan anak-anak terlantar dipelihara oleh negara". Subjek pasal ini adalah negara, sehingga implementasinya berupa program atau kebijakan pemerintah. Program Kartu Indonesia Pintar merupakan program pemerintah, sehingga dapat menjadi contoh implementasi pasal ini. Donasi yang dikumpulkan perorangan atau organisasi masyarakat untuk keluarga miskin adalah bantuan warga, bukan pelaksanaan kewajiban negara dalam pasal tersebut (video 45, soal 1).
 
 ### Pola soal pasal UUD 1945
 
-Soal implementasi pasal menyajikan bunyi pasal lalu meminta Anda memilih perilaku atau kebijakan yang sesuai. Soal makna meminta opsi yang mencakup seluruh isi pasal. Pada soal implementasi, satu atau dua frasa yang masih sesuai konteks pasal sudah cukup (catatan 48).
+Soal implementasi pasal menyajikan bunyi pasal lalu meminta Anda memilih perilaku atau kebijakan yang sesuai. Soal makna meminta opsi yang mencakup seluruh isi pasal. Pada soal implementasi, satu atau dua frasa yang masih sesuai konteks pasal sudah cukup (video 48).
 
 Beberapa hal yang perlu diperhatikan saat membaca soal:
 
-- Baca dulu pertanyaan dan subjeknya. "Negara", "warga negara", dan "pemerintah" tidak selalu bisa ditukar. Pasal yang menyebut "warga negara berhak" menuntut opsi dengan "negara wajib", bukan "negara berhak" (catatan 46).
-- Jangan melebarkan pasal. Pasal 27 ayat 2 terkait pekerjaan yang layak bagi kemanusiaan, sedangkan makanan, pakaian, dan tempat tinggal termasuk ketentuan tentang kehidupan atau penghidupan yang layak (catatan 46).
-- Perhatikan kata negasi. Pertanyaan "yang bukan" meminta opsi pengecualian (catatan 18, soal 4).
-- Pada Pasal 34 ayat 1, subjeknya negara. Pilih program pemerintah, bukan donasi pribadi (catatan 45, soal 1).
+- Baca dulu pertanyaan dan subjeknya. "Negara", "warga negara", dan "pemerintah" tidak selalu bisa ditukar. Pasal yang menyebut "warga negara berhak" menuntut opsi dengan "negara wajib", bukan "negara berhak" (video 46).
+- Jangan melebarkan pasal. Pasal 27 ayat 2 terkait pekerjaan yang layak bagi kemanusiaan, sedangkan makanan, pakaian, dan tempat tinggal termasuk ketentuan tentang kehidupan atau penghidupan yang layak (video 46).
+- Perhatikan kata negasi. Pertanyaan "yang bukan" meminta opsi pengecualian (video 18, soal 4).
+- Pada Pasal 34 ayat 1, subjeknya negara. Pilih program pemerintah, bukan donasi pribadi (video 45, soal 1).
 
 ## Contoh soal dan pembahasan
 
@@ -904,7 +904,7 @@ Jawaban: E. Dalam melaksanakan tugas, pemerintah terikat pada hukum yang berlaku
 
 Pembahasan: Pemerintah adalah penyelenggara negara. Dalam melaksanakan tugas dan wewenangnya, pemerintah harus taat dan terikat pada hukum. Opsi A juga bagus, tetapi yang sesuai dengan konteks narasi dan pertanyaan adalah E. Negara hukum berarti segala tingkah laku pemerintah dan warga negara harus diikat hukum.
 
-(Sumber: catatan 24, soal 7)
+(Sumber: video 24, soal 7)
 
 ### Contoh soal 2
 
@@ -920,7 +920,7 @@ Jawaban: A. Mewujudkan kekuasaan negara yang sederajat dan saling mengontrol sat
 
 Pembahasan: Paham konstitusionalisme berarti lembaga negara tunduk pada UUD. Setelah amandemen, lembaga negara bersifat sejajar dan tidak ada lembaga tertinggi, sehingga saling mengontrol dan mengawasi. Opsi B salah karena rakyat memang pemegang kedaulatan, tetapi tidak berwenang langsung mengatur pemerintahan. Opsi C salah karena kekuasaan negara saling berhubungan. Opsi D salah karena tugas pejabat legislatif semestinya sesuai undang-undang, bukan kebijakan organisasi politik. Opsi E salah karena Presiden harus bekerja sama dengan DPR, MK, dan MA.
 
-(Sumber: catatan 42, soal 3)
+(Sumber: video 42, soal 3)
 
 ### Contoh soal 3
 
@@ -936,7 +936,7 @@ Jawaban: C. Kewajiban untuk menjunjung hukum dan pemerintahan
 
 Pembahasan: Opsi C merangkum opsi lain dan mencakup kedua unsur pasal. Frasa "dan" berarti kedudukan yang sama berlaku dalam hukum dan pemerintahan sekaligus; opsi A hanya menyangkut hukum, opsi D hanya pemerintahan, dan opsi E hanya hukum. Opsi B tidak diatur di Pasal 27 ayat 1; materi organisasi dan berkumpul ada di Pasal 28. Cara cepat: cari opsi yang sudah merangkum jawaban lain. Pasal 27 ayat 1 disebut sering muncul di TWK.
 
-(Sumber: catatan 48, soal 3)
+(Sumber: video 48, soal 3)
 
 ## Latihan
 
@@ -992,11 +992,11 @@ E. Darso membuat organisasi Berbagi Peduli dan rutin memberikan bantuan sembako 
 
 ## Kunci jawaban
 
-1. D — Menciptakan pemerintahan yang demokratis dan akuntabel (catatan 27, soal 10)
-2. A — UUD 1945 hanya mengatur hukum tertulis saja (catatan 61, soal 7)
-3. E — Menjaga toleransi dan menghindari konflik dalam kehidupan masyarakat (catatan 18, soal 4)
-4. C — Mengikuti pelatihan dasar kemiliteran secara wajib (catatan 45, soal 4)
-5. B — Orang tua Bima bekerja serabutan sehingga ia mendapatkan bantuan Kartu Indonesia Pintar (catatan 45, soal 1)
+1. D — Menciptakan pemerintahan yang demokratis dan akuntabel (video 27, soal 10)
+2. A — UUD 1945 hanya mengatur hukum tertulis saja (video 61, soal 7)
+3. E — Menjaga toleransi dan menghindari konflik dalam kehidupan masyarakat (video 18, soal 4)
+4. C — Mengikuti pelatihan dasar kemiliteran secara wajib (video 45, soal 4)
+5. B — Orang tua Bima bekerja serabutan sehingga ia mendapatkan bantuan Kartu Indonesia Pintar (video 45, soal 1)
 
 ## Rangkuman
 
@@ -1009,26 +1009,26 @@ E. Darso membuat organisasi Berbagi Peduli dan rutin memberikan bantuan sembako 
 - Pasal 30 ayat 2 mengatur sishankamrata dengan ciri kerakyatan, kesemestaan, dan kewilayahan. Pasal 33 menekankan usaha bersama dan asas kekeluargaan, serta penguasaan cabang produksi penting oleh negara.
 - Pasal 34 ayat 1 menempatkan negara sebagai pemelihara fakir miskin dan anak terlantar. Implementasinya berupa program pemerintah, bukan donasi perorangan.
 
-Sumber catatan: 12, 13, 17, 46, 48, 50. Soal lintas-catatan: 18, 24, 27, 42, 45, 61.
+Sumber video: 12, 13, 17, 46, 48, 50. Soal dari video lain: 18, 24, 27, 42, 45, 61.
 
 # Bab 4 — Lembaga negara, demokrasi, pemilu, dan otonomi daerah
 
-Sumber: catatan 03, 07, 11, 14, 15, 16, 21, 23, 27, 28, 36, 47, 52.
+Sumber: video 03, 07, 11, 14, 15, 16, 21, 23, 27, 28, 36, 47, 52.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
-- Catatan 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
-- Catatan 11 — https://www.youtube.com/watch?v=sFjbUuFmefg
-- Catatan 14 — https://www.youtube.com/watch?v=KHSK5zqPG7o
-- Catatan 15 — https://www.youtube.com/watch?v=o7NrfszFGgc
-- Catatan 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
-- Catatan 21 — https://www.youtube.com/watch?v=kIDiAKx-vtE
-- Catatan 23 — https://www.youtube.com/watch?v=_uPwsZproD8
-- Catatan 27 — https://www.youtube.com/watch?v=Zf1JrJdf9Jc
-- Catatan 28 — https://www.youtube.com/watch?v=AtpiRkdg4CE
-- Catatan 36 — https://www.youtube.com/watch?v=oNiZm7Lr3-4
-- Catatan 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
-- Catatan 52 — https://www.youtube.com/watch?v=Sqee6BL3sAI
+- Video 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
+- Video 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
+- Video 11 — https://www.youtube.com/watch?v=sFjbUuFmefg
+- Video 14 — https://www.youtube.com/watch?v=KHSK5zqPG7o
+- Video 15 — https://www.youtube.com/watch?v=o7NrfszFGgc
+- Video 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
+- Video 21 — https://www.youtube.com/watch?v=kIDiAKx-vtE
+- Video 23 — https://www.youtube.com/watch?v=_uPwsZproD8
+- Video 27 — https://www.youtube.com/watch?v=Zf1JrJdf9Jc
+- Video 28 — https://www.youtube.com/watch?v=AtpiRkdg4CE
+- Video 36 — https://www.youtube.com/watch?v=oNiZm7Lr3-4
+- Video 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
+- Video 52 — https://www.youtube.com/watch?v=Sqee6BL3sAI
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -1056,7 +1056,7 @@ Undang-undang dibentuk bersama Presiden dan DPR, dengan DPD ikut mengajukan usul
 
 DPR punya tiga fungsi utama: legislasi, anggaran, dan pengawasan. DPR merancang undang-undang, membahas dan memberi persetujuan APBN, lalu mengawasi pelaksanaan undang-undang dan APBN. Presiden yang mengajukan APBN. DPR tidak mengalokasikan anggaran; DPR membahas, menyetujui, atau menolak. Karena anggota DPR dipilih dalam pemilu, DPR merupakan representasi rakyat.
 
-MPR terdiri atas anggota DPR dan DPD yang dipilih melalui pemilihan umum (Pasal 2 ayat 1, menurut pembacaan soal di catatan 11). Pemilu untuk memilih wakil rakyat memperkuat kedaulatan rakyat dan demokrasi.
+MPR terdiri atas anggota DPR dan DPD yang dipilih melalui pemilihan umum (Pasal 2 ayat 1, menurut pembacaan soal di video 11). Pemilu untuk memilih wakil rakyat memperkuat kedaulatan rakyat dan demokrasi.
 
 DPD mengajukan rancangan undang-undang yang berkaitan dengan otonomi daerah, pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam, dan pengelolaan sumber daya ekonomi daerah. DPD tidak mengajukan RUU yang berlingkup nasional seperti kebijakan fiskal dan anggaran negara, pertahanan dan keamanan, serta hukum pidana dan perdata.
 
@@ -1069,7 +1069,7 @@ Grasi, rehabilitasi, amnesti, dan abolisi adalah hak prerogatif presiden yang di
 - Amnesti: pengampunan atau penghapusan hukuman untuk pidana tertentu, umumnya bernuansa politik. Bisa diberikan kepada kelompok.
 - Abolisi: penghentian proses hukum yang sedang berjalan sebelum ada putusan tetap. Diberikan kepada individu.
 
-Tujuan meminta pertimbangan adalah check and balance dan mencegah penyalahgunaan kekuasaan secara absolut oleh presiden. Presiden juga tidak dapat membubarkan DPR [CEK: pembicara menyebut Pasal 7C dan ragu; perlu verifikasi]. Pengumuman perang dan perdamaian memerlukan persetujuan DPR, sedangkan penetapan keadaan bahaya tidak memerlukan persetujuan DPR karena bersifat mendesak. [CEK: urutan ayat Pasal 14 tidak disebut tegas oleh pembicara; catatan 15 memakai urutan yang disimpulkan dari penyampaian.]
+Tujuan meminta pertimbangan adalah check and balance dan mencegah penyalahgunaan kekuasaan secara absolut oleh presiden. Presiden juga tidak dapat membubarkan DPR [CEK: pembicara menyebut Pasal 7C dan ragu; perlu verifikasi]. Pengumuman perang dan perdamaian memerlukan persetujuan DPR, sedangkan penetapan keadaan bahaya tidak memerlukan persetujuan DPR karena bersifat mendesak. [CEK: urutan ayat Pasal 14 tidak disebut tegas oleh pembicara; video 15 memakai urutan yang disimpulkan dari penyampaian.]
 
 Masa jabatan presiden dan wakil presiden 5 tahun dan dapat dipilih kembali untuk satu masa jabatan berikutnya (Pasal 7). Pembatasan ini dimaksudkan mencegah kekuasaan otoriter dan absolut.
 
@@ -1124,7 +1124,7 @@ Jawaban: E. RUU tentang hukum pidana dan perdata
 
 Pembahasan: Hukum pidana dan perdata berlingkup nasional, sedangkan DPD hanya bergerak di lingkup daerah dan otonomi daerah. Pembicara juga menyebut RUU nasional yang tidak dapat diajukan DPD: kebijakan fiskal dan anggaran negara, pertahanan dan keamanan, serta hukum pidana dan perdata.
 
-(Sumber: catatan 28, soal 4)
+(Sumber: video 28, soal 4)
 
 ### Contoh soal 2
 
@@ -1139,7 +1139,7 @@ Jawaban: B. Mencegah penyalahgunaan kekuasaan secara absolut oleh presiden
 
 Pembahasan: Tujuan check and balance adalah mencegah kekuasaan absolut atau otoriter pada presiden dan menjaga kerja sama antarlembaga. Opsi A bukan tentang mempercepat keputusan. Opsi C keliru karena check and balance adalah kerja sama, bukan pembagian tanggung jawab hukum. Opsi D dan E masih mungkin, tetapi B yang paling tepat.
 
-(Sumber: catatan 15, soal 5)
+(Sumber: video 15, soal 5)
 
 ### Contoh soal 3
 
@@ -1154,7 +1154,7 @@ Jawaban: C
 
 Pembahasan: Tidak ada lembaga tertinggi negara; semua lembaga sejajar, jadi A salah. Putusan MK final dan mengikat sehingga tidak dapat diubah lembaga lain, jadi B salah. D salah karena narasi menyebut kemungkinan kesalahan. E tidak sesuai narasi. C benar karena hanya MK yang diberi wewenang oleh UUD 1945 dan undang-undang; kewenangan itu tidak dapat diwakilkan ke KPU atau DPR.
 
-(Sumber: catatan 36, soal 8)
+(Sumber: video 36, soal 8)
 
 ## Latihan
 
@@ -1167,7 +1167,7 @@ C. MK kehilangan kewenangannya untuk menguji sengketa pemilu
 D. Diadakan pemilu ulang di seluruh daerah pemilihan terkait
 E. Keputusan MK bersifat rekomendasi dan pertimbangan
 
-(Sumber: catatan 21, soal 3)
+(Sumber: video 21, soal 3)
 
 ### 2.
 
@@ -1178,7 +1178,7 @@ C. Meningkatkan partisipasi masyarakat dalam rangka mencapai tujuan pembangunan 
 D. Meningkatkan partisipasi rakyat untuk mengedepankan dialog dalam memecahkan masalah bangsa (bisa sila 3 atau sila 4)
 E. Jaminan pemerintah terhadap kebebasan berserikat, berpendapat, dan berkumpul (sila 4)
 
-(Sumber: catatan 27, soal 3)
+(Sumber: video 27, soal 3)
 
 ### 3.
 
@@ -1189,7 +1189,7 @@ C. Agar grasi dan rehabilitasi yang diberikan dapat dipertanggungjawabkan di had
 D. Karena presiden memiliki kewenangan untuk mengontrol dan mengawasi MA
 E. Untuk memastikan bahwa keputusan tersebut tidak bertentangan dengan hukum dan keputusan hakim
 
-(Sumber: catatan 28, soal 5)
+(Sumber: video 28, soal 5)
 
 ### 4.
 
@@ -1200,7 +1200,7 @@ C. Kekuasaan eksekutif yang otoriter dan absolut
 D. Ketidakpercayaan masyarakat terhadap penegakan hukum
 E. Undang-undang dan kebijakan pemerintah tidak akan terlaksana dengan baik
 
-(Sumber: catatan 28, soal 7)
+(Sumber: video 28, soal 7)
 
 ### 5.
 
@@ -1211,7 +1211,7 @@ C. Karena presiden memiliki kekuasaan yang lebih tinggi dibandingkan DPR
 D. Karena keadaan bahaya merupakan keputusan yang bersifat mendesak dan memerlukan tindakan cepat dari presiden
 E. Karena keputusan tersebut harus diambil secara kolektif oleh seluruh lembaga negara
 
-(Sumber: catatan 28, soal 8)
+(Sumber: video 28, soal 8)
 
 ### 6.
 
@@ -1222,7 +1222,7 @@ C. Memastikan APBN yang disusun sesuai dengan kebutuhan dan dapat dialokasikan d
 D. Memastikan bahwa APBN disusun sesuai dengan undang-undang yang berlaku
 E. Mencegah penyalahgunaan wewenang dan memastikan anggaran digunakan secara efektif dan efisien
 
-(Sumber: catatan 52, soal 2)
+(Sumber: video 52, soal 2)
 
 ### 7.
 
@@ -1233,17 +1233,17 @@ C. Presiden dan Komisi Yudisial secara bersama-sama mengambil keputusan final
 D. Presiden dalam pengangkatan dan memberhentikan Hakim Agung tidak perlu mempertimbangkan
 E. Rekomendasi Komisi Yudisial menjadi satu-satunya pertimbangan
 
-(Sumber: catatan 52, soal 5)
+(Sumber: video 52, soal 5)
 
 ## Kunci jawaban
 
-1. D — Diadakan pemilu ulang di seluruh daerah pemilihan terkait (catatan 21, soal 3)
-2. C — Meningkatkan partisipasi masyarakat dalam rangka mencapai tujuan pembangunan yang adil dan merata (catatan 27, soal 3)
-3. E — Untuk memastikan bahwa keputusan tersebut tidak bertentangan dengan hukum dan keputusan hakim (catatan 28, soal 5)
-4. D — Ketidakpercayaan masyarakat terhadap penegakan hukum (catatan 28, soal 7)
-5. D — Karena keadaan bahaya merupakan keputusan yang bersifat mendesak dan memerlukan tindakan cepat dari presiden (catatan 28, soal 8)
-6. C — Memastikan APBN yang disusun sesuai dengan kebutuhan dan dapat dialokasikan dengan tepat kepada rakyat miskin dan kurang mampu (catatan 52, soal 2)
-7. B — Presiden memberikan keputusan final terkait pengangkatan dan pemberhentian Hakim Agung (catatan 52, soal 5)
+1. D — Diadakan pemilu ulang di seluruh daerah pemilihan terkait (video 21, soal 3)
+2. C — Meningkatkan partisipasi masyarakat dalam rangka mencapai tujuan pembangunan yang adil dan merata (video 27, soal 3)
+3. E — Untuk memastikan bahwa keputusan tersebut tidak bertentangan dengan hukum dan keputusan hakim (video 28, soal 5)
+4. D — Ketidakpercayaan masyarakat terhadap penegakan hukum (video 28, soal 7)
+5. D — Karena keadaan bahaya merupakan keputusan yang bersifat mendesak dan memerlukan tindakan cepat dari presiden (video 28, soal 8)
+6. C — Memastikan APBN yang disusun sesuai dengan kebutuhan dan dapat dialokasikan dengan tepat kepada rakyat miskin dan kurang mampu (video 52, soal 2)
+7. B — Presiden memberikan keputusan final terkait pengangkatan dan pemberhentian Hakim Agung (video 52, soal 5)
 
 ## Rangkuman
 
@@ -1258,22 +1258,22 @@ E. Rekomendasi Komisi Yudisial menjadi satu-satunya pertimbangan
 
 # Bab 5 — Nasionalisme, bela negara, NKRI, Bhinneka Tunggal Ika, dan ketahanan nasional
 
-Sumber: catatan 20, 26, 29, 32, 38, 39, 45, 53, 55, 56, 58, 63.
+Sumber: video 20, 26, 29, 32, 38, 39, 45, 53, 55, 56, 58, 63.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 20 — https://www.youtube.com/watch?v=2O575GU6874
-- Catatan 26 — https://www.youtube.com/watch?v=t5D_lcnB1p4
-- Catatan 29 — https://www.youtube.com/watch?v=pErwfen8kUM
-- Catatan 32 — https://www.youtube.com/watch?v=hiC9cLxevTg
-- Catatan 38 — https://www.youtube.com/watch?v=_RSfo1f6IgQ
-- Catatan 39 — https://www.youtube.com/watch?v=5CXsIEoOaMk
-- Catatan 45 — https://www.youtube.com/watch?v=sZWOpJke068
-- Catatan 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
-- Catatan 53 — https://www.youtube.com/watch?v=qfaTYWvwelc
-- Catatan 55 — https://www.youtube.com/watch?v=wQ475crSyUA
-- Catatan 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
-- Catatan 58 — https://www.youtube.com/watch?v=6WeQ9w9P83E
-- Catatan 63 — https://www.youtube.com/watch?v=TFVJrj-RPwg
+- Video 20 — https://www.youtube.com/watch?v=2O575GU6874
+- Video 26 — https://www.youtube.com/watch?v=t5D_lcnB1p4
+- Video 29 — https://www.youtube.com/watch?v=pErwfen8kUM
+- Video 32 — https://www.youtube.com/watch?v=hiC9cLxevTg
+- Video 38 — https://www.youtube.com/watch?v=_RSfo1f6IgQ
+- Video 39 — https://www.youtube.com/watch?v=5CXsIEoOaMk
+- Video 45 — https://www.youtube.com/watch?v=sZWOpJke068
+- Video 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
+- Video 53 — https://www.youtube.com/watch?v=qfaTYWvwelc
+- Video 55 — https://www.youtube.com/watch?v=wQ475crSyUA
+- Video 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
+- Video 58 — https://www.youtube.com/watch?v=6WeQ9w9P83E
+- Video 63 — https://www.youtube.com/watch?v=TFVJrj-RPwg
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -1294,9 +1294,9 @@ Modul belajar tidak resmi; pembahasan lengkap ada di video aslinya.
 
 Nasionalisme adalah konsep atau ideologi yang mementingkan identitas nasional, kesatuan, dan kepentingan nasional suatu bangsa. Tujuan tes nasionalisme dalam TWK adalah mewujudkan kepentingan nasional dengan tetap mempertahankan identitas nasional. Tiga kata kuncinya: identitas nasional, persatuan dan kesatuan, serta kepentingan atau cita-cita nasional.
 
-Kepentingan nasional dikaitkan dengan empat cita-cita dalam Pembukaan UUD 1945 alinea keempat. Catatan 32 menyebut empat tujuan negara: menjaga seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia. Catatan 63 menyebut empat cita-cita: memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, ikut serta dalam perdamaian dunia, dan menciptakan keadilan sosial bagi seluruh rakyat Indonesia. Daftar kedua catatan berbeda, meskipun sama-sama merujuk Pembukaan UUD 1945 alinea keempat. [CEK: perbedaan rumusan antara catatan 32 dan 63; periksa teks resmi Pembukaan UUD 1945.]
+Kepentingan nasional dikaitkan dengan empat cita-cita dalam Pembukaan UUD 1945 alinea keempat. Video 32 menyebut empat tujuan negara: menjaga seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia. Video 63 menyebut empat cita-cita: memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, ikut serta dalam perdamaian dunia, dan menciptakan keadilan sosial bagi seluruh rakyat Indonesia. Daftar kedua video berbeda, meskipun sama-sama merujuk Pembukaan UUD 1945 alinea keempat. [CEK: perbedaan rumusan antara video 32 dan 63; periksa teks resmi Pembukaan UUD 1945.]
 
-Pembicara di catatan 32 menyebut lima unsur nasionalisme: cinta tanah air, persatuan dan kesatuan, kemandirian bangsa, identitas nasional, serta kepedulian sosial dan partisipasi aktif dalam pembangunan. Catatan 63 menyebut lima prinsip nasionalisme: unity (kesatuan), liberty (kebebasan), equality (kesamaan), personality (kepribadian), dan achievement (prestasi). Catatan 39 menyebut prinsip kebebasan, kesamaan, dan kepribadian; sisanya tidak terdengar. [CEK: istilah dan jumlah unsur nasionalisme berbeda antarcatatan.]
+Pembicara di video 32 menyebut lima unsur nasionalisme: cinta tanah air, persatuan dan kesatuan, kemandirian bangsa, identitas nasional, serta kepedulian sosial dan partisipasi aktif dalam pembangunan. Video 63 menyebut lima prinsip nasionalisme: unity (kesatuan), liberty (kebebasan), equality (kesamaan), personality (kepribadian), dan achievement (prestasi). Video 39 menyebut prinsip kebebasan, kesamaan, dan kepribadian; sisanya tidak terdengar. [CEK: istilah dan jumlah unsur nasionalisme berbeda antarvideo.]
 
 Nasionalisme Indonesia bersifat inklusif. Bangsa Indonesia bangga pada identitas sendiri, tetap menghormati bangsa lain, memfilter budaya asing yang tidak sesuai Pancasila, dan menjunjung perdamaian. Chauvinisme (menganggap bangsa sendiri paling unggul), primordialisme, dan separatisme bertentangan dengan nasionalisme.
 
@@ -1314,7 +1314,7 @@ Identitas nasional meliputi bahasa Indonesia, bendera Merah Putih, lagu Indonesi
 
 Budi Utomo berdiri pada 1908 dan menandai kebangkitan nasional. Kaum terpelajar membuat masyarakat lebih kritis terhadap penjajahan. Kongres Pemuda I bertujuan menumbuhkan kerja sama antarorganisasi kepemudaan dan menyamakan persepsi menuju kemerdekaan. Kongres Pemuda II menghasilkan Sumpah Pemuda 1928: berbangsa satu, bertanah air satu, berbahasa satu. Bahasa Indonesia menjadi bahasa pemersatu. Sebelum Sumpah Pemuda, perlawanan bersifat kedaerahan dan lebih mudah digagalkan.
 
-Fase nasionalisme menurut catatan 55 dan 63:
+Fase nasionalisme menurut video 55 dan 63:
 
 - Awal pergerakan: kebangkitan nasional 1908, lalu Sumpah Pemuda 1928. Perlawanan berubah dari kedaerahan menjadi perjuangan terstruktur dengan tujuan kemerdekaan.
 - Awal kemerdekaan: Belanda masih berupaya kembali, sehingga perjuangan masih berupa revolusi fisik. Contoh: Bandung Lautan Api.
@@ -1336,7 +1336,7 @@ Penyelesaian konflik dapat melalui mediasi (pihak ketiga), kompromi (kesepakatan
 
 ### Wawasan nusantara dan ATHG
 
-Wawasan nusantara bertujuan menumbuhkan kebanggaan terhadap bangsa dan identitasnya serta menjaga persatuan. Urutannya: rasa kebangsaan, wawasan kebangsaan, lalu wawasan nusantara. Pembicara di catatan 47 mendefinisikannya sebagai cara pandang dan sikap terhadap diri dan lingkungan yang bernilai strategis, mengutamakan persatuan dan kesatuan. [CEK: transkrip menyebut "serba seragam"; kemungkinan salah dengar.]
+Wawasan nusantara bertujuan menumbuhkan kebanggaan terhadap bangsa dan identitasnya serta menjaga persatuan. Urutannya: rasa kebangsaan, wawasan kebangsaan, lalu wawasan nusantara. Pembicara di video 47 mendefinisikannya sebagai cara pandang dan sikap terhadap diri dan lingkungan yang bernilai strategis, mengutamakan persatuan dan kesatuan. [CEK: transkrip menyebut "serba seragam"; kemungkinan salah dengar.]
 
 ATHG berarti ancaman, tantangan, hambatan, dan gangguan. Contohnya ideologi asing, perubahan iklim, ketidaksetaraan distribusi kekayaan alam, separatisme, radikalisme, budaya asing yang bertentangan dengan Pancasila, dan ancaman bidang politik. ATHG dapat masuk ke tema nasionalisme, wawasan nusantara, maupun bela negara.
 
@@ -1367,7 +1367,7 @@ Spektrum bela negara meliputi nonfisik (psikologis) dan fisik (militer). Nonfisi
 
 ### Membedakan cinta tanah air, nasionalisme, patriotisme, dan bela negara
 
-Pembicara di catatan 63 menyusun urutan tingkatan: cinta tanah air, nasionalisme, patriotisme, bela negara. Namun ia juga mengakui batas antarkonsep tipis dan bergantung pada penekanan narasi soal.
+Pembicara di video 63 menyusun urutan tingkatan: cinta tanah air, nasionalisme, patriotisme, bela negara. Namun ia juga mengakui batas antarkonsep tipis dan bergantung pada penekanan narasi soal.
 
 - Cinta tanah air: rasa cinta yang tumbuh sendiri, belum tentu berupa tindakan. Contoh: memakai batik karena suka, menonton tari tradisional.
 - Nasionalisme: rasa bangga dan ingin mengenalkan serta menjaga bangsa. Contoh: memakai batik di luar negeri untuk menunjukkan identitas Indonesia, mengenalkan budaya di media, atau mencetak prestasi sebagai wakil Indonesia.
@@ -1391,7 +1391,7 @@ Jawaban: C. Meningkatkan kerja sama internasional dalam mengurangi emisi karbon
 
 Pembahasan: Perubahan iklim adalah tantangan global; emisi karbon berasal dari banyak negara sehingga penanganannya memerlukan kerja sama internasional. Opsi A tidak berhubungan dengan iklim. Opsi E lebih merupakan peran masyarakat. Opsi B dan D masuk, tetapi C yang paling tepat untuk kata kunci "perubahan iklim" dan "peran pemerintah".
 
-(Sumber: catatan 26, soal 2)
+(Sumber: video 26, soal 2)
 
 ### Contoh soal 2
 
@@ -1406,7 +1406,7 @@ Jawaban: D. Kesadaran atas tanggung jawab sebagai warga negara Indonesia yang hi
 
 Pembahasan: Opsi A termasuk rela berkorban. Opsi B dan E termasuk kemampuan awal bela negara. Opsi C termasuk cinta tanah air. Opsi D menekankan persatuan dan tanggung jawab terhadap keberagaman. Semua opsi memuat kata "sadar", sehingga yang dinilai maknanya.
 
-(Sumber: catatan 58, soal 1)
+(Sumber: video 58, soal 1)
 
 ### Contoh soal 3
 
@@ -1421,7 +1421,7 @@ Jawaban: B. Menjaga dan mempertahankan Negara Kesatuan Republik Indonesia
 
 Pembahasan: Opsi C terlalu umum. Opsi D beririsan dengan nasionalisme. Opsi A dan E merupakan bagian dari menjaga NKRI. Opsi B paling mencakup keseluruhan.
 
-(Sumber: catatan 53, soal 2)
+(Sumber: video 53, soal 2)
 
 ## Latihan
 
@@ -1434,7 +1434,7 @@ C. Dengan mendorong penerapan otonomi daerah secara progresif
 D. Dengan menggalang kesepahaman dan dialog antar warga
 E. Dengan melarang seluruh kegiatan politik
 
-(Sumber: catatan 26, soal 4)
+(Sumber: video 26, soal 4)
 
 ### 2.
 
@@ -1445,7 +1445,7 @@ C. Pelaksanaan UUD 45 sebagai kewajiban dasar warga negara
 D. Ideologi Pancasila yang menjadi sumber kekuatan bangsa
 E. Kemampuan aparatur negara atau militer dan sumber daya nasional
 
-(Sumber: catatan 38, soal 2)
+(Sumber: video 38, soal 2)
 
 ### 3.
 
@@ -1456,7 +1456,7 @@ C. Mendorong terbentuknya integrasi nasional
 D. Menghormati dan menjaga identitas nasional
 E. Menghargai keberagaman yang ada
 
-(Sumber: catatan 39, soal 5)
+(Sumber: video 39, soal 5)
 
 ### 4.
 
@@ -1467,7 +1467,7 @@ C. Membubarkan kegiatan kelompok-kelompok politik yang dicurigai memiliki pandan
 D. Memperketat kontrol media massa dan media sosial mencegah penyebaran propaganda politik
 E. Mendorong dialog dan komunikasi antar kelompok-kelompok politik yang berbeda
 
-(Sumber: catatan 45, soal 6)
+(Sumber: video 45, soal 6)
 
 ### 5.
 
@@ -1478,7 +1478,7 @@ C. Menumbuhkan sikap berani dan pantang menyerah demi kemajuan bangsa
 D. Mengajarkan untuk mendahulukan kewajiban daripada haknya
 E. Menumbuhkan kepedulian sosial atas dasar empati dan kasih sayang
 
-(Sumber: catatan 58, soal 3)
+(Sumber: video 58, soal 3)
 
 ### 6.
 
@@ -1489,7 +1489,7 @@ C. Menjunjung tinggi nilai musyawarah dalam setiap penyelesaian konflik
 D. Mengedepankan keadilan dalam kehidupan bermasyarakat, berbangsa, dan bernegara
 E. Menjunjung tinggi semangat persatuan di tengah keberagaman
 
-(Sumber: catatan 20, soal 5)
+(Sumber: video 20, soal 5)
 
 ### 7.
 
@@ -1500,17 +1500,17 @@ C. Literasi digital
 D. Menciptakan lapangan kerja
 E. Penegakan hukum dan pemerataan pembangunan
 
-(Sumber: catatan 63, soal 5)
+(Sumber: video 63, soal 5)
 
 ## Kunci jawaban
 
-1. D — Dengan menggalang kesepahaman dan dialog antar warga (catatan 26, soal 4)
-2. A — Kesadaran atas hak dan kewajiban warga negara (catatan 38, soal 2)
-3. D — Menghormati dan menjaga identitas nasional (catatan 39, soal 5)
-4. E — Mendorong dialog dan komunikasi antar kelompok-kelompok politik yang berbeda (catatan 45, soal 6)
-5. B — Menumbuhkan sikap saling menghormati serta taat kepada aturan sekolah (catatan 58, soal 3)
-6. E — Menjunjung tinggi semangat persatuan di tengah keberagaman (catatan 20, soal 5)
-7. B — Penguatan pendidikan karakter (catatan 63, soal 5)
+1. D — Dengan menggalang kesepahaman dan dialog antar warga (video 26, soal 4)
+2. A — Kesadaran atas hak dan kewajiban warga negara (video 38, soal 2)
+3. D — Menghormati dan menjaga identitas nasional (video 39, soal 5)
+4. E — Mendorong dialog dan komunikasi antar kelompok-kelompok politik yang berbeda (video 45, soal 6)
+5. B — Menumbuhkan sikap saling menghormati serta taat kepada aturan sekolah (video 58, soal 3)
+6. E — Menjunjung tinggi semangat persatuan di tengah keberagaman (video 20, soal 5)
+7. B — Penguatan pendidikan karakter (video 63, soal 5)
 
 ## Rangkuman
 
@@ -1524,19 +1524,19 @@ E. Penegakan hukum dan pemerataan pembangunan
 
 # Bab 6 — Integritas
 
-Sumber: catatan 10, 24, 25, 33, 41, 51, 57, 61, 62.
+Sumber: video 10, 24, 25, 33, 41, 51, 57, 61, 62.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 10 — https://www.youtube.com/watch?v=0-j0vNXfW_w
-- Catatan 24 — https://www.youtube.com/watch?v=AVkBQsP3vP0
-- Catatan 25 — https://www.youtube.com/watch?v=iT3j4Hzv0Ks
-- Catatan 33 — https://www.youtube.com/watch?v=Cvl4PL9ZUtU
-- Catatan 41 — https://www.youtube.com/watch?v=zAEgaQvtsQI
-- Catatan 44 — https://www.youtube.com/watch?v=Kcdn2zmYrjM
-- Catatan 51 — https://www.youtube.com/watch?v=ZXLzPxhhd80
-- Catatan 57 — https://www.youtube.com/watch?v=VMMV2VNyDJM
-- Catatan 61 — https://www.youtube.com/watch?v=nC8RDbto8Qo
-- Catatan 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
+- Video 10 — https://www.youtube.com/watch?v=0-j0vNXfW_w
+- Video 24 — https://www.youtube.com/watch?v=AVkBQsP3vP0
+- Video 25 — https://www.youtube.com/watch?v=iT3j4Hzv0Ks
+- Video 33 — https://www.youtube.com/watch?v=Cvl4PL9ZUtU
+- Video 41 — https://www.youtube.com/watch?v=zAEgaQvtsQI
+- Video 44 — https://www.youtube.com/watch?v=Kcdn2zmYrjM
+- Video 51 — https://www.youtube.com/watch?v=ZXLzPxhhd80
+- Video 57 — https://www.youtube.com/watch?v=VMMV2VNyDJM
+- Video 61 — https://www.youtube.com/watch?v=nC8RDbto8Qo
+- Video 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -1569,7 +1569,7 @@ Rumus menjawab soal integritas: hindari opsi yang hanya menguntungkan diri sendi
 
 ### Sembilan nilai integritas KPK
 
-Pembicara membagi sembilan nilai KPK ke dalam tiga kelompok: aspek inti (jujur, disiplin, tanggung jawab), etos kerja (mandiri, kerja keras, sederhana), dan sikap (berani, adil, peduli). [CEK: pembagian kelompok ini mengikuti catatan 33; pembicara menekankan tiap nilai punya penjabaran.]
+Pembicara membagi sembilan nilai KPK ke dalam tiga kelompok: aspek inti (jujur, disiplin, tanggung jawab), etos kerja (mandiri, kerja keras, sederhana), dan sikap (berani, adil, peduli). [CEK: pembagian kelompok ini mengikuti video 33; pembicara menekankan tiap nilai punya penjabaran.]
 
 1. Jujur: tidak bohong, tidak curang, tidak korupsi, berani menolak ketidakjujuran, dan transparan dalam penggunaan anggaran.
 2. Tanggung jawab: mengakui dan memperbaiki kesalahan, menyelesaikan pekerjaan sesuai standar, melaksanakan amanah, siap menanggung risiko.
@@ -1581,7 +1581,7 @@ Pembicara membagi sembilan nilai KPK ke dalam tiga kelompok: aspek inti (jujur, 
 8. Peduli: memperhatikan kesulitan orang lain, membantu dengan ikhlas tanpa pamrih.
 9. Adil: tidak diskriminatif, memihak kebenaran, menegakkan supremasi hukum.
 
-Sikap integritas juga bisa dikaitkan dengan Pancasila. Catatan 41 menyebut sila pertama dengan agama, sila kedua dengan hukum dan HAM, sila ketiga dengan persatuan, sila keempat dengan politik dan musyawarah, serta sila kelima dengan keadilan sosial. Contohnya, berani membela rekan yang tidak bersalah selaras dengan sila kedua. Konsisten menjalankan hasil musyawarah dan peraturan mengarah ke sila keempat. Hidup sederhana mengarah ke sila kelima.
+Sikap integritas juga bisa dikaitkan dengan Pancasila. Video 41 menyebut sila pertama dengan agama, sila kedua dengan hukum dan HAM, sila ketiga dengan persatuan, sila keempat dengan politik dan musyawarah, serta sila kelima dengan keadilan sosial. Contohnya, berani membela rekan yang tidak bersalah selaras dengan sila kedua. Konsisten menjalankan hasil musyawarah dan peraturan mengarah ke sila keempat. Hidup sederhana mengarah ke sila kelima.
 
 ### Internalisasi, pencegahan, dan penindakan
 
@@ -1589,15 +1589,15 @@ KPK memberantas korupsi melalui tiga jalur: pendidikan, pencegahan, dan penindak
 
 Pencegahan adalah memperbaiki sistem agar korupsi tidak terjadi. Contohnya aturan larangan menerima hadiah, pengawasan ketat, sistem pelaporan, layanan digital, dan laporan LHKPN. Penindakan adalah penyelidikan, penyidikan, penuntutan, dan penangkapan terhadap korupsi yang sudah terjadi. [CEK: transkrip menyebut istilah "lkhpn"; kemungkinan LHKPN.]
 
-Soal yang menanyakan "penguatan integritas" atau "internalisasi" dijawab dengan pendidikan atau diskusi nilai. Soal yang menanyakan "pencegahan" dijawab dengan aturan, pengawasan, atau sistem pelaporan. Perekrutan berdasarkan rekam jejak bersih sebelumnya bukan internalisasi; pembicara justru menyebutnya diskriminasi. [CEK: penilaian pembicara di catatan 25.]
+Soal yang menanyakan "penguatan integritas" atau "internalisasi" dijawab dengan pendidikan atau diskusi nilai. Soal yang menanyakan "pencegahan" dijawab dengan aturan, pengawasan, atau sistem pelaporan. Perekrutan berdasarkan rekam jejak bersih sebelumnya bukan internalisasi; pembicara justru menyebutnya diskriminasi. [CEK: penilaian pembicara di video 25.]
 
 ### Integritas dalam peristiwa dan tokoh bangsa
 
 - Sumpah jabatan presiden menekankan tanggung jawab moral dan hukum untuk menjalankan amanah sesuai konstitusi. Janji dalam sumpah bukan janji kampanye.
 - Soekarno: keteguhan memperjuangkan kemerdekaan tanpa kompromi dengan penjajah menunjukkan komitmen tinggi, yang mencakup keberanian, kejujuran, dan tanggung jawab.
-- Muhammad Hatta: berjanji tidak menikah sebelum Indonesia merdeka. Ia menikah dengan Rahmi Rahim pada 18 November 1945, tiga bulan setelah proklamasi. Maharnya buku "Alam Pikiran Yunani" yang ditulis selama pembuangan di Bandaneira. [CEK: detail tanggal dan nama mengikuti catatan 10.]
+- Muhammad Hatta: berjanji tidak menikah sebelum Indonesia merdeka. Ia menikah dengan Rahmi Rahim pada 18 November 1945, tiga bulan setelah proklamasi. Maharnya buku "Alam Pikiran Yunani" yang ditulis selama pembuangan di Bandaneira. [CEK: detail tanggal dan nama mengikuti video 10.]
 - Sutan Syahrir: berkomitmen agar kemerdekaan segera diproklamasikan dan mendesak golongan tua. Sikap ini mencerminkan komitmen dan disiplin.
-- Moh. Husni Tamrin: disebut pembicara sebagai contoh integritas tokoh sejarah; ia mengutamakan kepentingan bangsa. [CEK: rincian cerita tidak terdengar lengkap di catatan 44.]
+- Moh. Husni Tamrin: disebut pembicara sebagai contoh integritas tokoh sejarah; ia mengutamakan kepentingan bangsa. [CEK: rincian cerita tidak terdengar lengkap di video 44.]
 - Syafruddin: sebagai Menteri Keuangan ia membuat "gunting Syafruddin", kebijakan memotong nilai uang menjadi setengahnya. Kebijakan itu rahasia, termasuk dari istrinya, Tengku Halimah. Sikap yang diteladani: memegang rahasia jabatan dan negara serta mendahulukan kepentingan negara di atas kepentingan pribadi.
 - Ki Hajar Dewantoro: mendirikan Taman Siswa pada 3 Juli 1922 untuk mengangkat derajat pribumi. Sikapnya: peduli pada pendidikan. Ketika mengkritik ketidakadilan pemerintah kolonial lewat tulisan, ia berani menanggung risiko dibuang ke Belanda. Keberaniannya terlihat karena risiko itu ada dalam narasi.
 - Bandung Lautan Api, 23 Maret 1946: penduduk diungsikan, bangunan penting dibakar agar Sekutu dan tentara NICA/Belanda tidak bisa memakainya sebagai markas. Sikap yang ditonjolkan: kerelaan dan semangat juang mempertahankan kemerdekaan.
@@ -1634,7 +1634,7 @@ Jawaban: C. Tanggung jawab moral dan hukum dalam menjalankan amanah sesuai denga
 
 Pembahasan: Sumpah jabatan berkaitan dengan komitmen dan tanggung jawab, bukan kejujuran secara umum. Opsi B keliru karena yang dijanjikan adalah menjalankan konstitusi, bukan program kampanye. Opsi E salah karena kesetiaan seharusnya kepada konstitusi. Antara A dan C, C paling tepat: tanggung jawab moral kepada rakyat dan tanggung jawab hukum kepada konstitusi.
 
-(Sumber: catatan 33, soal 3)
+(Sumber: video 33, soal 3)
 
 ### Contoh soal 2
 
@@ -1649,7 +1649,7 @@ Jawaban: E. Memprioritaskan kepentingan negara di atas kepentingan pribadi meski
 
 Pembahasan: Opsi B dan C jelas salah. Opsi D salah karena transparansi berarti keterbukaan, sedangkan narasinya rahasia jabatan. Opsi A dan E sama-sama menunjukkan tanggung jawab, tetapi E lebih sesuai dengan narasi: menyembunyikan kebijakan dari istri demi kepentingan negara.
 
-(Sumber: catatan 33, soal 6)
+(Sumber: video 33, soal 6)
 
 ### Contoh soal 3
 
@@ -1664,7 +1664,7 @@ Jawaban: C. Memberikan hadiah kepada dosen saat sidang skripsi agar mendapat nil
 
 Pembahasan: Soal meminta contoh yang bukan integritas. Opsi A menunjukkan kejujuran. Opsi B menunjukkan guru menolak hadiah. Opsi D dan E termasuk pendidikan antikorupsi dan pendidikan karakter. Opsi C justru tidak jujur karena memberi hadiah agar mendapat kemudahan nilai.
 
-(Sumber: catatan 62, soal 5)
+(Sumber: video 62, soal 5)
 
 ## Latihan
 
@@ -1677,7 +1677,7 @@ C. Haji Agus Salim yang menghargai penawaran R.A. Kartini meskipun memilih tidak
 D. R.A. Kartini yang dengan tulus menawarkan beasiswa kepada sahabatnya tanpa memikirkan manfaat pribadi, mencerminkan nilai kepedulian sosial
 E. Kedua tokoh yang menunjukkan komitmen terhadap prinsip-prinsip pendidikan dan keadilan sosial dengan cara masing-masing meskipun hasilnya berbeda
 
-(Sumber: catatan 33, soal 7)
+(Sumber: video 33, soal 7)
 
 ### 2.
 
@@ -1688,7 +1688,7 @@ C. Seorang pejabat harus mendahulukan kepentingan bangsa dan negara di atas sega
 D. Seorang pejabat harus menjaga rahasia jabatan dan negara
 E. Seorang pejabat hendaknya mendahulukan kepentingan rakyat di atas kepentingan pribadi
 
-(Sumber: catatan 41, soal 2)
+(Sumber: video 41, soal 2)
 
 ### 3.
 
@@ -1699,7 +1699,7 @@ C. Kepedulian tinggi dalam mempertahankan kemerdekaan
 D. Kerelaan dan semangat juang dalam mempertahankan kemerdekaan
 E. Kesetiaan kepada bangsa dan negara di atas segalanya
 
-(Sumber: catatan 41, soal 3)
+(Sumber: video 41, soal 3)
 
 ### 4.
 
@@ -1710,7 +1710,7 @@ C. Sikap tegas Ki Hajar Dewantoro terhadap ketidakadilan Belanda kepada rakyat p
 D. Tegas dan mantap menyuarakan keadilan serta kebenaran meskipun tahu risiko yang akan didapatkan
 E. Kejujuran dalam menulis sebagai bentuk perlawanan terhadap penjajah
 
-(Sumber: catatan 57, soal 5)
+(Sumber: video 57, soal 5)
 
 ### 5.
 
@@ -1721,7 +1721,7 @@ C. Mengadakan sesi diskusi rutin untuk membahas etika dan nilai-nilai kejujuran 
 D. Menerapkan sistem pelaporan
 E. Mengutamakan perekrutan karyawan dalam latar belakang yang memiliki rekam jejak bersih dalam pekerjaan sebelumnya
 
-(Sumber: catatan 25, soal 7)
+(Sumber: video 25, soal 7)
 
 ### 6.
 
@@ -1732,7 +1732,7 @@ C. Soekarno senantiasa menunjukkan sikap tegas dalam menghadapi tantangan politi
 D. Soekarno sering berkolaborasi dengan berbagai pihak untuk mencari solusi terbaik bagi masalah bangsa
 E. Soekarno selalu mendorong semangat persatuan dan kesatuan bangsa dalam setiap pidatonya, menginspirasi rakyat untuk bersatu
 
-(Sumber: catatan 24, soal 3)
+(Sumber: video 24, soal 3)
 
 ### 7.
 
@@ -1743,17 +1743,17 @@ C. Meminta maaf kepada kliennya dan berjanji akan dengan segera menyelesaikan pr
 D. Memanggil Rinto dan mencari tahu alasan Rinto belum menyelesaikan proyek dan meminta Rinto untuk meminta maaf
 E. Meminta Rinto untuk meminta maaf kepada klien dan memintanya untuk segera menyelesaikan proyek tersebut
 
-(Sumber: catatan 61, soal 10)
+(Sumber: video 61, soal 10)
 
 ## Kunci jawaban
 
-1. B — Sikap Haji Agus Salim yang mengedepankan prinsip bahwa pendidikan harus diperoleh melalui usaha sendiri meskipun harus menolak bantuan dari sahabat (catatan 33, soal 7)
-2. D — Seorang pejabat harus menjaga rahasia jabatan dan negara (catatan 41, soal 2)
-3. D — Kerelaan dan semangat juang dalam mempertahankan kemerdekaan (catatan 41, soal 3)
-4. D — Tegas dan mantap menyuarakan keadilan serta kebenaran meskipun tahu risiko yang akan didapatkan (catatan 57, soal 5)
-5. C — Mengadakan sesi diskusi rutin untuk membahas etika dan nilai-nilai kejujuran di lingkungan kerja (catatan 25, soal 7)
-6. B — Soekarno dikenal karena keteguhannya dalam memperjuangkan kemerdekaan Indonesia tanpa kompromi dengan penjajah (catatan 24, soal 3)
-7. C — Meminta maaf kepada kliennya dan berjanji akan dengan segera menyelesaikan proyek tersebut serta menegur Rinto atas kesalahannya (catatan 61, soal 10)
+1. B — Sikap Haji Agus Salim yang mengedepankan prinsip bahwa pendidikan harus diperoleh melalui usaha sendiri meskipun harus menolak bantuan dari sahabat (video 33, soal 7)
+2. D — Seorang pejabat harus menjaga rahasia jabatan dan negara (video 41, soal 2)
+3. D — Kerelaan dan semangat juang dalam mempertahankan kemerdekaan (video 41, soal 3)
+4. D — Tegas dan mantap menyuarakan keadilan serta kebenaran meskipun tahu risiko yang akan didapatkan (video 57, soal 5)
+5. C — Mengadakan sesi diskusi rutin untuk membahas etika dan nilai-nilai kejujuran di lingkungan kerja (video 25, soal 7)
+6. B — Soekarno dikenal karena keteguhannya dalam memperjuangkan kemerdekaan Indonesia tanpa kompromi dengan penjajah (video 24, soal 3)
+7. C — Meminta maaf kepada kliennya dan berjanji akan dengan segera menyelesaikan proyek tersebut serta menegur Rinto atas kesalahannya (video 61, soal 10)
 
 ## Rangkuman
 
@@ -1767,16 +1767,16 @@ E. Meminta Rinto untuk meminta maaf kepada klien dan memintanya untuk segera men
 
 # Bab 7 — Bahasa Indonesia untuk TWK
 
-Sumber: catatan 09, 30, 31, 46, 56, 59, 62.
+Sumber: video 09, 30, 31, 46, 56, 59, 62.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 09 — https://www.youtube.com/watch?v=41MxkEE4uSs
-- Catatan 30 — https://www.youtube.com/watch?v=cd3a1TdoIKg
-- Catatan 31 — https://www.youtube.com/watch?v=2OjBaSTF4X0
-- Catatan 46 — https://www.youtube.com/watch?v=8obv65JOuzs
-- Catatan 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
-- Catatan 59 — https://www.youtube.com/watch?v=qg5-9BVDJMk
-- Catatan 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
+- Video 09 — https://www.youtube.com/watch?v=41MxkEE4uSs
+- Video 30 — https://www.youtube.com/watch?v=cd3a1TdoIKg
+- Video 31 — https://www.youtube.com/watch?v=2OjBaSTF4X0
+- Video 46 — https://www.youtube.com/watch?v=8obv65JOuzs
+- Video 56 — https://www.youtube.com/watch?v=OwPwHzxY2yU
+- Video 59 — https://www.youtube.com/watch?v=qg5-9BVDJMk
+- Video 62 — https://www.youtube.com/watch?v=rGnB1rG0NOA
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -1813,7 +1813,7 @@ Untuk soal padanan kata, masukkan setiap opsi ke kalimat. Fundamental berarti me
 - Dalam rincian tiga hal atau lebih, ada koma sebelum "dan": "jeruk, apel, dan melon". Untuk dua hal tidak ada koma: "jeruk dan melon".
 - Titik dua dipakai untuk rincian. Titik koma memisahkan unsur setara yang sudah memuat koma.
 
-[CEK: catatan 09 menyebut istilah ejaan "PUB" dari ucapan pembicara; kepanjangan dan ketepatan istilah tidak jelas.]
+[CEK: video 09 menyebut istilah ejaan "PUB" dari ucapan pembicara; kepanjangan dan ketepatan istilah tidak jelas.]
 
 ### Kalimat efektif
 
@@ -1846,7 +1846,7 @@ Majas adalah gaya bahasa. Jenis yang disebut pembicara antara lain simile, alego
 
 ### Penulisan gelar
 
-Gelar dapat ditulis di depan atau di belakang nama. Doktor dan profesor ditulis di depan nama. Setiap unsur gelar diawali huruf kapital dan dipisahkan tanda titik; gelar di belakang nama dipisahkan dengan koma dari nama. Contoh yang disebut: "Prof.", "S.H.", "M.Sc.", "Ph.D.". Aturan kapitalisasi singkatan "dr" dan "Dr." perlu dicek karena transkrip tidak jelas. [CEK: penjelasan gelar di catatan 62 mengikuti ucapan pembicara dan belum dicocokkan dengan pedoman resmi.]
+Gelar dapat ditulis di depan atau di belakang nama. Doktor dan profesor ditulis di depan nama. Setiap unsur gelar diawali huruf kapital dan dipisahkan tanda titik; gelar di belakang nama dipisahkan dengan koma dari nama. Contoh yang disebut: "Prof.", "S.H.", "M.Sc.", "Ph.D.". Aturan kapitalisasi singkatan "dr" dan "Dr." perlu dicek karena transkrip tidak jelas. [CEK: penjelasan gelar di video 62 mengikuti ucapan pembicara dan belum dicocokkan dengan pedoman resmi.]
 
 ### Pola soal Bahasa Indonesia
 
@@ -1869,7 +1869,7 @@ Jawaban: A
 
 Pembahasan: Kalimat soal tidak efektif karena pemakaian koma tidak tepat dan "sangat termotivasi" boros; awalan ter- sudah bermakna sangat. Opsi A strukturnya jelas dan tidak mengubah makna. Opsi B menghilangkan "dampaknya terhadap kehidupan manusia". Opsi C menghilangkan tujuan penelitian. Opsi D menimbulkan pertanyaan "meneliti apa". Opsi E masih memuat koma yang tidak perlu dan "sangat termotivasi".
 
-(Sumber: catatan 31, soal 2)
+(Sumber: video 31, soal 2)
 
 ### Contoh soal 2
 
@@ -1884,7 +1884,7 @@ Jawaban: C. Anita sedang menulis laporan di taman ketika hujan deras turun
 
 Pembahasan: Dua peristiwa terjadi bersamaan, sehingga "ketika" tepat. Opsi A memakai "lalu kemudian" yang boros. Opsi B dan D memakai "setelah" yang mengubah makna menjadi peristiwa berurutan. Opsi E memakai "sampai" yang menandakan hujan terus berlangsung.
 
-(Sumber: catatan 31, soal 7)
+(Sumber: video 31, soal 7)
 
 ## Latihan
 
@@ -1897,7 +1897,7 @@ C. Setelah menyelesaikan tugas kantor dia pergi ke gym, pulang ke rumah untuk ma
 D. Setelah menyelesaikan tugas kantor sepanjang hari dia pergi ke gym untuk berolahraga kemudian pulang ke rumah untuk makan malam bersama keluarga sebelum tidur nyenyak
 E. Setelah menyelesaikan tugas kantor lalu dia pergi ke gym untuk berolahraga sebelum pulang ke rumah untuk makan malam bersama keluarga dan tidur nyenyak
 
-(Sumber: catatan 31, soal 4)
+(Sumber: video 31, soal 4)
 
 ### 2.
 
@@ -1908,12 +1908,12 @@ C. Karena hujan deras yang turun tanpa henti sejak pagi hari, maka pertandingan 
 D. Para siswa yang sedang belajar di perpustakaan sekolah tersebut tampak sangat serius dan fokus dalam mengerjakan tugas-tugas yang diberikan oleh guru mereka.
 E. Kami berharap agar Anda dapat hadir pada rapat penting yang akan diadakan pada hari Senin mendatang di ruang rapat utama kantor pusat untuk membahas strategi pemasaran baru.
 
-(Sumber: catatan 46, soal 6)
+(Sumber: video 46, soal 6)
 
 ## Kunci jawaban
 
-1. D — Setelah menyelesaikan tugas kantor sepanjang hari dia pergi ke gym untuk berolahraga kemudian pulang ke rumah untuk makan malam bersama keluarga sebelum tidur nyenyak (catatan 31, soal 4)
-2. C — Karena hujan deras yang turun tanpa henti sejak pagi hari, maka pertandingan sepak bola yang seharusnya diadakan di lapangan utama sekolah pada sore hari ini terpaksa dibatalkan oleh panitia penyelenggara (catatan 46, soal 6)
+1. D — Setelah menyelesaikan tugas kantor sepanjang hari dia pergi ke gym untuk berolahraga kemudian pulang ke rumah untuk makan malam bersama keluarga sebelum tidur nyenyak (video 31, soal 4)
+2. C — Karena hujan deras yang turun tanpa henti sejak pagi hari, maka pertandingan sepak bola yang seharusnya diadakan di lapangan utama sekolah pada sore hari ini terpaksa dibatalkan oleh panitia penyelenggara (video 46, soal 6)
 
 ## Rangkuman
 

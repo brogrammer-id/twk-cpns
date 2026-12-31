@@ -1,21 +1,21 @@
 # Bab 4 — Lembaga negara, demokrasi, pemilu, dan otonomi daerah
 
-Sumber: catatan 03, 07, 11, 14, 15, 16, 21, 23, 27, 28, 36, 47, 52.
+Sumber: video 03, 07, 11, 14, 15, 16, 21, 23, 27, 28, 36, 47, 52.
 
 Video sumber: Dedi R Ghazali (YouTube). Tautan langsung video yang menjadi bahan bab ini:
-- Catatan 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
-- Catatan 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
-- Catatan 11 — https://www.youtube.com/watch?v=sFjbUuFmefg
-- Catatan 14 — https://www.youtube.com/watch?v=KHSK5zqPG7o
-- Catatan 15 — https://www.youtube.com/watch?v=o7NrfszFGgc
-- Catatan 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
-- Catatan 21 — https://www.youtube.com/watch?v=kIDiAKx-vtE
-- Catatan 23 — https://www.youtube.com/watch?v=_uPwsZproD8
-- Catatan 27 — https://www.youtube.com/watch?v=Zf1JrJdf9Jc
-- Catatan 28 — https://www.youtube.com/watch?v=AtpiRkdg4CE
-- Catatan 36 — https://www.youtube.com/watch?v=oNiZm7Lr3-4
-- Catatan 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
-- Catatan 52 — https://www.youtube.com/watch?v=Sqee6BL3sAI
+- Video 03 — https://www.youtube.com/watch?v=idrLFUxjjkY
+- Video 07 — https://www.youtube.com/watch?v=i-SD4A62CyY
+- Video 11 — https://www.youtube.com/watch?v=sFjbUuFmefg
+- Video 14 — https://www.youtube.com/watch?v=KHSK5zqPG7o
+- Video 15 — https://www.youtube.com/watch?v=o7NrfszFGgc
+- Video 16 — https://www.youtube.com/watch?v=0MEfVHZIp1s
+- Video 21 — https://www.youtube.com/watch?v=kIDiAKx-vtE
+- Video 23 — https://www.youtube.com/watch?v=_uPwsZproD8
+- Video 27 — https://www.youtube.com/watch?v=Zf1JrJdf9Jc
+- Video 28 — https://www.youtube.com/watch?v=AtpiRkdg4CE
+- Video 36 — https://www.youtube.com/watch?v=oNiZm7Lr3-4
+- Video 47 — https://www.youtube.com/watch?v=oRmheh0WJiM
+- Video 52 — https://www.youtube.com/watch?v=Sqee6BL3sAI
 
 Playlist: https://www.youtube.com/playlist?list=PLdZ687Pjs1_3YYbAUvcuK3lgh5po9OI-V
 
@@ -43,7 +43,7 @@ Undang-undang dibentuk bersama Presiden dan DPR, dengan DPD ikut mengajukan usul
 
 DPR punya tiga fungsi utama: legislasi, anggaran, dan pengawasan. DPR merancang undang-undang, membahas dan memberi persetujuan APBN, lalu mengawasi pelaksanaan undang-undang dan APBN. Presiden yang mengajukan APBN. DPR tidak mengalokasikan anggaran; DPR membahas, menyetujui, atau menolak. Karena anggota DPR dipilih dalam pemilu, DPR merupakan representasi rakyat.
 
-MPR terdiri atas anggota DPR dan DPD yang dipilih melalui pemilihan umum (Pasal 2 ayat 1, menurut pembacaan soal di catatan 11). Pemilu untuk memilih wakil rakyat memperkuat kedaulatan rakyat dan demokrasi.
+MPR terdiri atas anggota DPR dan DPD yang dipilih melalui pemilihan umum (Pasal 2 ayat 1, menurut pembacaan soal di video 11). Pemilu untuk memilih wakil rakyat memperkuat kedaulatan rakyat dan demokrasi.
 
 DPD mengajukan rancangan undang-undang yang berkaitan dengan otonomi daerah, pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam, dan pengelolaan sumber daya ekonomi daerah. DPD tidak mengajukan RUU yang berlingkup nasional seperti kebijakan fiskal dan anggaran negara, pertahanan dan keamanan, serta hukum pidana dan perdata.
 
@@ -56,7 +56,7 @@ Grasi, rehabilitasi, amnesti, dan abolisi adalah hak prerogatif presiden yang di
 - Amnesti: pengampunan atau penghapusan hukuman untuk pidana tertentu, umumnya bernuansa politik. Bisa diberikan kepada kelompok.
 - Abolisi: penghentian proses hukum yang sedang berjalan sebelum ada putusan tetap. Diberikan kepada individu.
 
-Tujuan meminta pertimbangan adalah check and balance dan mencegah penyalahgunaan kekuasaan secara absolut oleh presiden. Presiden juga tidak dapat membubarkan DPR [CEK: pembicara menyebut Pasal 7C dan ragu; perlu verifikasi]. Pengumuman perang dan perdamaian memerlukan persetujuan DPR, sedangkan penetapan keadaan bahaya tidak memerlukan persetujuan DPR karena bersifat mendesak. [CEK: urutan ayat Pasal 14 tidak disebut tegas oleh pembicara; catatan 15 memakai urutan yang disimpulkan dari penyampaian.]
+Tujuan meminta pertimbangan adalah check and balance dan mencegah penyalahgunaan kekuasaan secara absolut oleh presiden. Presiden juga tidak dapat membubarkan DPR [CEK: pembicara menyebut Pasal 7C dan ragu; perlu verifikasi]. Pengumuman perang dan perdamaian memerlukan persetujuan DPR, sedangkan penetapan keadaan bahaya tidak memerlukan persetujuan DPR karena bersifat mendesak. [CEK: urutan ayat Pasal 14 tidak disebut tegas oleh pembicara; video 15 memakai urutan yang disimpulkan dari penyampaian.]
 
 Masa jabatan presiden dan wakil presiden 5 tahun dan dapat dipilih kembali untuk satu masa jabatan berikutnya (Pasal 7). Pembatasan ini dimaksudkan mencegah kekuasaan otoriter dan absolut.
 
@@ -111,7 +111,7 @@ Jawaban: E. RUU tentang hukum pidana dan perdata
 
 Pembahasan: Hukum pidana dan perdata berlingkup nasional, sedangkan DPD hanya bergerak di lingkup daerah dan otonomi daerah. Pembicara juga menyebut RUU nasional yang tidak dapat diajukan DPD: kebijakan fiskal dan anggaran negara, pertahanan dan keamanan, serta hukum pidana dan perdata.
 
-(Sumber: catatan 28, soal 4)
+(Sumber: video 28, soal 4)
 
 ### Contoh soal 2
 
@@ -126,7 +126,7 @@ Jawaban: B. Mencegah penyalahgunaan kekuasaan secara absolut oleh presiden
 
 Pembahasan: Tujuan check and balance adalah mencegah kekuasaan absolut atau otoriter pada presiden dan menjaga kerja sama antarlembaga. Opsi A bukan tentang mempercepat keputusan. Opsi C keliru karena check and balance adalah kerja sama, bukan pembagian tanggung jawab hukum. Opsi D dan E masih mungkin, tetapi B yang paling tepat.
 
-(Sumber: catatan 15, soal 5)
+(Sumber: video 15, soal 5)
 
 ### Contoh soal 3
 
@@ -141,7 +141,7 @@ Jawaban: C
 
 Pembahasan: Tidak ada lembaga tertinggi negara; semua lembaga sejajar, jadi A salah. Putusan MK final dan mengikat sehingga tidak dapat diubah lembaga lain, jadi B salah. D salah karena narasi menyebut kemungkinan kesalahan. E tidak sesuai narasi. C benar karena hanya MK yang diberi wewenang oleh UUD 1945 dan undang-undang; kewenangan itu tidak dapat diwakilkan ke KPU atau DPR.
 
-(Sumber: catatan 36, soal 8)
+(Sumber: video 36, soal 8)
 
 ## Latihan
 
@@ -154,7 +154,7 @@ C. MK kehilangan kewenangannya untuk menguji sengketa pemilu
 D. Diadakan pemilu ulang di seluruh daerah pemilihan terkait
 E. Keputusan MK bersifat rekomendasi dan pertimbangan
 
-(Sumber: catatan 21, soal 3)
+(Sumber: video 21, soal 3)
 
 ### 2.
 
@@ -165,7 +165,7 @@ C. Meningkatkan partisipasi masyarakat dalam rangka mencapai tujuan pembangunan 
 D. Meningkatkan partisipasi rakyat untuk mengedepankan dialog dalam memecahkan masalah bangsa (bisa sila 3 atau sila 4)
 E. Jaminan pemerintah terhadap kebebasan berserikat, berpendapat, dan berkumpul (sila 4)
 
-(Sumber: catatan 27, soal 3)
+(Sumber: video 27, soal 3)
 
 ### 3.
 
@@ -176,7 +176,7 @@ C. Agar grasi dan rehabilitasi yang diberikan dapat dipertanggungjawabkan di had
 D. Karena presiden memiliki kewenangan untuk mengontrol dan mengawasi MA
 E. Untuk memastikan bahwa keputusan tersebut tidak bertentangan dengan hukum dan keputusan hakim
 
-(Sumber: catatan 28, soal 5)
+(Sumber: video 28, soal 5)
 
 ### 4.
 
@@ -187,7 +187,7 @@ C. Kekuasaan eksekutif yang otoriter dan absolut
 D. Ketidakpercayaan masyarakat terhadap penegakan hukum
 E. Undang-undang dan kebijakan pemerintah tidak akan terlaksana dengan baik
 
-(Sumber: catatan 28, soal 7)
+(Sumber: video 28, soal 7)
 
 ### 5.
 
@@ -198,7 +198,7 @@ C. Karena presiden memiliki kekuasaan yang lebih tinggi dibandingkan DPR
 D. Karena keadaan bahaya merupakan keputusan yang bersifat mendesak dan memerlukan tindakan cepat dari presiden
 E. Karena keputusan tersebut harus diambil secara kolektif oleh seluruh lembaga negara
 
-(Sumber: catatan 28, soal 8)
+(Sumber: video 28, soal 8)
 
 ### 6.
 
@@ -209,7 +209,7 @@ C. Memastikan APBN yang disusun sesuai dengan kebutuhan dan dapat dialokasikan d
 D. Memastikan bahwa APBN disusun sesuai dengan undang-undang yang berlaku
 E. Mencegah penyalahgunaan wewenang dan memastikan anggaran digunakan secara efektif dan efisien
 
-(Sumber: catatan 52, soal 2)
+(Sumber: video 52, soal 2)
 
 ### 7.
 
@@ -220,17 +220,17 @@ C. Presiden dan Komisi Yudisial secara bersama-sama mengambil keputusan final
 D. Presiden dalam pengangkatan dan memberhentikan Hakim Agung tidak perlu mempertimbangkan
 E. Rekomendasi Komisi Yudisial menjadi satu-satunya pertimbangan
 
-(Sumber: catatan 52, soal 5)
+(Sumber: video 52, soal 5)
 
 ## Kunci jawaban
 
-1. D — Diadakan pemilu ulang di seluruh daerah pemilihan terkait (catatan 21, soal 3)
-2. C — Meningkatkan partisipasi masyarakat dalam rangka mencapai tujuan pembangunan yang adil dan merata (catatan 27, soal 3)
-3. E — Untuk memastikan bahwa keputusan tersebut tidak bertentangan dengan hukum dan keputusan hakim (catatan 28, soal 5)
-4. D — Ketidakpercayaan masyarakat terhadap penegakan hukum (catatan 28, soal 7)
-5. D — Karena keadaan bahaya merupakan keputusan yang bersifat mendesak dan memerlukan tindakan cepat dari presiden (catatan 28, soal 8)
-6. C — Memastikan APBN yang disusun sesuai dengan kebutuhan dan dapat dialokasikan dengan tepat kepada rakyat miskin dan kurang mampu (catatan 52, soal 2)
-7. B — Presiden memberikan keputusan final terkait pengangkatan dan pemberhentian Hakim Agung (catatan 52, soal 5)
+1. D — Diadakan pemilu ulang di seluruh daerah pemilihan terkait (video 21, soal 3)
+2. C — Meningkatkan partisipasi masyarakat dalam rangka mencapai tujuan pembangunan yang adil dan merata (video 27, soal 3)
+3. E — Untuk memastikan bahwa keputusan tersebut tidak bertentangan dengan hukum dan keputusan hakim (video 28, soal 5)
+4. D — Ketidakpercayaan masyarakat terhadap penegakan hukum (video 28, soal 7)
+5. D — Karena keadaan bahaya merupakan keputusan yang bersifat mendesak dan memerlukan tindakan cepat dari presiden (video 28, soal 8)
+6. C — Memastikan APBN yang disusun sesuai dengan kebutuhan dan dapat dialokasikan dengan tepat kepada rakyat miskin dan kurang mampu (video 52, soal 2)
+7. B — Presiden memberikan keputusan final terkait pengangkatan dan pemberhentian Hakim Agung (video 52, soal 5)
 
 ## Rangkuman
 
