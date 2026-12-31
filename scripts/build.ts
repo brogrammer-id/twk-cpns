@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { cp, mkdir, readFile, rm, stat, writeFile } from "node:fs/promises";
-import { join } from "node:path";
+import { basename, join } from "node:path";
+import { MIN_AMOUNT, QUICK_AMOUNTS } from "../src/config";
 import { Marked } from "marked";
 import sanitizeHtml from "sanitize-html";
 
@@ -149,13 +150,13 @@ async function loadPage(src: (typeof SOURCES)[number]): Promise<Page> {
 
 // ---------- template ----------
 
-type Assets = { css: string; js: string; themeHash: string; themeScript: string };
+type Assets = { css: string; js: string; themeHash: string; themeScript: string; dukung: string };
 
 const abs = (path: string) => `${siteUrl}${path === "/" ? "/" : path}`;
 
 function shell(
   assets: Assets,
-  opts: { title: string; description: string; path: string; body: string; noindex?: boolean; menu?: boolean },
+  opts: { title: string; description: string; path: string; body: string; noindex?: boolean; menu?: boolean; script?: string },
 ): string {
   const fullTitle = opts.path === "/" ? `${SITE_NAME} — catatan belajar dari video Dedi R Ghazali` : `${opts.title} · ${SITE_NAME}`;
   const url = siteUrl && !opts.noindex ? abs(opts.path) : "";
@@ -195,6 +196,7 @@ function shell(
   <script>${assets.themeScript}</script>
   <link rel="stylesheet" href="/assets/${assets.css}">
   <script src="/assets/${assets.js}" defer></script>
+  ${opts.script ? `<script type="module" src="/assets/${opts.script}"></script>` : ""}
 </head>
 <body>
   <a class="skip-link" href="#isi">Lewati ke isi</a>
@@ -259,6 +261,7 @@ function readingPage(assets: Assets, pages: Page[], i: number): string {
       <nav class="pager" aria-label="Navigasi bab">
         ${pagerLink(prev, "prev")}${pagerLink(next, "next")}
       </nav>
+      ${supportBlock()}
       ${footer()}
     </main>
   </div>`;
@@ -266,6 +269,75 @@ function readingPage(assets: Assets, pages: Page[], i: number): string {
 }
 
 let playlistUrl = "";
+
+function supportBlock(): string {
+  return `<aside class="support" aria-labelledby="support-h">
+        <p id="support-h" class="support-text">Modul ini gratis. Kalau terasa bermanfaat, kamu bisa mendukungnya lewat QRIS, berapa pun nominalnya.</p>
+        <a class="btn-primary" href="/dukung">Dukung lewat QRIS</a>
+      </aside>`;
+}
+
+function dukungPage(assets: Assets): string {
+  const chips = QUICK_AMOUNTS.map(
+    (n) => `<button type="button" class="chip" data-amount="${n}" aria-pressed="false">Rp${n.toLocaleString("id-ID")}</button>`,
+  ).join("");
+  const body = `<main id="isi" tabindex="-1" class="support-page">
+    <p class="back"><a href="/">Kembali ke daftar isi</a></p>
+    <h1>Dukung modul ini</h1>
+    <noscript><p class="error">Halaman ini memerlukan JavaScript untuk membuat kode QRIS.</p></noscript>
+
+    <section id="step-form" aria-label="Isi nominal">
+      <form id="support-form" novalidate>
+        <div class="field">
+          <label for="name">Nama <span class="muted">(opsional)</span></label>
+          <input id="name" name="name" type="text" maxlength="40" autocomplete="given-name">
+        </div>
+        <fieldset class="field">
+          <legend>Nominal</legend>
+          <div class="chips">${chips}</div>
+          <label for="amount" class="muted">Atau tulis nominal sendiri</label>
+          <div class="money"><span aria-hidden="true">Rp</span><input id="amount" name="amount" type="text" inputmode="numeric" autocomplete="off" placeholder="1.000" aria-describedby="amount-hint amount-error"></div>
+          <p id="amount-error" class="error" role="alert"></p>
+        </fieldset>
+        <button type="submit" class="btn-primary wide">Tampilkan QRIS</button>
+      </form>
+    </section>
+
+    <section id="step-pay" aria-label="Bayar" hidden>
+      <h2 tabindex="-1">Scan untuk membayar <span id="pay-amount"></span></h2>
+      <div class="qr-card">
+        <div class="qr-brands">
+          <img src="/assets/qris.svg" alt="QRIS" class="logo-qris" width="90" height="34">
+          <img src="/assets/gpn.svg" alt="GPN" class="logo-gpn" width="28" height="36">
+        </div>
+        <div id="qr" class="qr"></div>
+      </div>
+      <ol class="how">
+        <li>Buka e-wallet atau m-banking, lalu scan kode di atas.</li>
+        <li>HP sama? Simpan gambar QR, lalu unggah dari galeri.</li>
+      </ol>
+      <div class="actions">
+        <button type="button" id="save-qr" class="btn wide">Simpan gambar QR</button>
+        <button type="button" id="paid" class="btn-primary wide">Saya sudah membayar</button>
+        <button type="button" id="edit-amount" class="link-btn">Ubah nominal</button>
+      </div>
+    </section>
+
+    <section id="step-thanks" aria-label="Terima kasih" hidden>
+      <h2 tabindex="-1">Terima kasih<span id="thanks-name"></span>, atas dukunganmu!</h2>
+      <p>Dukungan <span id="thanks-amount"></span> sangat berarti. Selamat belajar dan semoga lolos seleksi.</p>
+      <p><a href="/">Kembali ke daftar isi</a></p>
+    </section>
+    ${footer()}
+  </main>`;
+  return shell(assets, {
+    title: "Dukung modul ini",
+    description: "Dukung Modul Belajar TWK CPNS lewat QRIS. Pilih nominal mulai Rp1.000, scan, selesai.",
+    path: "/dukung",
+    body,
+    script: assets.dukung,
+  });
+}
 
 function footer(): string {
   return `<footer class="site-foot">
@@ -293,6 +365,7 @@ function homePage(assets: Assets, pages: Page[]): string {
       <p class="toc-guide"><a href="${guide!.path}">Baca dulu: ${esc(guide!.title)}</a></p>
       <ol class="toc">${rows}</ol>
     </section>
+    ${supportBlock()}
     ${footer()}
   </main>`;
   return shell(assets, {
@@ -356,14 +429,27 @@ async function main() {
     js: `site.${short(jsRaw)}.js`,
     themeScript,
     themeHash: hash(themeScript).digest("base64"),
+    dukung: "",
   };
+  const bundle = await Bun.build({
+    entrypoints: [join(ROOT, "src", "dukung.ts")],
+    outdir: join(DIST, "assets"),
+    target: "browser",
+    minify: true,
+    naming: "[name].[hash].[ext]",
+  });
+  if (!bundle.success) throw new Error(bundle.logs.join("\n"));
+  assets.dukung = basename(bundle.outputs[0]!.path);
   await write(`assets/${assets.css}`, cssRaw);
   await write(`assets/${assets.js}`, jsRaw);
   await cp(join(ROOT, "src", "favicon.svg"), join(DIST, "favicon.svg"));
+  await cp(join(ROOT, "src", "assets", "qris.svg"), join(DIST, "assets", "qris.svg"));
+  await cp(join(ROOT, "src", "assets", "gpn.svg"), join(DIST, "assets", "gpn.svg"));
 
   // halaman
   await write("index.html", homePage(assets, pages));
   for (const [i, p] of pages.entries()) await write(`${p.path.slice(1)}/index.html`, readingPage(assets, pages, i));
+  await write("dukung/index.html", dukungPage(assets));
   await write("404.html", notFoundPage(assets));
 
   // SEO
@@ -375,6 +461,7 @@ async function main() {
     const urls = [
       { loc: abs("/"), mod: latest },
       ...pages.map((p) => ({ loc: abs(p.path), mod: p.modified })),
+      { loc: abs("/dukung"), mod: latest },
     ];
     await write(
       "sitemap.xml",
@@ -404,7 +491,7 @@ async function main() {
 `,
   );
 
-  console.log(`Selesai: ${pages.length + 2} halaman HTML di dist/${siteUrl ? ` (SITE_URL=${siteUrl})` : ""}`);
+  console.log(`Selesai: ${pages.length + 3} halaman HTML di dist/${siteUrl ? ` (SITE_URL=${siteUrl})` : ""}`);
 }
 
 await main();
